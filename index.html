@@ -290,19 +290,21 @@ html.done .hu{opacity:1} html.done .lw .ch{clip-path:none;opacity:1}
 </section>
 
 <script src="data.js"></script>
+<script src="planilha.js"></script>
 <script>
 (()=>{
-const LOOKS = window.CLOSET_LOOKS || [], RACKS = window.CLOSET_RACKS || [];
-const byId = Object.fromEntries(LOOKS.map(l=>[l.id,l]));
+let LOOKS = window.CLOSET_LOOKS || [], RACKS = window.CLOSET_RACKS || [];
+let byId = Object.fromEntries(LOOKS.map(l=>[l.id,l]));
 const $ = id=>document.getElementById(id);
 const root = document.documentElement;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const phone = ()=>innerWidth <= 820;
 const U = ()=> phone() ? innerWidth/390 : Math.min(innerWidth/1440, innerHeight/956);
-const foto = id => `destaque/${id}.jpg`;          // photos with the reel play button removed
-const fotoAny = id => `fotos/${id}.jpg`;
+const fotoAny = id => (byId[id] && byId[id].fotoUrl) || `fotos/${id}.jpg`;   // fotoUrl = foto vinda da planilha (ex.: Drive)
+const foto = id => (byId[id] && byId[id].fotoUrl) || `destaque/${id}.jpg`;  // photos with the reel play button removed
 const limpa = id => (byId[id] && byId[id].limpa) ? foto(id) : fotoAny(id);
-const capa = id => (byId[id] && byId[id].modelo) ? `modelo_loja/${byId[id].modelo[0]}` : foto(id); // store photo (model wearing it) first
+const modSrc = f => f.includes('/') ? f : `modelo_loja/${f}`;
+const capa = id => (byId[id] && byId[id].modelo) ? modSrc(byId[id].modelo[0]) : foto(id); // store photo (model wearing it) first
 
 /* ---------- picks ---------- */
 const ART = 'DgbU5mFEffg'; // vestido Artemisi (TikTok Awards)
@@ -456,7 +458,9 @@ function fitWord(){
 }
 
 /* ---------- catalog ---------- */
-const MONTHS = []; RACKS.forEach(r=>{ const base = r.name.replace(/ I+$/,''); let m = MONTHS.find(x=>x.name===base); if(!m){ m={name:base, ids:[]}; MONTHS.push(m); } m.ids.push(...r.ids); });
+let MONTHS = [];
+function buildMonths(){ MONTHS = []; RACKS.forEach(r=>{ const base = r.name.replace(/ I+$/,''); let m = MONTHS.find(x=>x.name===base); if(!m){ m={name:base, ids:[]}; MONTHS.push(m); } m.ids.push(...r.ids); }); }
+buildMonths();
 let mIdx = 0;
 function renderChips(){ $('chips').innerHTML = MONTHS.map((m,i)=>`<button class="pillb" data-i="${i}" aria-pressed="${i===mIdx}">${m.name.toUpperCase()} <span style="opacity:.55;margin-left:6px">${m.ids.length}</span></button>`).join(''); }
 function renderGrid(){
@@ -477,7 +481,7 @@ let modalOpen=false, curId=null, lastFocus=null;
 function openLook(id){
   const l = byId[id]; if(!l) return; curId = id; lastFocus = document.activeElement;
   const src = l.limpa ? foto(id) : fotoAny(id);
-  const views = [{t:'Ana', src}].concat((l.modelo||[]).map((f,k)=>({t: k ? 'Loja '+(k+1) : 'Foto da loja', src:`modelo_loja/${f}`})));
+  const views = [{t:'Ana', src}].concat((l.modelo||[]).map((f,k)=>({t: k ? 'Loja '+(k+1) : 'Foto da loja', src:modSrc(f)})));
   const show = k=>{ $('mImg').src = views[k].src; $('mPh').style.setProperty('--bg', `url(${views[k].src})`); [...$('mSw').children].forEach((b,j)=>b.setAttribute('aria-pressed', j===k)); };
   $('mSw').innerHTML = views.length>1 ? views.map((v,k)=>`<button data-k="${k}">${v.t}</button>`).join('') : '';
   $('mSw').onclick = e=>{ const b=e.target.closest('button'); if(b) show(+b.dataset.k); };
@@ -516,6 +520,17 @@ function esc(s){ return String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;'
 
 /* ---------- start ---------- */
 renderChips(); renderGrid();
+/* planilha da Ane: se o link estiver em planilha.js, os looks passam a vir de lá (senão fica o data.js) */
+if(window.CLOSET_SHEET_URL && window.closetFromSheet){
+  const u = window.CLOSET_SHEET_URL; fetch(u + (u.includes('?') ? '&' : '?') + 't=' + Date.now(), {cache:'no-store'})
+    .then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.text(); })
+    .then(csv=>{ const d = window.closetFromSheet(csv, LOOKS); if(!d.looks.length) throw new Error('sem looks');
+      LOOKS = d.looks; RACKS = d.racks; byId = Object.fromEntries(LOOKS.map(l=>[l.id,l]));
+      favs = favs.filter(id=>byId[id]); favCount();
+      const cur = MONTHS[mIdx] && MONTHS[mIdx].name; buildMonths(); mIdx = Math.max(0, MONTHS.findIndex(m=>m.name===cur));
+      renderChips(); renderGrid(); window.CLOSET_FONTE = 'planilha'; })
+    .catch(e=>{ console.warn('Closet Renault: planilha não carregou, usando data.js', e); window.CLOSET_FONTE = 'data.js'; });
+}
 addEventListener('resize', fitWord);
 const heroImg = new Image(); let started=false;
 const go = ()=>{ if(started) return; started=true; fitWord(); heroIntro(); };
