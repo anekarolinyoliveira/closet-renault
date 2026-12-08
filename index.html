@@ -40,6 +40,7 @@ section.sec{height:calc(956*var(--u));padding-top:calc(16*var(--u))}
 .logo{position:absolute;left:0;right:0;top:calc(14*var(--u));text-align:center;z-index:6;font-size:calc(25*var(--u));font-weight:380;font-stretch:122%;letter-spacing:.2em;padding-left:.2em;line-height:1;white-space:nowrap}
 .nav{position:absolute;z-index:6;display:flex;align-items:center;font-size:calc(13.5*var(--u));font-weight:470;letter-spacing:-.01em;white-space:nowrap}
 .nav.l{top:calc(33*var(--u));left:calc(40*var(--uw));gap:calc(30*var(--u))}
+#cupBtn{all:unset;cursor:pointer}#cupBtn:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .nav.r{top:calc(17*var(--u));right:calc(41*var(--uw));gap:calc(31*var(--u))}
 .pillb{height:calc(44*var(--u));padding:0 calc(22*var(--u));border-radius:99px;background:var(--pill);color:#fff;display:inline-flex;align-items:center;font-size:calc(13.5*var(--u));font-weight:470}
 .pillb.w{background:#fff;color:var(--ink)}
@@ -225,7 +226,7 @@ html.done .hu{opacity:1} html.done .lw .ch{clip-path:none;opacity:1}
     <svg class="notch" viewBox="0 0 560 61" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C34 0 46 6 60 22 L78 44 C88 56 98 61 116 61 L444 61 C462 61 472 56 482 44 L500 22 C514 6 526 0 560 0 Z"/></svg>
     <a class="logo" href="#top">CLOSET RENAULT</a>
     <nav class="nav l hu" aria-label="Seções">
-      <a href="#looks">LOOKS</a><a href="#todos">MESES</a><a class="hideM" href="#novos">NOVIDADES</a><a class="hideM" href="https://www.instagram.com/closetanarenault/" target="_blank" rel="noopener">INSTAGRAM</a>
+      <a href="#looks">LOOKS</a><a href="#todos">MESES</a><button id="cupBtn" type="button">CUPONS</button><a class="hideM" href="#novos">NOVIDADES</a><a class="hideM" href="https://www.instagram.com/closetanarenault/" target="_blank" rel="noopener">INSTAGRAM</a>
     </nav>
     <div class="nav r hu">
       <a class="hideM" href="#todos">TODOS OS LOOKS</a>
@@ -481,6 +482,12 @@ favCount();
 const stLabel = {'⚠️':'Esgotado','🎁':'Presente de fã','📞':'Sob encomenda'};
 const linkNote = {'🔎':'abre a busca da loja','🏬':'abre a seção da loja','📷':'Instagram da marca'};
 let modalOpen=false, curId=null, lastFocus=null;
+function pieceHTML(p){
+    const sold = /coleção/.test(p.obs||'') ? 'Peça de coleção' : stLabel[p.st];
+    const right = p.link ? `<a class="pillb" href="${p.link}" target="_blank" rel="noopener sponsored">${p.tipo==='📷'?'INSTAGRAM':'VER NA LOJA'} ↗</a>` : `<span class="tag">${sold||'Sem link'}</span>`;
+    const note = [p.obs||'', /coleção/.test(p.obs||'') ? '' : linkNote[p.tipo]||'', (sold&&p.link&&!/coleção/.test(p.obs||''))?sold:''].filter(Boolean).join(' · ');
+    return `<div class="pc"><div><div class="s">${esc(p.loja)}</div><div class="n">${esc(p.peca)}</div>${p.cupom?`<button class="cup" data-cup="${esc(p.cupom)}">CUPOM <b>${esc(p.cupom)}</b> · copiar</button>`:''}${p.preco?`<div class="pr">R$ ${esc(p.preco)}</div>`:''}${note?`<div class="nt">${esc(note)}</div>`:''}</div>${right}</div>`;
+}
 function openLook(id){
   const l = byId[id]; if(!l) return; curId = id; lastFocus = document.activeElement;
   const src = l.limpa ? foto(id) : fotoAny(id);
@@ -492,13 +499,8 @@ function openLook(id){
   const ig = $('mIg'); ig.href = l.src==='loja' ? l.pieces[0].link : `https://www.instagram.com/closetanarenault/p/${id}/`; ig.textContent = l.src==='loja' ? 'Foto da loja ↗' : 'Ver post no Instagram ↗';
   $('mTag').textContent = `${l.pieces.length} ${l.pieces.length>1?'PEÇAS':'PEÇA'}`;
   $('mTitle').textContent = l.title; $('mDate').textContent = l.dateLong;
-  $('mPcs').innerHTML = l.pieces.map(p=>{
-    const sold = /coleção/.test(p.obs||'') ? 'Peça de coleção' : stLabel[p.st];
-    const right = p.link ? `<a class="pillb" href="${p.link}" target="_blank" rel="noopener sponsored">${p.tipo==='📷'?'INSTAGRAM':'VER NA LOJA'} ↗</a>` : `<span class="tag">${sold||'Sem link'}</span>`;
-    const note = [p.obs||'', /coleção/.test(p.obs||'') ? '' : linkNote[p.tipo]||'', (sold&&p.link&&!/coleção/.test(p.obs||''))?sold:''].filter(Boolean).join(' · ');
-    return `<div class="pc"><div><div class="s">${esc(p.loja)}</div><div class="n">${esc(p.peca)}</div>${p.cupom?`<button class="cup" data-cup="${esc(p.cupom)}">CUPOM <b>${esc(p.cupom)}</b> · copiar</button>`:''}${p.preco?`<div class="pr">R$ ${esc(p.preco)}</div>`:''}${note?`<div class="nt">${esc(note)}</div>`:''}</div>${right}</div>`;
-  }).join('');
-  markFav();
+  $('mPcs').innerHTML = l.pieces.map(pieceHTML).join('');
+  markFav(); $('mFav').style.display = '';
   modalOpen = true; sTarget = null; $('scrim').classList.add('show'); $('modal').classList.add('show'); document.body.style.overflow='hidden';
   setTimeout(()=>$('mX').focus(), 30);
 }
@@ -506,6 +508,17 @@ function openLook(id){
 $('mPcs').addEventListener('click', e=>{ const b=e.target.closest('.cup'); if(!b) return; e.preventDefault(); const c=b.dataset.cup;
   const done=()=>{ b.classList.add('ok'); b.innerHTML='COPIADO ✓ <b>'+c+'</b>'; };
   if(navigator.clipboard) navigator.clipboard.writeText(c).then(done, done); else done(); });
+/* CUPONS (menu do topo, 2026-12-08): abre a janela com todos os cupons */
+function openCupons(){
+  const ids = (window.CLOSET_CUPONS||[]).filter(id=>byId[id]); if(!ids.length) return;
+  openLook(ids[0]);
+  const pcs = ids.flatMap(id=>byId[id].pieces.filter(p=>p.cupom));
+  $('mTag').textContent = `${pcs.length} ${pcs.length>1?'CUPONS':'CUPOM'}`;
+  $('mTitle').textContent = 'Cupons'; $('mDate').textContent = 'Descontos para usar nas lojas. Toque no cupom para copiar.';
+  $('mPcs').innerHTML = pcs.map(pieceHTML).join('');
+  $('mFav').style.display = 'none';
+}
+$('cupBtn').onclick = e=>{ e.preventDefault(); openCupons(); };
 function markFav(){ const on = favs.includes(curId); $('mFav').classList.toggle('on', on); $('mFav').textContent = on ? 'Nos seus favoritos ✓' : 'Salvar nos favoritos'; }
 function closeLook(){ if(!modalOpen) return; modalOpen=false; $('scrim').classList.remove('show'); $('modal').classList.remove('show'); document.body.style.overflow=''; if(lastFocus) lastFocus.focus({preventScroll:true}); }
 $('mX').onclick = closeLook; $('scrim').onclick = closeLook;
