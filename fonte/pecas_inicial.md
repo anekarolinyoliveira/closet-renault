@@ -115,7 +115,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 104 | DY5IARqkXjO | 28/05 | LINI | Calça Apoline Off White | 1.198 | linibrazil.com | ✅ | 🏬 [abrir](https://linibrazil.com/alfaiataria/) |
 | 105 | DYs1rS_xQqt | 23/05 | Jardin | Camisa Oversized Rosa Goiaba | 689 | use-jardin.com.br | ✅ | 🏬 [abrir](https://use-jardin.com.br/) |
 | 106 | DYs1rS_xQqt | 23/05 | Jardin | Calça Alfaiataria Rosa Goiaba | 593 | use-jardin.com.br | ✅ | 🏬 [abrir](https://use-jardin.com.br/) |
-| 107 | DYs0HXWR4Co | 23/05 | LouLoux Shoes | Salto Alto Coque Banana Pop Art | 798 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/coque-banana) |
+| 107 | DYs1rS_xQqt | 23/05 | LouLoux Shoes | Salto Alto Coque Banana Pop Art | 798 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/coque-banana) |
 | 108 | DaJhlz6kSJp | 28/06 | Erica Rosa | Camisa de Linho Brasil (sob encomenda) | 1.599 | @ericarosa.capsula | 📞 | 📷 [abrir](https://www.instagram.com/ericarosa.capsula/) |
 | 109 | Dagk_E6kaj9 | 07/07 | Sertão Encantado | Bota Sabiá (5 pares; cupom ANAMUSASERTAO) | 2.222 | WhatsApp da loja | 📞 | 🏬 [abrir](https://sertaoencantado.com.br/) |
 | 110 | DYtM6dzxUqe | 23/05 | Bruno Glad Atelier | Quadro "Bruxa Espelhada" | 279 | brunoglad.art.br | ✅ | 🏬 [abrir](https://www.brunoglad.art.br/madeira/esotericos/bruxas/) |

@@ -57,7 +57,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'DdAF9y2gHfI': 'Rock in Rio', 'DdAL3NTAKO-': 'Rock in Rio', 'DdARJ-RgICp': 'Rock in Rio',
           'DdAdx1EANMo': 'Rock in Rio', 'DdArLBtAFuf': 'Rock in Rio',
           'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles', 'DbLzfGQEUk6': 'Ana - Carrie Bradshaw', 'DbL8JXQkeFl': 'Ana - Samantha Jones', 'DbMbHSdkZzt': 'Ana - Charlotte York', 'Dc1uLi6Ea8i': 'Look - Los Angeles',
-          'DYs1rS_xQqt': 'Encontro com Patricia Poeta', 'DYs0HXWR4Co': 'Encontro com Patricia Poeta',
+          'DYs1rS_xQqt': 'Ana/Encontro', 'DYs0HXWR4Co': 'Encontro com Patricia Poeta',
           'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Rio2C',
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Usada no BBB 26',
           'DcKCNAOkR0G': 'Lançamento Fitlegs', 'DaJhlz6kSJp': 'Feita para a Ana',
@@ -107,7 +107,7 @@ OCULTOS = {'Dd45CxUEYYm'}  # looks tirados do site a pedido (sandália Corello 2
 for _o in OCULTOS:
     posts.pop(_o, None)
 
-CAPA_ANA = {'DeQgd3Tkada', 'DeIGMdED5gR', 'DcJ1uNCD3A8', 'DcJvEKeETEM', 'DdXPgmqkb4X', 'DdOnlnyDbPG', 'DgbU5mFEffg', 'Dgczj4iEZpz', 'Dgig04bH3Q9', 'DgfeaHQkcbO', 'DcmidTekXPn', 'DcKCNAOkR0G'}  # foto da Ana grande na capa do cartão, foto da loja pequena no canto (pedido 2026-12-08)
+CAPA_ANA = {'DYs1rS_xQqt', 'DeQgd3Tkada', 'DeIGMdED5gR', 'DcJ1uNCD3A8', 'DcJvEKeETEM', 'DdXPgmqkb4X', 'DdOnlnyDbPG', 'DgbU5mFEffg', 'Dgczj4iEZpz', 'Dgig04bH3Q9', 'DgfeaHQkcbO', 'DcmidTekXPn', 'DcKCNAOkR0G'}  # foto da Ana grande na capa do cartão, foto da loja pequena no canto (pedido 2026-12-08)
 CALCAS = {'DdKl8EdgGrp', 'DZAl5S_kW_1'}  # recortes de calça: cabide de presilha
 looks = []
 for p in posts.values():
@@ -133,6 +133,8 @@ for p in posts.values():
         short = 'Ana - Samantha Jones'
     if p['id'] == 'DbMbHSdkZzt':
         short = 'Ana - Charlotte York'
+    if p['id'] == 'DYs1rS_xQqt':
+        short = 'Ana/Encontro'  # 2026-12-09: camisa + calça Jardin + Coque Banana LouLoux (2 posts de 23/05, Patricia Poeta) num look só
     if len(short) > 34:
         short = short[:32].rstrip() + '…'
     if p['id'] == 'DbtCJBzkVkN':
