@@ -149,7 +149,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | DbLzfGQEUk6 | Botti | Sandália Martu Lilás (R$ 1.988) | esgotado |
 | DZ6ZcX0Ed_G | Mondepars | Blazer Kai + Calça Kai Off White (3.890 / 2.490) | cor não está no site |
 | Datky9kEYoW | Francesca | Blazer Zénite Preto (R$ 999) | preto esgotado, tem off white |
-| DZ-mVsfkRcs | Reebok | Tênis F/S Hi Classic (Centauro) | modelo esgotado |
+| DZ-hRQPEXJl | Reebok | Tênis F/S Hi Classic (Centauro) | modelo esgotado |
 | DbtCJBzkVkN | WTNB | Blazer Kokuhaku | sem preço |
 | DgbU5mFEffg | Artemisi Gallery | Vestido corset com franjas de cristais (TikTok Awards) | coleção The Holy Matter, peça de coleção, sem preço (link: artemisigallery.com/theholymatter) |
 | Dd3qBZcEWgY | Misci | Conjunto blazer e calça bordados "Brasilidade" (cápsula Copa 2026) | coleção cápsula, não aparece mais no site da marca (link: misci.com) |
