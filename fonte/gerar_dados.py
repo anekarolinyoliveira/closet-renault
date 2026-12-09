@@ -62,7 +62,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Usada no BBB 26',
           'DcKCNAOkR0G': 'Lançamento Fitlegs', 'DaJhlz6kSJp': 'Feita para a Ana',
           'loja-dunia-kimono': 'Usada no BBB 26',
-          'DbtCJBzkVkN': 'Look de alfaiataria preto', 'DdFX-eqkS5B': 'Look trench camelo', 'DdOnlnyDbPG': 'Look - Rock In Rio (2º Dia)'}  # 2026-12-08: terno = um look só (pedido da Ane)
+          'DbtCJBzkVkN': 'Look - Summit Mulheres nas Profissões 2026', 'DdFX-eqkS5B': 'Look trench camelo', 'DdOnlnyDbPG': 'Look - Rock In Rio (2º Dia)'}  # 2026-12-08: terno = um look só (pedido da Ane)
 MESES = dict(zip(['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'],
                  ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro',
                   'outubro', 'novembro', 'dezembro']))
@@ -102,7 +102,7 @@ for p in posts.values():
     first, n = p['pieces'][0], len(p['pieces'])
     short = first['peca'] if n == 1 else ' + '.join(stores[:2]) + (' + mais' if len(stores) > 2 else '')
     if p['id'] == 'DbtCJBzkVkN':
-        short = 'Look de alfaiataria preto'
+        short = 'Look - Summit Mulheres nas Profissões 2026'  # novo nome (pedido 2026-12-09)
     if p['id'] == 'DdAF9y2gHfI':
         short = 'Look Rock in Rio'  # 2026-12-09: os 5 posts do Rock in Rio viraram um look só
     if p['id'] == 'DdFX-eqkS5B':
