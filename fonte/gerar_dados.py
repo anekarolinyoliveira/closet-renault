@@ -107,7 +107,7 @@ OCULTOS = {'Dd45CxUEYYm'}  # looks tirados do site a pedido (sandália Corello 2
 for _o in OCULTOS:
     posts.pop(_o, None)
 
-CAPA_ANA = {'DYs1rS_xQqt', 'DeQgd3Tkada', 'DeIGMdED5gR', 'DcJ1uNCD3A8', 'DcJvEKeETEM', 'DdXPgmqkb4X', 'DdOnlnyDbPG', 'DgbU5mFEffg', 'Dgczj4iEZpz', 'Dgig04bH3Q9', 'DgfeaHQkcbO', 'DcmidTekXPn', 'DcKCNAOkR0G'}  # foto da Ana grande na capa do cartão, foto da loja pequena no canto (pedido 2026-12-08)
+CAPA_ANA = {'DZ3sNL8kc7e', 'DYs1rS_xQqt', 'DeQgd3Tkada', 'DeIGMdED5gR', 'DcJ1uNCD3A8', 'DcJvEKeETEM', 'DdXPgmqkb4X', 'DdOnlnyDbPG', 'DgbU5mFEffg', 'Dgczj4iEZpz', 'Dgig04bH3Q9', 'DgfeaHQkcbO', 'DcmidTekXPn', 'DcKCNAOkR0G'}  # foto da Ana grande na capa do cartão, foto da loja pequena no canto (pedido 2026-12-08)
 CALCAS = {'DdKl8EdgGrp', 'DZAl5S_kW_1'}  # recortes de calça: cabide de presilha
 looks = []
 for p in posts.values():
