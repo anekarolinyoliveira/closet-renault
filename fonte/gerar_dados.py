@@ -58,7 +58,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'DdAdx1EANMo': 'Rock in Rio', 'DdArLBtAFuf': 'Rock in Rio',
           'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles', 'DbLzfGQEUk6': 'Ana - Carrie Bradshaw', 'DbL8JXQkeFl': 'Ana - Samantha Jones', 'DbMbHSdkZzt': 'Ana - Charlotte York', 'Dc1uLi6Ea8i': 'Look - Los Angeles',
           'DYs1rS_xQqt': 'Ana/Encontro', 'DYs0HXWR4Co': 'Encontro com Patricia Poeta',
-          'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Ana na Rio2C',
+          'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Ana na Rio2C', 'DZ6ZcX0Ed_G': 'Ana - Kérastase',
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Usada no BBB 26',
           'DcKCNAOkR0G': 'Lançamento Fitlegs', 'DaJhlz6kSJp': 'Feita para a Ana',
           'loja-dunia-kimono': 'Usada no BBB 26',
@@ -98,6 +98,12 @@ if cy:
     cy['date'] = '24/07'
     _ordem = ['Blusa', 'Shorts']
     cy['pieces'].sort(key=lambda x: next((i for i, k in enumerate(_ordem) if k in x['peca']), 9))
+# look Kérastase (2026-12-09): blazer + calça Kai Mondepars + scarpin Gia Francesca (2 posts de 22/06) num look só, foto do blazer como principal
+kr = posts.get('DZ6ZcX0Ed_G')
+if kr:
+    kr['date'] = '22/06'
+    _ordem = ['Blazer', 'Scarpin']
+    kr['pieces'].sort(key=lambda x: next((i for i, k in enumerate(_ordem) if k in x['peca']), 9))
 # primeira peça do terno = o blazer
 t = posts.get('DbtCJBzkVkN')
 if t:
@@ -133,6 +139,8 @@ for p in posts.values():
         short = 'Ana - Samantha Jones'
     if p['id'] == 'DbMbHSdkZzt':
         short = 'Ana - Charlotte York'
+    if p['id'] == 'DZ6ZcX0Ed_G':
+        short = 'Ana - Kérastase'
     if p['id'] == 'DZBGYI0kfIb':
         short = 'Ana na Rio2C'
     if p['id'] == 'DYs1rS_xQqt':

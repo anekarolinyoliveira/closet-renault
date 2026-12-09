@@ -98,7 +98,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 87 | DbL8JXQkeFl | 22/07 | Schutz | Scarpin Lexi Verniz Preto | 690 | schutz.com | ✅ | 🎯 [abrir](https://www.schutz.com.br/scarpin-lexi-verniz-preto/p/2212000010001U) |
 | 88 | DZ-hRQPEXJl | 24/06 | Adidas | Calça Wide Leg House of Tiro Verde | 349,99 | adidas.com.br | ✅ | 🏬 [abrir](https://www.adidas.com.br/tiro-calcas_e_leggings) |
 | 89 | DZAl5S_kW_1 | 31/05 | Adidas | Calça Stadium Três Listras Preto | 399,99 | adidas.com.br | ✅ | 🎯 [abrir](https://www.adidas.com.br/calca-esportiva-stadium-tres-listras/JL6995.html) |
-| 90 | DZ6gCO8EfH9 | 22/06 | Francesca | Scarpin Gia Rosa Antigo | 1.698 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/scarpin-gia-rosa-antigo-152671) |
+| 90 | DZ6ZcX0Ed_G | 22/06 | Francesca | Scarpin Gia Rosa Antigo | 1.698 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/scarpin-gia-rosa-antigo-152671) |
 | 91 | DZBGYI0kfIb | 31/05 | Francesca | Blazer Drax Off White (Rio2C) | 4.998 | shopfrancesca.com.br | ✅ | 🏬 [abrir](https://www.shopfrancesca.com/roupas-femininas/blazer-feminino) |
 | 92 | DZBGYI0kfIb | 31/05 | Francesca | Calça Drax Off White (Rio2C) | 2.998 | shopfrancesca.com.br | ✅ | 🏬 [abrir](https://www.shopfrancesca.com/produto/calca-drax-cafe-152804) |
 | 93 | DaqZvaAETh1 | 11/07 | Lacoste | Polo Mini-Piqué Stretch Slim Azul Escuro | 699 | lacoste.com | ✅ | 🏬 [abrir](https://www.lacoste.com/br/) |
