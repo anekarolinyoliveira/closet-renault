@@ -1,0 +1,168 @@
+"""Gera data.js (na raiz do site) a partir de fonte/pecas_inicial.md.
+
+Rodar da raiz do repositório:   python fonte/gerar_dados.py
+Depois: git add -A && git commit -m "..." && git push   (o GitHub Pages publica em ~1 min)
+
+Fotos lidas da raiz do repositório:
+  fotos/<id>.jpg         foto principal da Ana (obrigatória)
+  fotos/<id>_2.jpg ...   fotos extras da Ana no mesmo look
+  destaque/<id>.jpg      versão limpa da foto principal (se existir, o cartão usa ESTA)
+  modelo_loja/<id>.jpg   foto da loja (modelo ou produto); <id>_2.jpg = segunda foto da loja
+Também troca o ?v= do data.js no index.html, para o navegador não mostrar a lista antiga.
+"""
+import re, json, os, time
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # raiz do repositório
+MD = os.path.join(HERE, 'fonte', 'pecas_inicial.md')
+s = open(MD, encoding='utf-8').read()
+
+posts = {}
+def add(pid, piece):
+    posts.setdefault(pid, {'id': pid, 'date': '', 'pieces': []})['pieces'].append(piece)
+
+sec = ''
+for line in s.split('\n'):
+    if line.startswith('## '):
+        sec = line
+    if not line.startswith('|'):
+        continue
+    cells = [c.strip() for c in line.strip().strip('|').split('|')]
+    if cells[0] in ('#', 'Post') or set(cells[0]) <= set('-: '):
+        continue
+    if 'com loja e preço' in sec:
+        n, pid, date, loja, peca, preco, site, st, link = cells[:9]
+        m = re.search(r'\((http[^)]+)\)', link)
+        add(pid, {'loja': loja, 'peca': peca, 'preco': preco.replace('R$', '').strip(),
+                  'link': m.group(1) if m else '', 'tipo': link[:1] if m else '', 'st': st})
+        posts[pid]['date'] = date
+    elif 'Esgotadas' in sec:
+        pid, loja, peca, obs = cells[:4]
+        m = re.search(r'\(link: ([^)]+)\)', obs)
+        add(pid, {'loja': loja, 'peca': peca, 'preco': '', 'link': 'https://www.' + m.group(1) if m else '',
+                  'tipo': '🏬' if m else '', 'st': '⚠️', 'obs': re.sub(r'\s*\(link: [^)]+\)', '', obs)})
+for line in s.split('\n'):
+    m = re.match(r'- (\w[\w-]{10}) — (.+?) \((@[\w.]+)', line)
+    if m:
+        add(m.group(1), {'loja': m.group(3), 'peca': m.group(2), 'preco': '', 'link': '', 'tipo': '',
+                         'st': '🎁', 'obs': 'presente de fã, não está à venda'})
+
+# datas dos posts que não estão na tabela principal
+DATES = {'DdOnlnyDbPG': '12/09', 'DdfA5Y9ER5D': '19/09', 'Dd45CxUEYYm': '29/09', 'DeQgd3Tkada': '08/10',
+         'Dfx8O1OEbeu': '15/11', 'DbHSmf2EbeK': '22/07', 'DboWpFSj4_v': '04/08', 'DZ6ZcX0Ed_G': '22/06',
+         'Datky9kEYoW': '12/07', 'DZ-mVsfkRcs': '24/06', 'DbtCJBzkVkN': '06/08', 'DgbU5mFEffg': '01/12',
+         'Dgczj4iEZpz': '02/12', 'DgIIgLzkW21': '24/11', 'DfpXo2uEWbw': '12/11', 'De7VV_VEca5': '25/10',
+         'DeIY2WhkSid': '05/10', 'Dd3qBZcEWgY': '29/09'}
+EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR 26',
+          'Dgdu6f6Eafc': 'Ana Paula para Campari',
+          'DdAF9y2gHfI': 'Rock in Rio', 'DdAL3NTAKO-': 'Rock in Rio', 'DdARJ-RgICp': 'Rock in Rio',
+          'DdAdx1EANMo': 'Rock in Rio', 'DdArLBtAFuf': 'Rock in Rio',
+          'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles',
+          'DYs1rS_xQqt': 'Encontro com Patricia Poeta', 'DYs0HXWR4Co': 'Encontro com Patricia Poeta',
+          'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Rio2C',
+          'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Usada no BBB 26',
+          'DcKCNAOkR0G': 'Lançamento Fitlegs', 'DaJhlz6kSJp': 'Feita para a Ana',
+          'loja-dunia-kimono': 'Usada no BBB 26',
+          'DbtCJBzkVkN': 'Look de alfaiataria preto', 'DdFX-eqkS5B': 'Look trench camelo', 'DdOnlnyDbPG': 'Look blazer azul com regata branca e calça jeans'}  # 2026-12-08: terno = um look só (pedido da Ane)
+MESES = dict(zip(['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'],
+                 ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro',
+                  'outubro', 'novembro', 'dezembro']))
+
+# cupom na peça: "Nome (cupom CODIGO)" vira peca="Nome" + cupom="CODIGO" (aba Cupons, 2026-12-08)
+for p in posts.values():
+    for x in p['pieces']:
+        m = re.search(r'\s*\(cupom ([\w-]+)\)', x['peca'])
+        if m:
+            x['cupom'] = m.group(1); x['peca'] = x['peca'].replace(m.group(0), '').strip()
+        if x['preco'].strip() in ('?', '-'):
+            x['preco'] = ''
+# look do blazer azul (2026-12-09): blazer Zara + regata Rosie + jeans Mondepars num look só, data do blazer, blazer primeiro
+b = posts.get('DdOnlnyDbPG')
+if b:
+    b['date'] = '12/09'
+    b['pieces'].sort(key=lambda x: 0 if 'Blazer' in x['peca'] else (1 if 'Regata' in x['peca'] else 2))
+# primeira peça do terno = o blazer
+t = posts.get('DbtCJBzkVkN')
+if t:
+    t['pieces'].sort(key=lambda x: 0 if 'Blazer' in x['peca'] else 1)
+
+OCULTOS = {'Dd45CxUEYYm'}  # looks tirados do site a pedido (sandália Corello 2026-12-08; mule Santa Lolla voltou com link em 2026-12-09); continuam no pecas_inicial.md
+for _o in OCULTOS:
+    posts.pop(_o, None)
+
+CAPA_ANA = {'DgbU5mFEffg', 'Dgczj4iEZpz', 'Dgig04bH3Q9', 'DgfeaHQkcbO', 'DcmidTekXPn', 'DcKCNAOkR0G'}  # foto da Ana grande na capa do cartão, foto da loja pequena no canto (pedido 2026-12-08)
+CALCAS = {'DdKl8EdgGrp', 'DZAl5S_kW_1'}  # recortes de calça: cabide de presilha
+looks = []
+for p in posts.values():
+    d = p['date'] or DATES[p['id']]
+    dd, mm = d.split('/')
+    stores = []
+    for x in p['pieces']:
+        if x['loja'] not in stores:
+            stores.append(x['loja'])
+    first, n = p['pieces'][0], len(p['pieces'])
+    short = first['peca'] if n == 1 else ' + '.join(stores[:2]) + (' + mais' if len(stores) > 2 else '')
+    if p['id'] == 'DbtCJBzkVkN':
+        short = 'Look de alfaiataria preto'
+    if p['id'] == 'DdAF9y2gHfI':
+        short = 'Look Rock in Rio'  # 2026-12-09: os 5 posts do Rock in Rio viraram um look só
+    if p['id'] == 'DdFX-eqkS5B':
+        short = 'Look trench camelo'  # 2026-12-09: trench + camisa + shorts (3 posts de 09/09; óculos separado a pedido) num look só
+    if len(short) > 34:
+        short = short[:32].rstrip() + '…'
+    if p['id'] == 'DdOnlnyDbPG':
+        short = 'Look blazer azul com regata branca e calça jeans'  # nome completo no cartão, sem cortar (pedido 2026-12-09)
+    title = EVENTS.get(p['id']) or (first['peca'] if n == 1 else 'Look ' + ' + '.join(stores[:3]))
+    sub = ' · '.join(stores[:3]) + f' — {n} ' + ('peças' if n > 1 else 'peça')
+    looks.append({'id': p['id'], 'd': int(mm) * 100 + int(dd), 'mm': mm, 'title': title, 'short': short, 'sub': sub,
+                  'dateLong': 'BBB 26' if (p['id'].startswith('loja-') and d == '01/04') else f'{int(dd)} de {MESES[mm]} de 2026', 'pieces': p['pieces'],
+                  'src': 'loja' if p['id'].startswith('loja-') else 'post'})
+looks.sort(key=lambda l: -l['d'])
+
+GROUPS = [('12', 'Dezembro', 'dezembro'), ('11', 'Novembro', 'novembro'), ('10', 'Outubro', 'outubro'),
+          ('09', 'Setembro', 'setembro'), ('08', 'Agosto', 'agosto'), ('07', 'Julho', 'julho'),
+          ('06', 'Maio e junho', 'maio e junho'), ('BBB', 'BBB 26', 'do BBB 26')]
+def is_bbb(l):  # BBB 26 fica num grupo só dele, fora dos meses
+    return l['mm'] in ('01', '02', '03', '04') or EVENTS.get(l['id']) == 'Usada no BBB 26'
+racks = []
+cup = [l['id'] for l in looks if any(x.get('cupom') for x in l['pieces'])]
+# cupons: só no menu do topo (CUPONS), não nas araras do catálogo — pedido 2026-12-08
+for mm, name, long in GROUPS:
+    ids = [l['id'] for l in looks if (is_bbb(l) if mm == 'BBB' else (not is_bbb(l) and (l['mm'] == mm or (mm == '06' and l['mm'] == '05'))))]
+    if len(ids) > 18:
+        h = (len(ids) + 1) // 2
+        racks += [{'name': name + ' I', 'long': long + ' (parte 1)', 'ids': ids[:h]},
+                  {'name': name + ' II', 'long': long + ' (parte 2)', 'ids': ids[h:]}]
+    elif ids:
+        racks.append({'name': name, 'long': long, 'ids': ids})
+for l in looks:
+    del l['d'], l['mm']
+    # fotos da loja (modelo vestindo a peça ou foto do produto): modelo_loja/<id>.jpg, <id>_2.jpg ...
+    mods = [f for f in sorted(os.listdir(os.path.join(HERE, 'modelo_loja')))
+            if f.endswith('.jpg') and (f == l['id'] + '.jpg' or f.startswith(l['id'] + '_'))]
+    if mods:
+        l['modelo'] = mods
+        if l['id'] in CAPA_ANA:
+            l['capaAna'] = 1
+    extra = [f for f in sorted(os.listdir(os.path.join(HERE, 'fotos'))) if f.startswith(l['id'] + '_') and f.endswith('.jpg')]
+    if extra:
+        l['extra'] = extra  # mais fotos da Ana no mesmo look: fotos/<id>_2.jpg ...
+    if os.path.exists(os.path.join(HERE, 'destaque', l['id'] + '.jpg')):
+        l['limpa'] = 1  # foto do post sem o botão de play do reel
+    if os.path.exists(os.path.join(HERE, 'roupas', l['id'] + '.png')):
+        l['roupa'] = 2 if l['id'] in CALCAS else 1  # foto de produto recortada: pendura a roupa no cabide (2 = calça, presa pela cintura)
+missing = [l['id'] for l in looks if not os.path.exists(os.path.join(HERE, 'fotos', l['id'] + '.jpg'))]
+with open(os.path.join(HERE, 'data.js'), 'w', encoding='utf-8') as f:
+    f.write('/* Closet Renault — gerado por _build_data.py a partir de pecas_inicial.md */\n')
+    f.write('window.CLOSET_LOOKS=' + json.dumps(looks, ensure_ascii=False) + ';\n')
+    f.write('window.CLOSET_RACKS=' + json.dumps(racks, ensure_ascii=False) + ';\n')
+    f.write('window.CLOSET_CUPONS=' + json.dumps(cup, ensure_ascii=False) + ';\n')
+# versão nova do data.js no index.html (cache do navegador)
+_idx = os.path.join(HERE, 'index.html')
+_h = open(_idx, encoding='utf-8').read()
+_v = time.strftime('%Y%m%d%H%M')
+_h2 = re.sub(r'data\.js\?v=[\w]+', 'data.js?v=' + _v, _h)
+if _h2 != _h:
+    open(_idx, 'w', encoding='utf-8', newline='').write(_h2)
+print(len(looks), 'looks,', sum(len(l['pieces']) for l in looks), 'peças,',
+      sum(1 for l in looks for x in l['pieces'] if x['link']), 'com link; araras:',
+      [(r['name'], len(r['ids'])) for r in racks], 'sem foto:', missing)

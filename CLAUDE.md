@@ -1,0 +1,72 @@
+# Closet Renault — como editar o site (guia para o Claude)
+
+Este repositório É o site **closetrenault.com** (fan page não oficial @closetanarenault, looks da Ana Paula Renault com a loja de cada peça).
+Ele é publicado pelo **GitHub Pages** a partir da branch `main`, pasta raiz: **todo `git push` vai para o ar em ~1 minuto.**
+Duas pessoas editam (a Ane, dona do repositório, e a parceira que montou o site). Fale sempre em português, passo a passo, sem termos técnicos.
+
+## Regra de ouro (sempre, nesta ordem)
+1. `git pull` ANTES de mexer em qualquer coisa (a outra pessoa pode ter publicado algo).
+2. Fazer as mudanças pedidas.
+3. `python fonte/gerar_dados.py` (gera `data.js` e troca o `?v=` no `index.html`).
+4. Conferir a mensagem: "sem foto: []" tem que estar vazio.
+5. `git add -A` → `git commit -m "<o que mudou, em português>"` → `git push`.
+6. Esperar ~1 min e conferir em https://closetrenault.com (abrir o mês certo em "Todos os looks"). Se o celular mostrar o antigo: recarregar a página.
+
+Junte várias mudanças num push só quando der. Nunca use `git push --force`.
+
+## Onde fica cada coisa
+| O quê | Onde |
+|---|---|
+| Lista de peças (loja, peça, preço, link) | `fonte/pecas_inicial.md` |
+| Regras especiais (esconder look, Ana grande, juntar looks, nomes) | `fonte/gerar_dados.py` (constantes no meio do arquivo) |
+| Foto principal da Ana | `fotos/<código>.jpg` |
+| Fotos extras da Ana no mesmo look (botões "Ana 2", "Ana 3"…) | `fotos/<código>_2.jpg`, `_3.jpg`… |
+| Versão limpa da foto principal (sem botão de play) | `destaque/<código>.jpg` — **se existir, o cartão usa ESTA, não a de `fotos/`** |
+| Foto da loja (modelo ou produto) | `modelo_loja/<código>.jpg` (segunda: `<código>_2.jpg`) |
+| Gerado automaticamente — NÃO editar à mão | `data.js` |
+| Visual do site (build React) — NÃO mexer | `index.html` (só o `?v=` muda sozinho), `assets/`, `lilas/`, `recorte/`, `colagem/`, `CNAME`, `.nojekyll` |
+
+**Código do look** = o código do post do Instagram: em `instagram.com/closetanarenault/p/DdFX-eqkS5B/` o código é `DdFX-eqkS5B`.
+Mudanças de visual/layout/textos fixos do site: NÃO fazer aqui; avisar que isso é com quem montou o site.
+
+## A tabela de peças (`fonte/pecas_inicial.md`)
+Seção "Peças com loja e preço", uma linha por peça:
+```
+| # | Post | Data | Loja | Peça | Preço (R$) | Site | St | Link |
+| 128 | DboWpFSj4_v | 04/08 | Santa Lolla | Mule Couro Confort ButterCream Amarelo | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/mule-couro-confort-buttercream-3006994/p) |
+```
+- Várias linhas com o MESMO código = várias peças no MESMO look (a ordem das linhas = ordem das peças).
+- Ícone do link: 🎯 página exata da peça · 🔎 busca na loja · 🏬 página geral da loja · 📷 Instagram da marca.
+- Preço sem "R$". Preço desconhecido: deixe vazio. Cupom: escreva no nome da peça `(cupom CODIGO)` — ele vai sozinho para a aba CUPONS.
+- Seção "Esgotadas / sem preço": `| Post | Loja | Peça | Obs |` — aparece no site como esgotado/sem preço.
+- Link limpo: tire do fim do link coisas de rastreamento (`?_gl=...`, `?utm_...`, `?entry_path=...`).
+
+## Receitas (pedidos mais comuns)
+
+**Trocar link / preço de uma peça** — editar a linha em `fonte/pecas_inicial.md` (pôr 🎯 se for a página exata). Se o site da loja estiver fora do ar, use o Instagram da marca com 📷.
+
+**Peça esgotada voltou** — tirar a linha de "Esgotadas" e criar a linha na tabela principal (próximo número, data do post, preço, link 🎯).
+
+**Tirar um look do site (sem apagar)** — pôr o código em `OCULTOS = {...}` em `fonte/gerar_dados.py`. Para voltar, tirar de lá.
+
+**Trocar a foto principal da Ana** — salvar a foto nova como `fotos/<código>.jpg` (jpg; se vier png/webp, converter). Se existir `destaque/<código>.jpg`, substituir TAMBÉM (senão o cartão continua mostrando a antiga). Guarde a antiga como `fotos/_antigas/<código>.jpg` antes de substituir.
+
+**Pôr a foto da loja no cartão** — baixar a foto do produto do site da loja e salvar como `modelo_loja/<código>.jpg`.
+- Padrão: a foto da LOJA fica grande e a Ana pequenininha no canto.
+- Para o contrário (Ana grande, loja pequena no canto): pôr o código em `CAPA_ANA = {...}` em `fonte/gerar_dados.py`.
+- Dica para achar a foto: lojas Shopify respondem em `<link do produto>.js` (campo `images`); lojas Nuvemshop têm as fotos em `mitiendanube.com/.../products/...-1024-1024`. Foto com fundo transparente: pôr fundo branco.
+
+**Juntar vários posts num look só** (ex.: Rock in Rio)
+1. Em `fonte/pecas_inicial.md`, trocar o código de todas as linhas para o código de UM post (o principal); ordenar as linhas na ordem das peças.
+2. Foto nova principal → `fotos/<principal>.jpg` (e `destaque/` se existir). As fotos dos outros posts → `fotos/<principal>_2.jpg`, `_3.jpg`…
+3. Nome do look: em `EVENTS` (título ao abrir) e, se quiser o nome no cartão, um `if p['id'] == '<principal>': short = '...'` igual aos que já existem.
+4. Se a data ficar errada (o look pega a data da última linha), forçar como no bloco do `DdOnlnyDbPG`.
+
+**Separar uma peça de volta** — voltar o código original da linha dela (a foto original continua em `fotos/<código original>.jpg`) e apagar o `fotos/<principal>_N.jpg` que era dela.
+
+**Look novo** — linha(s) novas na tabela com o código do post + foto `fotos/<código>.jpg`. O mês/arara sai da data.
+
+## Cuidados
+- Nunca apagar fotos sem pedido claro; para tirar algo do site, prefira `OCULTOS`.
+- Não mexer no visual (`assets/`, `index.html` além do `?v=`).
+- Depois de publicar, sempre conferir no ar e dizer em uma frase o que mudou.
