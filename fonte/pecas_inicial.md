@@ -87,7 +87,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 76 | DbtCJBzkVkN | 06/08 | Aludra Brand | Sandália Chiara Preta | 490 | aludrabrand.com | ✅ | 🎯 [abrir](https://www.aludrabrand.com.br/collections/sandalias/products/sandalia-chiara-preta) |
 | 77 | Dbn97FhkaxX | 04/08 | Lenny Niemeyer | Camisa Easy Amarelo Mango | 628 | lennyniemeyer.com | ✅ | 🏬 [abrir](https://www.lennyniemeyer.com.br/off/roupas) |
 | 78 | Dbn97FhkaxX | 04/08 | Lenny Niemeyer | Short Comfort Tricoline Amarelo Mango | 428 | lennyniemeyer.com | ✅ | 🏬 [abrir](https://www.lennyniemeyer.com.br/off/roupas) |
-| 79 | DbHcEYikR20 | 22/07 | Loungerie | Camisola Longa Cetim Olímpia Off White | 429,90 | loungerie.com | ✅ | 🏬 [abrir](https://www.loungerie.com.br/olimpia) |
+| 79 | DbL8JXQkeFl | 22/07 | Loungerie | Camisola Longa Cetim Olímpia Off White | 429,90 | loungerie.com | ✅ | 🏬 [abrir](https://www.loungerie.com.br/olimpia) |
 | 80 | DbLzfGQEUk6 | 24/07 | Alphorria | Vestido de Festa Longo Saia Removível Pink | 3.249,90 | alphorria.com | ✅ | 🏬 [abrir](https://www.alphorria.com.br/) |
 | 81 | DbMbHSdkZzt | 24/07 | Têre Studio | Shorts Preto | 399 | studiotere.com | ✅ | 🏬 [abrir](https://www.studiotere.com/collections/best-sellers) |
 | 82 | DbMUX6OEf7q | 24/07 | Têre Studio | Blusa Zíper Preto | 478 | studiotere.com | ✅ | 🏬 [abrir](https://www.studiotere.com/collections/best-sellers) |
@@ -95,7 +95,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 84 | DbLzfGQEUk6 | 24/07 | Francesca | Jaqueta Klem Cru | 8.998 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/jaqueta-klem-cru-152659) |
 | 85 | DbLzfGQEUk6 | 25/07 | Isa Bahia | Brinco Mini Casulo Branco | 159,90 | isabahia.com | ✅ | 🏬 [abrir](https://www.isabahia.com.br/brinco) |
 | 86 | DbLzfGQEUk6 | 25/07 | Isa Bahia | Colar Mini Casulo Branco | 239,90 | isabahia.com | ✅ | 🏬 [abrir](https://www.isabahia.com.br/) |
-| 87 | DbHjMKaEfdl | 22/07 | Schutz | Scarpin Lexi Verniz Preto | 690 | schutz.com | ✅ | 🎯 [abrir](https://www.schutz.com.br/scarpin-lexi-verniz-preto/p/2212000010001U) |
+| 87 | DbL8JXQkeFl | 22/07 | Schutz | Scarpin Lexi Verniz Preto | 690 | schutz.com | ✅ | 🎯 [abrir](https://www.schutz.com.br/scarpin-lexi-verniz-preto/p/2212000010001U) |
 | 88 | DZ-hRQPEXJl | 24/06 | Adidas | Calça Wide Leg House of Tiro Verde | 349,99 | adidas.com.br | ✅ | 🏬 [abrir](https://www.adidas.com.br/tiro-calcas_e_leggings) |
 | 89 | DZAl5S_kW_1 | 31/05 | Adidas | Calça Stadium Três Listras Preto | 399,99 | adidas.com.br | ✅ | 🎯 [abrir](https://www.adidas.com.br/calca-esportiva-stadium-tres-listras/JL6995.html) |
 | 90 | DZ6gCO8EfH9 | 22/06 | Francesca | Scarpin Gia Rosa Antigo | 1.698 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/scarpin-gia-rosa-antigo-152671) |

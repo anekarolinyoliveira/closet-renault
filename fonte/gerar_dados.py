@@ -56,7 +56,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'Dgdu6f6Eafc': 'Ana Paula para Campari',
           'DdAF9y2gHfI': 'Rock in Rio', 'DdAL3NTAKO-': 'Rock in Rio', 'DdARJ-RgICp': 'Rock in Rio',
           'DdAdx1EANMo': 'Rock in Rio', 'DdArLBtAFuf': 'Rock in Rio',
-          'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles', 'DbLzfGQEUk6': 'Ana - Carrie Bradshaw', 'Dc1uLi6Ea8i': 'Look - Los Angeles',
+          'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles', 'DbLzfGQEUk6': 'Ana - Carrie Bradshaw', 'DbL8JXQkeFl': 'Ana - Samantha Jones', 'Dc1uLi6Ea8i': 'Look - Los Angeles',
           'DYs1rS_xQqt': 'Encontro com Patricia Poeta', 'DYs0HXWR4Co': 'Encontro com Patricia Poeta',
           'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Rio2C',
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Usada no BBB 26',
@@ -86,6 +86,12 @@ if cb:
     cb['date'] = '24/07'
     _ordem = ['Vestido', 'Jaqueta', 'Brinco', 'Colar', 'Sandália']
     cb['pieces'].sort(key=lambda x: next((i for i, k in enumerate(_ordem) if k in x['peca']), 9))
+# look Samantha Jones (2026-12-09): blazer Amissima + camisola Loungerie + scarpin Schutz (3 posts de julho) num look só, data e foto do blazer
+sj = posts.get('DbL8JXQkeFl')
+if sj:
+    sj['date'] = '24/07'
+    _ordem = ['Blazer', 'Camisola', 'Scarpin']
+    sj['pieces'].sort(key=lambda x: next((i for i, k in enumerate(_ordem) if k in x['peca']), 9))
 # primeira peça do terno = o blazer
 t = posts.get('DbtCJBzkVkN')
 if t:
@@ -117,6 +123,8 @@ for p in posts.values():
         short = 'Look - Los Angeles'  # 2026-12-09: camisa Cohí + shorts NK + Rino Carmim (3 posts de 03/09) num look só, foto da camisa como principal
     if p['id'] == 'DbLzfGQEUk6':
         short = 'Ana - Carrie Bradshaw'
+    if p['id'] == 'DbL8JXQkeFl':
+        short = 'Ana - Samantha Jones'
     if len(short) > 34:
         short = short[:32].rstrip() + '…'
     if p['id'] == 'DbtCJBzkVkN':
