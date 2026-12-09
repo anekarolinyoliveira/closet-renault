@@ -111,6 +111,8 @@ for p in posts.values():
         short = 'Look - Los Angeles'  # 2026-12-09: camisa Cohí + shorts NK + Rino Carmim (3 posts de 03/09) num look só, foto da camisa como principal
     if len(short) > 34:
         short = short[:32].rstrip() + '…'
+    if p['id'] == 'DbtCJBzkVkN':
+        short = 'Look - Summit Mulheres nas Profissões 2026'  # nome completo no cartão, sem cortar
     if p['id'] == 'DdOnlnyDbPG':
         short = 'Look - Rock In Rio (2º Dia)'  # 2026-12-09: blazer azul + Power Boot Bluetim (post DdNGae8kaDl) num look só, novo nome (pedido da Ane)
     title = EVENTS.get(p['id']) or (first['peca'] if n == 1 else 'Look ' + ' + '.join(stores[:3]))
