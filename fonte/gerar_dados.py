@@ -62,7 +62,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Usada no BBB 26',
           'DcKCNAOkR0G': 'Lançamento Fitlegs', 'DaJhlz6kSJp': 'Feita para a Ana',
           'loja-dunia-kimono': 'Usada no BBB 26',
-          'DbtCJBzkVkN': 'Look de alfaiataria preto', 'DdFX-eqkS5B': 'Look trench camelo', 'DdOnlnyDbPG': 'Look blazer azul com regata branca e calça jeans'}  # 2026-12-08: terno = um look só (pedido da Ane)
+          'DbtCJBzkVkN': 'Look de alfaiataria preto', 'DdFX-eqkS5B': 'Look trench camelo', 'DdOnlnyDbPG': 'Look - Rock In Rio (2º Dia)'}  # 2026-12-08: terno = um look só (pedido da Ane)
 MESES = dict(zip(['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'],
                  ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro',
                   'outubro', 'novembro', 'dezembro']))
@@ -79,7 +79,7 @@ for p in posts.values():
 b = posts.get('DdOnlnyDbPG')
 if b:
     b['date'] = '12/09'
-    b['pieces'].sort(key=lambda x: 0 if 'Blazer' in x['peca'] else (1 if 'Regata' in x['peca'] else 2))
+    b['pieces'].sort(key=lambda x: 0 if 'Blazer' in x['peca'] else (1 if 'Regata' in x['peca'] else (3 if 'Boot Bluetim' in x['peca'] else 2)))  # bota por último
 # primeira peça do terno = o blazer
 t = posts.get('DbtCJBzkVkN')
 if t:
@@ -89,7 +89,7 @@ OCULTOS = {'Dd45CxUEYYm'}  # looks tirados do site a pedido (sandália Corello 2
 for _o in OCULTOS:
     posts.pop(_o, None)
 
-CAPA_ANA = {'DgbU5mFEffg', 'Dgczj4iEZpz', 'Dgig04bH3Q9', 'DgfeaHQkcbO', 'DcmidTekXPn', 'DcKCNAOkR0G'}  # foto da Ana grande na capa do cartão, foto da loja pequena no canto (pedido 2026-12-08)
+CAPA_ANA = {'DdOnlnyDbPG', 'DgbU5mFEffg', 'Dgczj4iEZpz', 'Dgig04bH3Q9', 'DgfeaHQkcbO', 'DcmidTekXPn', 'DcKCNAOkR0G'}  # foto da Ana grande na capa do cartão, foto da loja pequena no canto (pedido 2026-12-08)
 CALCAS = {'DdKl8EdgGrp', 'DZAl5S_kW_1'}  # recortes de calça: cabide de presilha
 looks = []
 for p in posts.values():
@@ -110,7 +110,7 @@ for p in posts.values():
     if len(short) > 34:
         short = short[:32].rstrip() + '…'
     if p['id'] == 'DdOnlnyDbPG':
-        short = 'Look blazer azul com regata branca e calça jeans'  # nome completo no cartão, sem cortar (pedido 2026-12-09)
+        short = 'Look - Rock In Rio (2º Dia)'  # 2026-12-09: blazer azul + Power Boot Bluetim (post DdNGae8kaDl) num look só, novo nome (pedido da Ane)
     title = EVENTS.get(p['id']) or (first['peca'] if n == 1 else 'Look ' + ' + '.join(stores[:3]))
     sub = ' · '.join(stores[:3]) + f' — {n} ' + ('peças' if n > 1 else 'peça')
     looks.append({'id': p['id'], 'd': int(mm) * 100 + int(dd), 'mm': mm, 'title': title, 'short': short, 'sub': sub,

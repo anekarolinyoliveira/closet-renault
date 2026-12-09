@@ -38,7 +38,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 27 | DeiZostkYF6 | 15/10 | KOZZE | Óculos Lux Turtle | 99,90 | kozze.com.br | ✅ | 🎯 [abrir](https://www.kozze.com.br/produtos/lux-turtle-1oiog/) |
 | 28 | DdfoL6jkZzL | 19/09 | Bershka | Jaqueta Boxy Efeito Couro | 319 | bershka.com | ✅ | 🎯 [abrir](https://www.bershka.com/br/jaqueta-boxy-efeito-couro-c0p226926753.html) |
 | 29 | DdgpJv9EZ5q | 19/09 | Birkenstock | Mocassim Moc Lace Low | ~1.001 (€170) | birkenstock.com | ✅ | 🎯 [abrir](https://www.birkenstock.com/de-en/highwood-moc-lace-low-natural-leather/highwoodmoc-suede-naturalleather-S005400-rubber-u_1.html) |
-| 30 | DdNGae8kaDl | 12/09 | LouLoux Shoes | Power Boot Bluetim | 898 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/power-boot-bluetim) |
+| 30 | DdOnlnyDbPG | 12/09 | LouLoux Shoes | Power Boot Bluetim | 898 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/power-boot-bluetim) |
 | 31 | DdXUNJSkRwS | 16/09 | Virginia Cavalheiro | Cinto Fino Couro Aligátor Fivela Dourada | 350 | virginiacavalheiro.com.br | ✅ | 🎯 [abrir](https://www.virginiacavalheiro.com.br/cintos/couro-legitimo/cinto-fino-de-couro-aligator-com-fivela-dourada-2-0-cm) |
 | 32 | DdXPgmqkb4X | 16/09 | Damaria | Conjunto Ana Paula Azul (pijama, sob encomenda) | 399 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/pijama-ana-paula-azul-sob-encomenda-7zb2i/) |
 | 33 | DdPzZX1kaiZ | 13/09 | Aviator Nation | Moletom gola careca 5 listras | ~946,70 (US$185) | @aviatornation | ✅ | 📷 [abrir](https://www.instagram.com/aviatornation/) |
