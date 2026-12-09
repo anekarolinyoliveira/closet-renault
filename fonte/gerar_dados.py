@@ -56,7 +56,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'Dgdu6f6Eafc': 'Ana Paula para Campari',
           'DdAF9y2gHfI': 'Rock in Rio', 'DdAL3NTAKO-': 'Rock in Rio', 'DdARJ-RgICp': 'Rock in Rio',
           'DdAdx1EANMo': 'Rock in Rio', 'DdArLBtAFuf': 'Rock in Rio',
-          'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles', 'Dc1uLi6Ea8i': 'Look - Los Angeles',
+          'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles', 'DbLzfGQEUk6': 'Ana - Carrie Bradshaw', 'Dc1uLi6Ea8i': 'Look - Los Angeles',
           'DYs1rS_xQqt': 'Encontro com Patricia Poeta', 'DYs0HXWR4Co': 'Encontro com Patricia Poeta',
           'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Rio2C',
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Usada no BBB 26',
@@ -80,6 +80,12 @@ b = posts.get('DdOnlnyDbPG')
 if b:
     b['date'] = '12/09'
     b['pieces'].sort(key=lambda x: 0 if 'Blazer' in x['peca'] else (1 if 'Regata' in x['peca'] else (3 if 'Boot Bluetim' in x['peca'] else 2)))  # bota por último
+# look Carrie Bradshaw (2026-12-09): vestido Alphorria + jaqueta Francesca + brinco e colar Isa Bahia + sandália Botti (4 posts de julho) num look só, data e foto do vestido
+cb = posts.get('DbLzfGQEUk6')
+if cb:
+    cb['date'] = '24/07'
+    _ordem = ['Vestido', 'Jaqueta', 'Brinco', 'Colar', 'Sandália']
+    cb['pieces'].sort(key=lambda x: next((i for i, k in enumerate(_ordem) if k in x['peca']), 9))
 # primeira peça do terno = o blazer
 t = posts.get('DbtCJBzkVkN')
 if t:
@@ -109,6 +115,8 @@ for p in posts.values():
         short = 'Look trench camelo'  # 2026-12-09: trench + camisa + shorts (3 posts de 09/09; óculos separado a pedido) num look só
     if p['id'] == 'Dc1uLi6Ea8i':
         short = 'Look - Los Angeles'  # 2026-12-09: camisa Cohí + shorts NK + Rino Carmim (3 posts de 03/09) num look só, foto da camisa como principal
+    if p['id'] == 'DbLzfGQEUk6':
+        short = 'Ana - Carrie Bradshaw'
     if len(short) > 34:
         short = short[:32].rstrip() + '…'
     if p['id'] == 'DbtCJBzkVkN':

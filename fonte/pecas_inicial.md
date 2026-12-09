@@ -92,9 +92,9 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 81 | DbMbHSdkZzt | 24/07 | Têre Studio | Shorts Preto | 399 | studiotere.com | ✅ | 🏬 [abrir](https://www.studiotere.com/collections/best-sellers) |
 | 82 | DbMUX6OEf7q | 24/07 | Têre Studio | Blusa Zíper Preto | 478 | studiotere.com | ✅ | 🏬 [abrir](https://www.studiotere.com/collections/best-sellers) |
 | 83 | DbL8JXQkeFl | 24/07 | Amissima | Blazer Jennifer Preto | 1.590 | amissima.com | ✅ | 🏬 [abrir](https://www.amissima.com.br/vitrine.asp?categoria=CASACOS&grupo=ROUPAS) |
-| 84 | DbLs_U_kWXd | 24/07 | Francesca | Jaqueta Klem Cru | 8.998 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/jaqueta-klem-cru-152659) |
-| 85 | DbOW9TbkXdu | 25/07 | Isa Bahia | Brinco Mini Casulo Branco | 159,90 | isabahia.com | ✅ | 🏬 [abrir](https://www.isabahia.com.br/brinco) |
-| 86 | DbOW9TbkXdu | 25/07 | Isa Bahia | Colar Mini Casulo Branco | 239,90 | isabahia.com | ✅ | 🏬 [abrir](https://www.isabahia.com.br/) |
+| 84 | DbLzfGQEUk6 | 24/07 | Francesca | Jaqueta Klem Cru | 8.998 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/jaqueta-klem-cru-152659) |
+| 85 | DbLzfGQEUk6 | 25/07 | Isa Bahia | Brinco Mini Casulo Branco | 159,90 | isabahia.com | ✅ | 🏬 [abrir](https://www.isabahia.com.br/brinco) |
+| 86 | DbLzfGQEUk6 | 25/07 | Isa Bahia | Colar Mini Casulo Branco | 239,90 | isabahia.com | ✅ | 🏬 [abrir](https://www.isabahia.com.br/) |
 | 87 | DbHjMKaEfdl | 22/07 | Schutz | Scarpin Lexi Verniz Preto | 690 | schutz.com | ✅ | 🎯 [abrir](https://www.schutz.com.br/scarpin-lexi-verniz-preto/p/2212000010001U) |
 | 88 | DZ-hRQPEXJl | 24/06 | Adidas | Calça Wide Leg House of Tiro Verde | 349,99 | adidas.com.br | ✅ | 🏬 [abrir](https://www.adidas.com.br/tiro-calcas_e_leggings) |
 | 89 | DZAl5S_kW_1 | 31/05 | Adidas | Calça Stadium Três Listras Preto | 399,99 | adidas.com.br | ✅ | 🎯 [abrir](https://www.adidas.com.br/calca-esportiva-stadium-tres-listras/JL6995.html) |
@@ -146,7 +146,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | DdOnlnyDbPG | Mondepars | Bootcut Jeans (R$ 860) | esgotado |
 | Dd45CxUEYYm | Corello | Sandália Anabela Couro Nobuck Marrom (R$ 379,90) | esgotado |
 | Dfx8O1OEbeu | Ralph Lauren | Boné Vintage Polo Corduroy | fora de estoque |
-| DbHSmf2EbeK | Botti | Sandália Martu Lilás (R$ 1.988) | esgotado |
+| DbLzfGQEUk6 | Botti | Sandália Martu Lilás (R$ 1.988) | esgotado |
 | DZ6ZcX0Ed_G | Mondepars | Blazer Kai + Calça Kai Off White (3.890 / 2.490) | cor não está no site |
 | Datky9kEYoW | Francesca | Blazer Zénite Preto (R$ 999) | preto esgotado, tem off white |
 | DZ-mVsfkRcs | Reebok | Tênis F/S Hi Classic (Centauro) | modelo esgotado |
