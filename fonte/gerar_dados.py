@@ -56,7 +56,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'Dgdu6f6Eafc': 'Ana Paula para Campari',
           'DdAF9y2gHfI': 'Rock in Rio', 'DdAL3NTAKO-': 'Rock in Rio', 'DdARJ-RgICp': 'Rock in Rio',
           'DdAdx1EANMo': 'Rock in Rio', 'DdArLBtAFuf': 'Rock in Rio',
-          'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles',
+          'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles', 'Dc1uLi6Ea8i': 'Look - Los Angeles',
           'DYs1rS_xQqt': 'Encontro com Patricia Poeta', 'DYs0HXWR4Co': 'Encontro com Patricia Poeta',
           'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Rio2C',
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Usada no BBB 26',
@@ -107,6 +107,8 @@ for p in posts.values():
         short = 'Look Rock in Rio'  # 2026-12-09: os 5 posts do Rock in Rio viraram um look só
     if p['id'] == 'DdFX-eqkS5B':
         short = 'Look trench camelo'  # 2026-12-09: trench + camisa + shorts (3 posts de 09/09; óculos separado a pedido) num look só
+    if p['id'] == 'Dc1uLi6Ea8i':
+        short = 'Look - Los Angeles'  # 2026-12-09: camisa Cohí + shorts NK + Rino Carmim (3 posts de 03/09) num look só, foto da camisa como principal
     if len(short) > 34:
         short = short[:32].rstrip() + '…'
     if p['id'] == 'DdOnlnyDbPG':

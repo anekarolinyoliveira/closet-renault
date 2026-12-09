@@ -59,9 +59,9 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 48 | Dc2AccGEZis | 03/09 | ElevenByTen | Regata Kaya | 159,90 | elevenbyten.com | ✅ | 🏬 [abrir](https://elevenbyten.com.br/) |
 | 49 | Dc2AccGEZis | 03/09 | À La Garçonne | Bermuda Alfaiataria | 1.998 | alagarconne.com | ✅ | 🏬 [abrir](https://www.alagarconne.com.br/vestuario/bermudas/) |
 | 50 | Dc2AccGEZis | 03/09 | Barreto | Sandália Sabrina | 1.989 | shoesbarreto.com.br | ✅ | 🎯 [abrir](https://www.shoesbarreto.com.br/prod/17/sandalia-sabrina) |
-| 51 | Dc1f36-kQTe | 03/09 | NK Store | Shorts Alfaiataria Jump Blair | 2.390,90 | nk.com.br | ✅ | 🏬 [abrir](https://www.nk.com.br/new-in) |
-| 52 | Dc1j7-Kj_u0 | 03/09 | LouLoux Shoes | Rino Carmim | 749 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/rino-carmim) |
 | 53 | Dc1uLi6Ea8i | 03/09 | Cohí | Camisa Oversized Busan Rosa Claro | 750 | cohi.com.br | ✅ | 🎯 [abrir](https://www.cohi.com.br/produtos/camisa-oversized-busan11111) |
+| 51 | Dc1uLi6Ea8i | 03/09 | NK Store | Shorts Alfaiataria Jump Blair | 2.390,90 | nk.com.br | ✅ | 🏬 [abrir](https://www.nk.com.br/new-in) |
+| 52 | Dc1uLi6Ea8i | 03/09 | LouLoux Shoes | Rino Carmim | 749 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/rino-carmim) |
 | 54 | DcpKVbfgLUZ | 29/08 | Misci | Bolsa Mamis Pirarucu | 6.180 | misci.com.br | ✅ | 🎯 [abrir](https://www.misci.com/bolsa-mamis-pirarucu-000415002/p) |
 | 55 | DckQ8TtEbtF | 27/08 | Mondepars | Boné Azul Marinho | 269 | mondepars.com | ✅ | 🎯 [abrir](https://www.mondepars.com/products/bone-azul-marinho) |
 | 56 | DcO20iakf0b | 19/08 | Agayu Brand | Camiseta "Eu sou da Bahia…" Branca | 129 | agayubrand.com.br | ✅ | 🏬 [abrir](https://www.agayubrand.com.br/produtos1/camisetas/) |
