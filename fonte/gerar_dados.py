@@ -53,7 +53,7 @@ DATES = {'DdOnlnyDbPG': '12/09', 'DdfA5Y9ER5D': '19/09', 'Dd45CxUEYYm': '29/09',
          'Dgczj4iEZpz': '02/12', 'DgIIgLzkW21': '24/11', 'DfpXo2uEWbw': '12/11', 'De7VV_VEca5': '25/10',
          'DeIY2WhkSid': '05/10', 'Dd3qBZcEWgY': '29/09'}
 EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR 26',
-          'Dgdu6f6Eafc': 'Ana Paula para Campari',
+          'Dgdu6f6Eafc': 'Ana Paula Renault para Campari',
           'DdAF9y2gHfI': 'Rock in Rio', 'DdAL3NTAKO-': 'Rock in Rio', 'DdARJ-RgICp': 'Rock in Rio',
           'DdAdx1EANMo': 'Rock in Rio', 'DdArLBtAFuf': 'Rock in Rio',
           'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles', 'DbLzfGQEUk6': 'Ana - Carrie Bradshaw', 'DbL8JXQkeFl': 'Ana - Samantha Jones', 'DbMbHSdkZzt': 'Ana - Charlotte York', 'Dc1uLi6Ea8i': 'Look - Los Angeles',
