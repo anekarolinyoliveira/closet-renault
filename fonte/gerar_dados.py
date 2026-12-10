@@ -61,7 +61,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Ana na Rio2C', 'DZ6ZcX0Ed_G': 'Ana - Kérastase', 'DZ-hRQPEXJl': 'Adidas + Reebok',
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Usada no BBB 26',
           'DcKCNAOkR0G': 'Lançamento Fitlegs', 'DaJhlz6kSJp': 'Feita para a Ana',
-          'loja-dunia-kimono': 'Usada no BBB 26', 'loja-fitlegs-princess': 'Fitlegs no BBB 26', 'loja-damaria-rosa': 'Damaria no BBB 26', 'loja-sertao-amuleto': 'Sertão Encantado no BBB 26', 'loja-rshype-quimono-preto': 'RS Hype no BBB 26',
+          'loja-dunia-kimono': 'Usada no BBB 26', 'loja-fitlegs-princess': 'Fitlegs no BBB 26', 'loja-damaria-rosa': 'Damaria no BBB 26', 'loja-sertao-amuleto': 'Sertão Encantado no BBB 26', 'loja-rshype-quimono-preto': 'RS Hype no BBB 26', 'loja-agayu-iemanja': 'Agayu Brand no BBB 26',
           'DbtCJBzkVkN': 'Look - Summit Mulheres nas Profissões 2026', 'DdFX-eqkS5B': 'Look trench camelo', 'DdOnlnyDbPG': 'Look - Rock In Rio (2º Dia)'}  # 2026-12-08: terno = um look só (pedido da Ane)
 MESES = dict(zip(['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'],
                  ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro',
@@ -139,6 +139,8 @@ for p in posts.values():
         short = 'Ana - Samantha Jones'
     if p['id'] == 'DbMbHSdkZzt':
         short = 'Ana - Charlotte York'
+    if p['id'] == 'loja-agayu-iemanja':
+        short = 'Agayu Brand'  # 2026-12-10: as peças Agayu do BBB 26 (camiseta Iemanjá + moletom Xangô) num look só
     if p['id'] == 'loja-rshype-quimono-preto':
         short = 'RS Hype'  # 2026-12-10: as peças RS Hype do BBB 26 (quimono preto + quimono branco + camisa Ella) num look só
     if p['id'] == 'loja-sertao-amuleto':
