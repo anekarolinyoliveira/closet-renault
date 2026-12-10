@@ -133,6 +133,9 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 122 | loja-rshype-quimono-preto | 01/04 | RS Hype | Quimono Linho Puro Bordado Branco | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-branco/) |
 | 123 | loja-rshype-quimono-preto | 01/04 | RS Hype | Camisa Ella Bordada | 598 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/camisa-ella-bordada/) |
 | 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Love Fly Yellow | 498 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/love-flyes-yellow) |
+| 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Power Boot Bluetim | 898 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/power-boot-bluetim) |
+| 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Salto Alto Coque Banana Pop Art | 798 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/coque-banana) |
+| 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Howdy |  | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/howdy) |
 | 125 | Dgczj4iEZpz | 02/12 | Insider Store | Blusa Segunda Pele Manga Longa Skin Cropped | 145 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/skin-cropped-long-sleeve) |
 | 126 | Dgczj4iEZpz | 02/12 | Insider Store | Saia Envelope Breeze | 198 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/saia-envelope-breeze) |
 | 127 | DeQgd3Tkada | 08/10 | Lela Brandão Co. | Camisetão Orgulhosamente Brasileira | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-orgulhosamente-brasileira) |
