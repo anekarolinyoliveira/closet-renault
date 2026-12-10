@@ -182,6 +182,9 @@ cup = [l['id'] for l in looks if any(x.get('cupom') for x in l['pieces'])]
 # cupons: só no menu do topo (CUPONS), não nas araras do catálogo — pedido 2026-12-08
 for mm, name, long in GROUPS:
     ids = [l['id'] for l in looks if (is_bbb(l) if mm == 'BBB' else (not is_bbb(l) and (l['mm'] == mm or (mm == '06' and l['mm'] == '05'))))]
+    if mm == 'BBB':  # ordem da aba BBB 26 (pedido da Ane, 2026-12-10); os que não estão na lista vêm depois, na ordem de sempre
+        _ordem_bbb = ['DaguesNkbV4', 'loja-damaria-rosa', 'loja-fitlegs-princess', 'loja-rshype-quimono-preto', 'loja-agayu-iemanja', 'loja-sertao-amuleto']
+        ids.sort(key=lambda i: _ordem_bbb.index(i) if i in _ordem_bbb else len(_ordem_bbb))
     if len(ids) > 18:
         h = (len(ids) + 1) // 2
         racks += [{'name': name + ' I', 'long': long + ' (parte 1)', 'ids': ids[:h]},
