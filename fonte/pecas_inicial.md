@@ -128,7 +128,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 117 | loja-sertao-amuleto | 01/04 | Sertão Encantado | Amuleto Cilibrina | 464 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/amuleto-cilibrina) |
 | 118 | loja-sertao-lenco | 01/04 | Sertão Encantado | Lenço Sertão Brasileiro (Lenço Sol) | 118,80 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/lenco-sertao-brasileiro-pronta-entrega) |
 | 119 | loja-fitlegs-princess | 01/04 | Fitlegs | Macacão Lycra Princess Preto | 499 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/macacao-lycra-preto-princess) |
-| 120 | loja-fitlegs-twist | 01/04 | Fitlegs | Macacão Twist Shiny Secret Garden Sky | 356,30 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/macacao-twist-shiny-secret-garden-sky) |
+| 120 | loja-fitlegs-princess | 01/04 | Fitlegs | Macacão Twist Shiny Secret Garden Sky | 356,30 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/macacao-twist-shiny-secret-garden-sky) |
 | 121 | loja-rshype-quimono-preto | 01/04 | RS Hype | Quimono Linho Puro Bordado Preto | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-preto/) |
 | 122 | loja-rshype-quimono-branco | 01/04 | RS Hype | Quimono Linho Puro Bordado Branco | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-branco/) |
 | 123 | loja-rshype-ella | 01/04 | RS Hype | Camisa Ella Bordada | 598 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/camisa-ella-bordada/) |
