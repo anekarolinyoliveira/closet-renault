@@ -122,7 +122,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 111 | loja-dunia-kimono | 20/03 | Atelier Dunia Oliveira | Kimono Longo com Aplicações L'amour ("Kimono da Ana Paula") | 500 | duniaoliveira.com.br | ✅ | 🎯 [abrir](https://www.duniaoliveira.com.br/produtos/kimono-longo-com-aplicacoes-lamour/) |
 | 112 | loja-agayu-iemanja | 01/04 | Agayu Brand | Camiseta Cria de Iemanjá | 129 | agayubrand.com.br | ✅ | 🎯 [abrir](https://agayubrand.com.br/produtos/cria-de-iemanja/) |
 | 113 | loja-agayu-iemanja | 01/04 | Agayu Brand | Moletom Oxês do Rei Xangô | 239 | agayubrand.com.br | ✅ | 🎯 [abrir](https://agayubrand.com.br/produtos/casaco-moletom-oxes-do-rei-xango/) |
-| 114 | loja-asaye-bone | 01/04 | Galeria Asaye | Boné Desarmar Cores | 100 | asaye.com.br | ✅ | 🎯 [abrir](https://www.asaye.com.br/produtos/bone-desarmar-cores/) |
+| 114 | DaguesNkbV4 | 07/07 | Galeria Asaye | Boné Desarmar Cores | 100 | asaye.com.br | ✅ | 🎯 [abrir](https://www.asaye.com.br/produtos/bone-desarmar-cores/) |
 | 115 | loja-damaria-rosa | 01/04 | Damaria | Conjunto Ana Paula Rosa (pijama) | 449 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/pijama-ana-paula-1dx83/) |
 | 116 | loja-damaria-rosa | 01/04 | Damaria | Conjunto Ana Paula Vermelho Listra Larga (pijama) | 449 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/pijama-ana-paula-vermelho-listra-larga-hr9z4/) |
 | 117 | loja-sertao-amuleto | 01/04 | Sertão Encantado | Amuleto Cilibrina | 464 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/amuleto-cilibrina) |

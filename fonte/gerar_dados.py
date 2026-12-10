@@ -139,6 +139,8 @@ for p in posts.values():
         short = 'Ana - Samantha Jones'
     if p['id'] == 'DbMbHSdkZzt':
         short = 'Ana - Charlotte York'
+    if p['id'] == 'DaguesNkbV4':
+        short = 'Galeria Asaye'  # 2026-12-10: as peças Asaye do BBB 26 (camiseta Desarmar Cores + boné Desarmar Cores) num look só
     if p['id'] == 'loja-agayu-iemanja':
         short = 'Agayu Brand'  # 2026-12-10: as peças Agayu do BBB 26 (camiseta Iemanjá + moletom Xangô) num look só
     if p['id'] == 'loja-rshype-quimono-preto':
