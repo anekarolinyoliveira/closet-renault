@@ -90,7 +90,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 79 | DbL8JXQkeFl | 22/07 | Loungerie | Camisola Longa Cetim Olímpia Off White | 429,90 | loungerie.com | ✅ | 🏬 [abrir](https://www.loungerie.com.br/olimpia) |
 | 80 | DbLzfGQEUk6 | 24/07 | Alphorria | Vestido de Festa Longo Saia Removível Pink | 3.249,90 | alphorria.com | ✅ | 🏬 [abrir](https://www.alphorria.com.br/) |
 | 82 | DbMbHSdkZzt | 24/07 | Têre Studio | Blusa Zíper Preto | 478 | studiotere.com | ✅ | 🎯 [abrir](https://www.studiotere.com/products/blusa-ziper) |
-| 81 | DbMbHSdkZzt | 24/07 | Têre Studio | Shorts Preto | 399 | studiotere.com | ✅ | 🏬 [abrir](https://www.studiotere.com/collections/best-sellers) |
+| 81 | DbMbHSdkZzt | 24/07 | Têre Studio | Shorts Alfaiataria Preto | 479,90 | studiotere.com | ✅ | 🎯 [abrir](https://www.studiotere.com/products/shorts-cinza?variant=47307198529707) |
 | 83 | DbL8JXQkeFl | 24/07 | Amissima | Blazer Jennifer Preto | 1.590 | amissima.com | ✅ | 🏬 [abrir](https://www.amissima.com.br/vitrine.asp?categoria=CASACOS&grupo=ROUPAS) |
 | 84 | DbLzfGQEUk6 | 24/07 | Francesca | Jaqueta Klem Cru | 8.998 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/jaqueta-klem-cru-152659) |
 | 85 | DbLzfGQEUk6 | 25/07 | Isa Bahia | Brinco Mini Casulo Branco | 159,90 | isabahia.com | ✅ | 🏬 [abrir](https://www.isabahia.com.br/brinco) |
