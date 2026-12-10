@@ -126,6 +126,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 115 | loja-damaria-rosa | 01/04 | Damaria | Conjunto Ana Paula Rosa (pijama) | 449 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/pijama-ana-paula-1dx83/) |
 | 116 | loja-damaria-rosa | 01/04 | Damaria | Conjunto Ana Paula Vermelho Listra Larga (pijama) | 449 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/pijama-ana-paula-vermelho-listra-larga-hr9z4/) |
 | 116 | loja-damaria-rosa | 01/04 | Damaria | Conjunto Ana Paula Azul (pijama, sob encomenda) | 399 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/pijama-ana-paula-azul-sob-encomenda-7zb2i/) |
+| 133 | loja-damaria-rosa | 01/04 | Damaria | Camisa Anna Brownie | 349 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/camisa-anna-brownie/) |
 | 117 | loja-sertao-amuleto | 01/04 | Sertão Encantado | Amuleto Cilibrina | 464 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/amuleto-cilibrina) |
 | 118 | loja-sertao-amuleto | 01/04 | Sertão Encantado | Lenço Sertão Brasileiro (Lenço Sol) | 118,80 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/lenco-sertao-brasileiro-pronta-entrega) |
 | 119 | loja-fitlegs-princess | 01/04 | Fitlegs | Macacão Lycra Princess Preto | 499 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/macacao-lycra-preto-princess) |
