@@ -131,6 +131,11 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 118 | loja-sertao-amuleto | 01/04 | Sertão Encantado | Lenço Sertão Brasileiro (Lenço Sol) | 118,80 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/lenco-sertao-brasileiro-pronta-entrega) |
 | 119 | loja-fitlegs-princess | 01/04 | Fitlegs | Macacão Lycra Princess Preto | 499 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/macacao-lycra-preto-princess) |
 | 120 | loja-fitlegs-princess | 01/04 | Fitlegs | Macacão Twist Shiny Secret Garden Sky | 356,30 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/macacao-twist-shiny-secret-garden-sky) |
+| 134 | loja-fitlegs-princess | 01/04 | Fitlegs | Top Cropped Shiny Tie Dye Brisa Azul | 159,20 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/top-cropped-shiny-tie-dye-brisa-azul) |
+| 135 | loja-fitlegs-princess | 01/04 | Fitlegs | Top Cropped Shiny Bronze Glow | 179 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/top-cropped-shiny-bronze-glow) |
+| 136 | loja-fitlegs-princess | 01/04 | Fitlegs | Legging Shiny Bronze Glow | 269 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/legging-shiny-bronze-glow) |
+| 137 | loja-fitlegs-princess | 01/04 | Fitlegs | Top Basic Shiny Poder da Selva Black | 199 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/top-basic-shiny-poder-da-selva-black) |
+| 138 | loja-fitlegs-princess | 01/04 | Fitlegs | Legging Shiny Poder da Selva Black | 325 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/legging-shiny-poder-da-selva-black) |
 | 121 | loja-rshype-quimono-preto | 01/04 | RS Hype | Quimono Linho Puro Bordado Preto | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-preto/) |
 | 122 | loja-rshype-quimono-preto | 01/04 | RS Hype | Quimono Linho Puro Bordado Branco | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-branco/) |
 | 123 | loja-rshype-quimono-preto | 01/04 | RS Hype | Camisa Ella Bordada | 598 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/camisa-ella-bordada/) |
