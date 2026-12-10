@@ -123,6 +123,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 112 | loja-agayu-iemanja | 01/04 | Agayu Brand | Camiseta Cria de Iemanjá | 129 | agayubrand.com.br | ✅ | 🎯 [abrir](https://agayubrand.com.br/produtos/cria-de-iemanja/) |
 | 113 | loja-agayu-iemanja | 01/04 | Agayu Brand | Moletom Oxês do Rei Xangô | 239 | agayubrand.com.br | ✅ | 🎯 [abrir](https://agayubrand.com.br/produtos/casaco-moletom-oxes-do-rei-xango/) |
 | 114 | DaguesNkbV4 | 07/07 | Galeria Asaye | Boné Desarmar Cores | 100 | asaye.com.br | ✅ | 🎯 [abrir](https://www.asaye.com.br/produtos/bone-desarmar-cores/) |
+| 139 | DaguesNkbV4 | 07/07 | Galeria Asaye | Camiseta Duo Core Preta | 189,90 | asaye.com.br | ✅ | 🎯 [abrir](https://www.asaye.com.br/produtos/camiseta-duo-core-preta/) |
 | 115 | loja-damaria-rosa | 01/04 | Damaria | Conjunto Ana Paula Rosa (pijama) | 449 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/pijama-ana-paula-1dx83/) |
 | 116 | loja-damaria-rosa | 01/04 | Damaria | Conjunto Ana Paula Vermelho Listra Larga (pijama) | 449 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/pijama-ana-paula-vermelho-listra-larga-hr9z4/) |
 | 116 | loja-damaria-rosa | 01/04 | Damaria | Conjunto Ana Paula Azul (pijama, sob encomenda) | 399 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/pijama-ana-paula-azul-sob-encomenda-7zb2i/) |
