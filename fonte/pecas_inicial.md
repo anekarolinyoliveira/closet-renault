@@ -131,6 +131,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 117 | loja-sertao-amuleto | 01/04 | Sertão Encantado | Amuleto Cilibrina | 464 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/amuleto-cilibrina) |
 | 118 | loja-sertao-amuleto | 01/04 | Sertão Encantado | Lenço Sertão Brasileiro (Lenço Sol) | 118,80 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/lenco-sertao-brasileiro-pronta-entrega) |
 | 140 | loja-sertao-amuleto | 01/04 | Sertão Encantado | Lenço Cavalo Sandro | 118,80 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/esgotado-lenco-cavalo-sandro) |
+| 141 | loja-sertao-amuleto | 01/04 | Sertão Encantado | Lenço Feitiço | 118,80 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/lenco-feitico-pronta-entrega) |
 | 119 | loja-fitlegs-princess | 01/04 | Fitlegs | Macacão Lycra Princess Preto | 499 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/macacao-lycra-preto-princess) |
 | 120 | loja-fitlegs-princess | 01/04 | Fitlegs | Macacão Twist Shiny Secret Garden Sky | 356,30 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/macacao-twist-shiny-secret-garden-sky) |
 | 134 | loja-fitlegs-princess | 01/04 | Fitlegs | Top Cropped Shiny Tie Dye Brisa Azul | 159,20 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/top-cropped-shiny-tie-dye-brisa-azul) |
