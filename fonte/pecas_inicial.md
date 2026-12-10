@@ -162,7 +162,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | Dfx8O1OEbeu | Ralph Lauren | Boné Vintage Polo Corduroy | fora de estoque |
 | DbLzfGQEUk6 | Botti | Sandália Martu Lilás (R$ 1.988) | esgotado |
 | DZ6ZcX0Ed_G | Mondepars | Blazer Kai + Calça Kai Off White (3.890 / 2.490) | cor não está no site |
-| Datky9kEYoW | Francesca | Blazer Zénite Preto (R$ 999) | preto esgotado, tem off white |
+| Datky9kEYoW | Francesca | Blazer Zénite Preto (R$ 999) | esgotado no site (outlet); dá para pedir "Avise-me" (link: shopfrancesca.com/produto/blazer-zenite-preto-152332) |
 | DZ-hRQPEXJl | Reebok | Tênis F/S Hi Classic (Centauro) | modelo esgotado |
 | DbtCJBzkVkN | WTNB | Blazer Kokuhaku | sem preço |
 | DgbU5mFEffg | Artemisi Gallery | Vestido corset com franjas de cristais (TikTok Awards) | coleção The Holy Matter, peça de coleção, sem preço (link: artemisigallery.com/theholymatter) |
