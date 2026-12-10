@@ -59,7 +59,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'Dcuf1WAETbg': 'Premiere de Practical Magic 2, Los Angeles', 'DdHW2WlkSC7': 'Premiere em Los Angeles', 'DbLzfGQEUk6': 'Ana - Carrie Bradshaw', 'DbL8JXQkeFl': 'Ana - Samantha Jones', 'DbMbHSdkZzt': 'Ana - Charlotte York', 'Dc1uLi6Ea8i': 'Look - Los Angeles',
           'DYs1rS_xQqt': 'Ana/Encontro', 'DYs0HXWR4Co': 'Encontro com Patricia Poeta',
           'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Ana na Rio2C', 'DZ6ZcX0Ed_G': 'Ana - Kérastase', 'DZ-hRQPEXJl': 'Adidas + Reebok',
-          'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Usada no BBB 26',
+          'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Galeria Asaye no BBB 26',
           'DcKCNAOkR0G': 'Lançamento Fitlegs', 'DaJhlz6kSJp': 'Feita para a Ana',
           'loja-dunia-kimono': 'Atelier Dunia Oliveira no BBB 26', 'loja-louloux-loveflyes': 'LouLoux Shoes no BBB 26', 'loja-fitlegs-princess': 'Fitlegs no BBB 26', 'loja-damaria-rosa': 'Damaria no BBB 26', 'loja-sertao-amuleto': 'Sertão Encantado no BBB 26', 'loja-rshype-quimono-preto': 'RS Hype no BBB 26', 'loja-agayu-iemanja': 'Agayu Brand no BBB 26',
           'DbtCJBzkVkN': 'Look - Summit Mulheres nas Profissões 2026', 'DdFX-eqkS5B': 'Look trench camelo', 'DdOnlnyDbPG': 'Look - Rock In Rio (2º Dia)'}  # 2026-12-08: terno = um look só (pedido da Ane)
@@ -180,7 +180,7 @@ GROUPS = [('12', 'Dezembro', 'dezembro'), ('11', 'Novembro', 'novembro'), ('10',
           ('09', 'Setembro', 'setembro'), ('08', 'Agosto', 'agosto'), ('07', 'Julho', 'julho'),
           ('06', 'Maio e junho', 'maio e junho'), ('BBB', 'BBB 26', 'do BBB 26')]
 def is_bbb(l):  # BBB 26 fica num grupo só dele, fora dos meses
-    return l['mm'] in ('01', '02', '03', '04') or EVENTS.get(l['id']) == 'Usada no BBB 26'
+    return l['mm'] in ('01', '02', '03', '04') or EVENTS.get(l['id'], '').endswith('BBB 26')  # título "... no BBB 26" também leva para a aba
 racks = []
 cup = [l['id'] for l in looks if any(x.get('cupom') for x in l['pieces'])]
 # cupons: só no menu do topo (CUPONS), não nas araras do catálogo — pedido 2026-12-08
