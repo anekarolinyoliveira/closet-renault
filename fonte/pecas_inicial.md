@@ -105,7 +105,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 94 | DagGybRkTVu | 07/07 | ViX Paula Hermanny | Top Tri Paralelo Pixie Tidal Wave | 449 | vixbrasil.com | ✅ | 🏬 [abrir](https://www.vixbrasil.com/collections/top-tri-paralelo) |
 | 95 | DagGybRkTVu | 07/07 | ViX Paula Hermanny | Calcinha Pixie Brazillian Tidal Wave | 449 | vixbrasil.com | ✅ | 🏬 [abrir](https://www.vixbrasil.com/praia/biquinis) |
 | 96 | DaYJBX2Ebgg | 04/07 | Zara | Vestido Assimétrico com Renda Branco Marfim | 154,50 | zara.com | ✅ | 🎯 [abrir](https://www.zara.com/br/pt/vestido-assimetrico-com-renda-zw-collection-p05919900.html) |
-| 97 | DaRUceaEcwC | 01/07 | RS Hype | Calça Alfaiataria Augusta Puro Areia | 498 | rshype.com.br | ✅ | 🏬 [abrir](https://rshype.com.br/categoria-produto/linho/) |
+| 97 | DaRUceaEcwC | 01/07 | RS Hype | Calça Alfaiataria Augusta Puro Areia | 498 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-alfaiataria-reta-de-linho-puro-areia-augusta/) |
 | 98 | DaItqaKER_g | 28/06 | Amapô Jeans | Calça Boca de Sino Jeans Bruto Blue | 721 | amapojeans.com.br | ✅ | 🏬 [abrir](https://amapojeans.com.br/collections/boca-de-sino) |
 | 99 | DZ3sNL8kc7e | 21/06 | LouLoux Shoes | Pixel (colorido) | 549 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/pixel) |
 | 100 | DZu_PRtkULg | 18/06 | Universal Music Store | Camiseta Rita Lee Bruxa Preta | 99,90 | umusicstore.com | ✅ | 🎯 [abrir](https://www.umusicstore.com/camiseta-rita-lee-bruxa-5597/p) |
