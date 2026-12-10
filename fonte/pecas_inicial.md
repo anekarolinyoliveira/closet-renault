@@ -101,7 +101,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 90 | DZ6ZcX0Ed_G | 22/06 | Francesca | Scarpin Gia Rosa Antigo | 1.698 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/scarpin-gia-rosa-antigo-152671) |
 | 91 | DZBGYI0kfIb | 31/05 | Francesca | Blazer Drax Off White (Rio2C) | 4.998 | shopfrancesca.com.br | ✅ | 🏬 [abrir](https://www.shopfrancesca.com/roupas-femininas/blazer-feminino) |
 | 92 | DZBGYI0kfIb | 31/05 | Francesca | Calça Drax Off White (Rio2C) | 2.998 | shopfrancesca.com.br | ✅ | 🏬 [abrir](https://www.shopfrancesca.com/produto/calca-drax-cafe-152804) |
-| 93 | DaqZvaAETh1 | 11/07 | Lacoste | Polo Mini-Piqué Stretch Slim Azul Escuro | 699 | lacoste.com | ✅ | 🏬 [abrir](https://www.lacoste.com/br/) |
+| 93 | DaqZvaAETh1 | 11/07 | Lacoste | Polo Mini-Piqué Stretch Slim Azul Escuro | 729 | lacoste.com | ✅ | 🎯 [abrir](https://www.lacoste.com/br/lacoste/feminino/vestu%C3%A1rio/polos/PF5462-23.html?color=166) |
 | 94 | DagGybRkTVu | 07/07 | ViX Paula Hermanny | Top Tri Paralelo Pixie Tidal Wave | 449 | vixbrasil.com | ✅ | 🏬 [abrir](https://www.vixbrasil.com/collections/top-tri-paralelo) |
 | 95 | DagGybRkTVu | 07/07 | ViX Paula Hermanny | Calcinha Pixie Brazillian Tidal Wave | 449 | vixbrasil.com | ✅ | 🏬 [abrir](https://www.vixbrasil.com/praia/biquinis) |
 | 96 | DaYJBX2Ebgg | 04/07 | Zara | Vestido Assimétrico com Renda Branco Marfim | 154,50 | zara.com | ✅ | 🎯 [abrir](https://www.zara.com/br/pt/vestido-assimetrico-com-renda-zw-collection-p05919900.html) |
