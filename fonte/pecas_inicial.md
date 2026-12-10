@@ -130,8 +130,8 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 119 | loja-fitlegs-princess | 01/04 | Fitlegs | Macacão Lycra Princess Preto | 499 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/macacao-lycra-preto-princess) |
 | 120 | loja-fitlegs-princess | 01/04 | Fitlegs | Macacão Twist Shiny Secret Garden Sky | 356,30 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/macacao-twist-shiny-secret-garden-sky) |
 | 121 | loja-rshype-quimono-preto | 01/04 | RS Hype | Quimono Linho Puro Bordado Preto | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-preto/) |
-| 122 | loja-rshype-quimono-branco | 01/04 | RS Hype | Quimono Linho Puro Bordado Branco | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-branco/) |
-| 123 | loja-rshype-ella | 01/04 | RS Hype | Camisa Ella Bordada | 598 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/camisa-ella-bordada/) |
+| 122 | loja-rshype-quimono-preto | 01/04 | RS Hype | Quimono Linho Puro Bordado Branco | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-branco/) |
+| 123 | loja-rshype-quimono-preto | 01/04 | RS Hype | Camisa Ella Bordada | 598 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/camisa-ella-bordada/) |
 | 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Love Fly Yellow | 498 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/love-flyes-yellow) |
 | 125 | Dgczj4iEZpz | 02/12 | Insider Store | Blusa Segunda Pele Manga Longa Skin Cropped | 145 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/skin-cropped-long-sleeve) |
 | 126 | Dgczj4iEZpz | 02/12 | Insider Store | Saia Envelope Breeze | 198 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/saia-envelope-breeze) |
