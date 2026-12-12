@@ -109,7 +109,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 98 | DaItqaKER_g | 28/06 | Amapô Jeans | Calça Boca de Sino Jeans Bruto Blue | 721 | amapojeans.com.br | ✅ | 🏬 [abrir](https://amapojeans.com.br/collections/boca-de-sino) |
 | 99 | DZ3sNL8kc7e | 21/06 | LouLoux Shoes | Pixel (colorido) | 549 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/pixel) |
 | 100 | DZu_PRtkULg | 18/06 | Universal Music Store | Camiseta Rita Lee Bruxa Preta | 99,90 | umusicstore.com | ✅ | 🎯 [abrir](https://www.umusicstore.com/camiseta-rita-lee-bruxa-5597/p) |
-| 101 | DZn8-8QEar_ | 15/06 | Universal Music Store | Camiseta Rita Lee Bruxa Amarela | 89,90 | umusicstore.com | ✅ | 🏬 [abrir](https://www.umusicstore.com/vestuario/camiseta/rita-lee?map=c%2Cc%2Cb%2CproductClusterIds) |
+| 101 | DZn8-8QEar_ | 15/06 | Universal Music Store | Camiseta Rita Lee Bruxa Amarela | 89,90 | umusicstore.com | ✅ | 🎯 [abrir](https://www.umusicstore.com/camiseta-rita-lee-bruxa-1799/p) |
 | 102 | DY6CydXERDP | 28/05 | LINI | Blusa Moletom Maeva Off White | 998 | linibrazil.com | ✅ | 🏬 [abrir](https://linibrazil.com/shop/tops-e-blusas) |
 | 103 | DY5IARqkXjO | 28/05 | LINI | Blazer Apoline Off White | 2.498 | linibrazil.com | ✅ | 🏬 [abrir](https://linibrazil.com/alfaiataria/) |
 | 104 | DY5IARqkXjO | 28/05 | LINI | Calça Apoline Off White | 1.198 | linibrazil.com | ✅ | 🏬 [abrir](https://linibrazil.com/alfaiataria/) |
