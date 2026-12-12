@@ -70,7 +70,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 59 | Dcuf1WAETbg | 31/08 | Argalji | Vestido Escultura (premiere Practical Magic 2) | 6.900 | argalji.com.br | ✅ | 🏬 [abrir](https://www.argalji.com.br/) |
 | 60 | DcohYyiACRh | 29/08 | Loungerie | Camisa Manga Longa Cetim Taylor Ecru | 249,90 | loungerie.com.br | ✅ | 🎯 [abrir](https://www.loungerie.com.br/camisa-manga-longa-cetim-taylor-ecru-15-08-0038-993/p) |
 | 61 | DcohYyiACRh | 29/08 | Loungerie | Calça Cetim Taylor Ecru | 249,90 | loungerie.com.br | ✅ | 🎯 [abrir](https://www.loungerie.com.br/calca-cetim-taylor-ecru-25-01-0063-993/p) |
-| 62 | Dci2G_ykbBl | 26/08 | Lança Perfume | Blusa Alongada de Malha | 543 | lancaperfume.com.br | ✅ | 🏬 [abrir](https://www.lancaperfume.com.br/) |
+| 62 | Dci2G_ykbBl | 26/08 | Lança Perfume | Blusa Alongada de Malha | 543 | lancaperfume.com.br | ✅ | 🎯 [abrir](https://www.lancaperfume.com.br/blusa-alongada-de-malha-502bl010094/p) |
 | 63 | DcbcYlpkfCD | 24/08 | Mondepars | Gravata Pina | 3.310 | mondepars.com.br | ✅ | 🎯 [abrir](https://www.mondepars.com/products/gravata-pina-preta) |
 | 64 | DcbcYlpkfCD | 24/08 | Mondepars | Camisa Dua Box | 1.690 | mondepars.com.br | ✅ | 🏬 [abrir](https://www.mondepars.com/collections/all) |
 | 65 | DcbcYlpkfCD | 24/08 | Mondepars | Blazer Kai Lapela Dupla | 4.890 | mondepars.com.br | ✅ | 🏬 [abrir](https://www.mondepars.com/collections/all) |
