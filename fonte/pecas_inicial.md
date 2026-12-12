@@ -73,7 +73,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 62 | Dci2G_ykbBl | 26/08 | Lança Perfume | Blusa Alongada de Malha | 543 | lancaperfume.com.br | ✅ | 🎯 [abrir](https://www.lancaperfume.com.br/blusa-alongada-de-malha-502bl010094/p) |
 | 63 | DcbcYlpkfCD | 24/08 | Mondepars | Gravata Pina | 3.310 | mondepars.com.br | ✅ | 🎯 [abrir](https://www.mondepars.com/products/gravata-pina-preta) |
 | 64 | DcbcYlpkfCD | 24/08 | Mondepars | Camisa Dua Box | 1.690 | mondepars.com.br | ✅ | 🏬 [abrir](https://www.mondepars.com/collections/all) |
-| 65 | DcbcYlpkfCD | 24/08 | Mondepars | Blazer Kai Lapela Dupla | 4.890 | mondepars.com.br | ✅ | 🏬 [abrir](https://www.mondepars.com/collections/all) |
+| 65 | DcbcYlpkfCD | 24/08 | Mondepars | Blazer Kai Lapela Dupla | 4.890 | mondepars.com.br | ✅ | 🎯 [abrir](https://www.mondepars.com/products/blazer-kai-lapela-dupla) |
 | 66 | DcbcYlpkfCD | 24/08 | Mondepars | Calça Kai | 2.490 | mondepars.com.br | ✅ | 🏬 [abrir](https://www.mondepars.com/collections/all) |
 | 67 | DcbcYlpkfCD | 24/08 | Vicenza | Slingback Olivia Preto | 695 | vicenza.com.br | ✅ | 🎯 [abrir](https://www.vicenza.com.br/slingback-olivia-preto/p/P1170600020004U) |
 | 68 | DcKCNAOkR0G | 17/08 | Fitlegs | Blusa Cacharrel Dedinho Solaris Black (cupom RENAULT10) | 299 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/blusa-cacharrel-dedinho-solaris-black) |
