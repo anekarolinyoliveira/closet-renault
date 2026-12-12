@@ -65,7 +65,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 54 | DcpKVbfgLUZ | 29/08 | Misci | Bolsa Mamis Pirarucu | 6.180 | misci.com.br | ✅ | 🎯 [abrir](https://www.misci.com/bolsa-mamis-pirarucu-000415002/p) |
 | 55 | DckQ8TtEbtF | 27/08 | Mondepars | Boné Azul Marinho | 269 | mondepars.com | ✅ | 🎯 [abrir](https://www.mondepars.com/products/bone-azul-marinho) |
 | 56 | DcO20iakf0b | 19/08 | Agayu Brand | Camiseta "Eu sou da Bahia…" Branca | 129 | agayubrand.com.br | ✅ | 🎯 [abrir](https://agayubrand.com.br/produtos/eu-sou-da-bahia-0734bb42-d57f-4d54-8204-ae2af481018a/) |
-| 57 | DcmoFxLEQTo | 28/08 | RS Hype | Calça Fiji Areia | 419 | rshype.com.br | ✅ | 🏬 [abrir](https://rshype.com.br/categoria-produto/ver-tudo/calca/) |
+| 57 | DcmoFxLEQTo | 28/08 | RS Hype | Calça Fiji Areia | 419 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-fiji-areia/) |
 | 58 | DcmidTekXPn | 28/08 | Sertão Encantado | Camiseta Sertão Brasileiro (marrom) | 209 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://www.sertaoencantado.com.br/produtos/esgotada-camiseta-sertao-brasileiro) |
 | 59 | Dcuf1WAETbg | 31/08 | Argalji | Vestido Escultura (premiere Practical Magic 2) | 6.900 | argalji.com.br | ✅ | 🏬 [abrir](https://www.argalji.com.br/) |
 | 60 | DcohYyiACRh | 29/08 | Loungerie | Camisa Manga Longa Cetim Taylor Ecru | 249,90 | loungerie.com.br | ✅ | 🎯 [abrir](https://www.loungerie.com.br/camisa-manga-longa-cetim-taylor-ecru-15-08-0038-993/p) |
