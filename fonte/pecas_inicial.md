@@ -110,7 +110,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 99 | DZ3sNL8kc7e | 21/06 | LouLoux Shoes | Pixel (colorido) | 549 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/pixel) |
 | 100 | DZu_PRtkULg | 18/06 | Universal Music Store | Camiseta Rita Lee Bruxa Preta | 99,90 | umusicstore.com | ✅ | 🎯 [abrir](https://www.umusicstore.com/camiseta-rita-lee-bruxa-5597/p) |
 | 101 | DZn8-8QEar_ | 15/06 | Universal Music Store | Camiseta Rita Lee Bruxa Amarela | 89,90 | umusicstore.com | ✅ | 🎯 [abrir](https://www.umusicstore.com/camiseta-rita-lee-bruxa-1799/p) |
-| 102 | DY6CydXERDP | 28/05 | LINI | Blusa Moletom Maeva Off White | 998 | linibrazil.com | ✅ | 🏬 [abrir](https://linibrazil.com/shop/tops-e-blusas) |
+| 102 | DY6CydXERDP | 28/05 | LINI | Blusa Moletom Maeva Off White | 998 | liniofficial.com | ✅ | 🎯 [abrir](https://liniofficial.com/produtos/blusa-maeva-off-white/) |
 | 103 | DY5IARqkXjO | 28/05 | LINI | Blazer Apoline Off White | 2.498 | liniofficial.com | ✅ | 🎯 [abrir](https://liniofficial.com/produtos/blazer-apoline-off-white/) |
 | 104 | DY5IARqkXjO | 28/05 | LINI | Calça Apoline Off White | 1.198 | liniofficial.com | ✅ | 🎯 [abrir](https://liniofficial.com/produtos/calca-apoline-off-white/) |
 | 105 | DYs1rS_xQqt | 23/05 | Jardin | Camisa Oversized Rosa Goiaba | 689 | use-jardin.com.br | ✅ | 🏬 [abrir](https://use-jardin.com.br/) |
