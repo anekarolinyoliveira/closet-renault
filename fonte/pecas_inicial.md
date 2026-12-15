@@ -153,7 +153,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 125 | Dgczj4iEZpz | 02/12 | Insider Store | Blusa Segunda Pele Manga Longa Skin Cropped | 145 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/skin-cropped-long-sleeve) |
 | 126 | Dgczj4iEZpz | 02/12 | Insider Store | Saia Envelope Breeze | 198 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/saia-envelope-breeze) |
 | 142 | Dg6XNKWRVzr | 14/12 | Polo Ralph Lauren | Boné Masculino Preto (Iguatemi 365) | 430 | iguatemi365.com | ✅ | 🎯 [abrir](https://www.iguatemi365.com/bone-masculino-68596-311290/p) |
-| 143 | loja-rshype-fiji-dez | 15/12 | RS Hype | Calça Fiji Areia | 419 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-fiji-areia/) |
+| 143 | Dg_BWJlEdbN | 15/12 | RS Hype | Calça Fiji Areia | 419 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-fiji-areia/) |
 | 127 | DeQgd3Tkada | 08/10 | Lela Brandão Co. | Camisetão Orgulhosamente Brasileira | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-orgulhosamente-brasileira) |
 | 128 | DboWpFSj4_v | 04/08 | Santa Lolla | Mule Couro Confort ButterCream Amarelo | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/mule-couro-confort-buttercream-3006994/p) |
 
