@@ -121,7 +121,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 107 | DYs1rS_xQqt | 23/05 | LouLoux Shoes | Salto Alto Coque Banana Pop Art | 798 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/coque-banana) |
 | 108 | DaJhlz6kSJp | 28/06 | Erica Rosa | Camisa de Linho Brasil (sob encomenda) | 1.599 | @ericarosa.capsula | 📞 | 📷 [abrir](https://www.instagram.com/ericarosa.capsula/) |
 | 109 | Dagk_E6kaj9 | 07/07 | Sertão Encantado | Bota Sabiá (5 pares; cupom ANAMUSASERTAO) | 2.222 | WhatsApp da loja | 📞 | 🏬 [abrir](https://sertaoencantado.com.br/) |
-| 110 | DYtM6dzxUqe | 23/05 | Bruno Glad Atelier | Quadro "Bruxa Espelhada" | 279 | brunoglad.art.br | ✅ | 🏬 [abrir](https://www.brunoglad.art.br/madeira/esotericos/bruxas/) |
+| 110 | DYtM6dzxUqe | 23/05 | Bruno Glad Atelier | Quadro "Bruxa Espelhada" (30 cm) | 207 | brunoglad.art.br | ✅ | 🎯 [abrir](https://www.brunoglad.art.br/produtos/bruxa-espelhada-30cm-alt/) |
 | 111 | loja-dunia-kimono | 20/03 | Atelier Dunia Oliveira | Kimono Longo com Aplicações L'amour ("Kimono da Ana Paula") | 500 | duniaoliveira.com.br | ✅ | 🎯 [abrir](https://www.duniaoliveira.com.br/produtos/kimono-longo-com-aplicacoes-lamour/) |
 | 112 | loja-agayu-iemanja | 01/04 | Agayu Brand | Camiseta Cria de Iemanjá | 129 | agayubrand.com.br | ✅ | 🎯 [abrir](https://agayubrand.com.br/produtos/cria-de-iemanja/) |
 | 113 | loja-agayu-iemanja | 01/04 | Agayu Brand | Moletom Oxês do Rei Xangô | 239 | agayubrand.com.br | ✅ | 🎯 [abrir](https://agayubrand.com.br/produtos/casaco-moletom-oxes-do-rei-xango/) |
