@@ -175,7 +175,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 
 ## Presentes de fã / peça promocional (não à venda)
 - DgYniBtEUrN — Boné Verbena Botanicals "Maria's Island" (brinde do filme)
-- DgIIgLzkW21 — Boné "Gostosas tomam cerveja…" (@perolaseamor_)
+- DgIIgLzkW21 — Boné "Gostosas tomam cerveja…" (@perolaseamor_) [link: https://www.instagram.com/perolaseamor_/]
 - DfpXo2uEWbw — Boné "Patricinha de Boteco" (@tenhouma)
 - De7VV_VEca5 — Boné "Samba é Reza" (@bordaebordados)
 

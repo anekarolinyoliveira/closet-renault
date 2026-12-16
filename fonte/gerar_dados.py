@@ -43,8 +43,13 @@ for line in s.split('\n'):
 for line in s.split('\n'):
     m = re.match(r'- (\w[\w-]{10}) — (.+?) \((@[\w.]+)', line)
     if m:
-        add(m.group(1), {'loja': m.group(3), 'peca': m.group(2), 'preco': '', 'link': '', 'tipo': '',
-                         'st': '🎁', 'obs': 'presente de fã, não está à venda'})
+        lk = re.search(r'\[link: (http[^\]]+)\]', line)  # presente com link do Instagram de quem fez (pedido da Ane, 2026-12-16)
+        if lk:
+            add(m.group(1), {'loja': m.group(3), 'peca': m.group(2), 'preco': '', 'link': lk.group(1), 'tipo': '📷',
+                             'st': '🎁', 'obs': ''})
+        else:
+            add(m.group(1), {'loja': m.group(3), 'peca': m.group(2), 'preco': '', 'link': '', 'tipo': '',
+                             'st': '🎁', 'obs': 'presente de fã, não está à venda'})
 
 # datas dos posts que não estão na tabela principal
 DATES = {'DdOnlnyDbPG': '12/09', 'DdfA5Y9ER5D': '19/09', 'Dd45CxUEYYm': '29/09', 'DeQgd3Tkada': '08/10',
