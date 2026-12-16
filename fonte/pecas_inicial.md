@@ -105,7 +105,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 91 | DZBGYI0kfIb | 31/05 | Francesca | Blazer Drax Off White (Rio2C) | 4.998 | shopfrancesca.com.br | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/blazer-drax-off-white-152569) |
 | 92 | DZBGYI0kfIb | 31/05 | Francesca | Calça Drax Off White (Rio2C) | 2.998 | shopfrancesca.com.br | ✅ | 🏬 [abrir](https://www.shopfrancesca.com/produto/calca-drax-cafe-152804) |
 | 93 | DaqZvaAETh1 | 11/07 | Lacoste | Polo Mini-Piqué Stretch Slim Azul Escuro | 729 | lacoste.com | ✅ | 🎯 [abrir](https://www.lacoste.com/br/lacoste/feminino/vestu%C3%A1rio/polos/PF5462-23.html?color=166) |
-| 94 | DagGybRkTVu | 07/07 | ViX Paula Hermanny | Top Tri Paralelo Pixie Tidal Wave | 449 | vixbrasil.com | ✅ | 🏬 [abrir](https://www.vixbrasil.com/collections/top-tri-paralelo) |
+| 94 | DagGybRkTVu | 07/07 | ViX Paula Hermanny | Top Tri Paralelo Pixie Tidal Wave | 449 | vixbrasil.com | ✅ | 🎯 [abrir](https://www.vixbrasil.com/products/top-tri-paralelo-pixie-tidal-wave) |
 | 95 | DagGybRkTVu | 07/07 | ViX Paula Hermanny | Calcinha Pixie Brazillian Tidal Wave | 449 | vixbrasil.com | ✅ | 🏬 [abrir](https://www.vixbrasil.com/praia/biquinis) |
 | 96 | DaYJBX2Ebgg | 04/07 | Zara | Vestido Assimétrico com Renda Branco Marfim | 154,50 | zara.com | ✅ | 🎯 [abrir](https://www.zara.com/br/pt/vestido-assimetrico-com-renda-zw-collection-p05919900.html) |
 | 97 | DaRUceaEcwC | 01/07 | RS Hype | Calça Alfaiataria Augusta Puro Areia | 498 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-alfaiataria-reta-de-linho-puro-areia-augusta/) |
