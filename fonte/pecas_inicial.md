@@ -154,6 +154,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 126 | Dgczj4iEZpz | 02/12 | Insider Store | Saia Envelope Breeze | 198 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/saia-envelope-breeze) |
 | 142 | Dg6XNKWRVzr | 14/12 | Polo Ralph Lauren | Boné Masculino Preto (Iguatemi 365) | 430 | iguatemi365.com | ✅ | 🎯 [abrir](https://www.iguatemi365.com/bone-masculino-68596-311290/p) |
 | 143 | Dg_BWJlEdbN | 15/12 | RS Hype | Calça Fiji Areia | 419 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-fiji-areia/) |
+| 144 | DcEc_Uzkbyi | 15/08 | Sertão Encantado | Camiseta Galo 7 Raios | 146,30 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/galo-7-raios-1m5fx/) |
 | 127 | DeQgd3Tkada | 08/10 | Lela Brandão Co. | Camisetão Orgulhosamente Brasileira | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-orgulhosamente-brasileira) |
 | 128 | DboWpFSj4_v | 04/08 | Santa Lolla | Mule Couro Confort ButterCream Amarelo | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/mule-couro-confort-buttercream-3006994/p) |
 
@@ -173,6 +174,10 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | DgbU5mFEffg | Artemisi Gallery | Vestido corset com franjas de cristais (TikTok Awards) | coleção The Holy Matter, peça de coleção, sem preço (link: artemisigallery.com/theholymatter) |
 | Dd3qBZcEWgY | Misci | Conjunto blazer e calça bordados "Brasilidade" (cápsula Copa 2026) | coleção cápsula, não aparece mais no site da marca (link: misci.com) |
 | DgYniBtEUrN | Warner Bros. | Boné Verbena Botanicals "Maria's Island" | esgotado (brinde do filme) |
+| DcEc_Uzkbyi | Fitlegs | Segunda pele estampa de sol | estampa exclusiva, não está à venda |
+| DcEc_Uzkbyi | Nega Lora Acessórios | Brincos dourados | peça não localizada no site (link: negaloraacessorios.com) |
+| DcEc_Uzkbyi | RS Hype | Calça Aladim Liocel | não está mais no site (link: rshype.com.br) |
+| DcEc_Uzkbyi | LouLoux Shoes | Rino Mamba | peça não localizada no site (link: loulouxshoes.com.br) |
 
 ## Presentes de fã / peça promocional (não à venda)
 - DgIIgLzkW21 — Boné "Gostosas tomam cerveja…" (@perolaseamor_) [link: https://www.instagram.com/perolaseamor_/]
@@ -183,7 +188,6 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 
 ## Looks citados sem a peça detalhada
 - DdCSUDYkZMF — Rock in Rio: D-AURA, ElevenByTen, Virginia Cavalheiro, LouLoux, Misci (detalhados nas linhas 42–46; no site é UM look só, DdAF9y2gHfI, desde 2026-12-09)
-- DcEc_Uzkbyi — SP2B: Nega Lora, Galo 7 Raios (Sertão Encantado), Fitlegs (estampa exclusiva), Calça Aladim Liocel (RS Hype), Rino Mamba (LouLoux)
 - DbBsMctERZW — Erica Rosa, RS Hype, Havaianas
 - Db6opCqEW7p — Broche WTNB, Blazer Paullie Alfaiataria, Vestido Sol Brand, Bota Aludra
 - DfpHS3ZkTZI — Das Haus: Camiseta da Princesa + Cinto de Nossa Senhora
