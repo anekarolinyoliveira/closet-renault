@@ -81,7 +81,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 70 | DcJvEKeETEM | 17/08 | Galeria Asaye | Camiseta Arara Branca | 210 | asaye.com.br | ✅ | 🎯 [abrir](https://www.asaye.com.br/produtos/camiseta-club-5c4hv/) |
 | 71 | DaguesNkbV4 | 07/07 | Galeria Asaye | Camiseta Desarmar Cores Branca | 189,90 | asaye.com.br | ✅ | 🎯 [abrir](https://www.asaye.com.br/produtos/camiseta-desarmar-cores/) |
 | 72 | Db6opCqEW7p | 11/08 | WTNB (Glassy) | Broche Coração Flecha (vidro soprado, peça única) | 6.000 | wtnb.com | ✅ | 📷 [abrir](https://www.instagram.com/wtnb_______/) |
-| 72b | Db6opCqEW7p | 11/08 | Aludra Brand | Bota | | aludrabrand.com.br | ✅ | 🏬 [abrir](https://www.aludrabrand.com.br/) |
+| 72b | Db6opCqEW7p | 11/08 | Aludra Brand | Bota Alba Preta | 396 | aludrabrand.com.br | ✅ | 🎯 [abrir](https://www.aludrabrand.com.br/products/bota-alba-preta) |
 | 72c | Db6opCqEW7p | 11/08 | Paullie Alfaiataria | Blazer | | instagram.com | ✅ | 📷 [abrir](https://www.instagram.com/paullie_alfaiataria/) |
 | 72d | Db6opCqEW7p | 11/08 | Sol Brand | Vestido Cetim Longo Sol x Thaise Juriatti Preto | 898 | solbrand.com.br | ✅ | 🏬 [abrir](https://www.solbrand.com.br/) |
 | 73 | DbtCJBzkVkN | 06/08 | AC Gromann | Calça Alfaiataria Ampla Preto | 1.090 | acgromann.com | ✅ | 🎯 [abrir](https://www.acgromann.com/produtos/calca-alfaiataria-ampla-preta-26) |
