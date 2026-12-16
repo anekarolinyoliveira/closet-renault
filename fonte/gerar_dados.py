@@ -56,7 +56,7 @@ DATES = {'DdOnlnyDbPG': '12/09', 'DdfA5Y9ER5D': '19/09', 'Dd45CxUEYYm': '29/09',
          'Dfx8O1OEbeu': '15/11', 'DbHSmf2EbeK': '22/07', 'DboWpFSj4_v': '04/08', 'DZ6ZcX0Ed_G': '22/06',
          'Datky9kEYoW': '12/07', 'DZ-mVsfkRcs': '24/06', 'DbtCJBzkVkN': '06/08', 'DgbU5mFEffg': '01/12',
          'Dgczj4iEZpz': '02/12', 'DgIIgLzkW21': '24/11', 'DfpXo2uEWbw': '12/11', 'De7VV_VEca5': '25/10',
-         'DeIY2WhkSid': '05/10', 'Dd3qBZcEWgY': '29/09', 'DgYniBtEUrN': '28/11'}
+         'DeIY2WhkSid': '05/10', 'Dd3qBZcEWgY': '29/09', 'DgYniBtEUrN': '30/11'}
 EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR 26',
           'Dgdu6f6Eafc': 'Ana Paula Renault para Campari',
           'DdAF9y2gHfI': 'Rock in Rio', 'DdAL3NTAKO-': 'Rock in Rio', 'DdARJ-RgICp': 'Rock in Rio',
