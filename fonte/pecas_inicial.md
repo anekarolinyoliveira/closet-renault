@@ -157,6 +157,8 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 144 | DcEc_Uzkbyi | 15/08 | Sertão Encantado | Camiseta Galo 7 Raios | 146,30 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/galo-7-raios-1m5fx/) |
 | 145 | DcEc_Uzkbyi | 15/08 | LouLoux Shoes | Rino Mamba | 749 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/rino-mamba) |
 | 146 | DcEc_Uzkbyi | 15/08 | Fitlegs | Blusa Cacharrel Dedinho Solaris Black | 299 | fitlegs.com.br | ✅ | 🎯 [abrir](https://www.fitlegs.com.br/products/blusa-cacharrel-dedinho-solaris-black) |
+| 147 | DcEc_Uzkbyi | 15/08 | Nega Lora Acessórios | Brincos dourados |  | negaloraacessorios.com | ✅ | 🏬 [abrir](https://www.negaloraacessorios.com/) |
+| 148 | DcEc_Uzkbyi | 15/08 | RS Hype | Calça Aladim Liocel |  | rshype.com.br | ✅ | 🏬 [abrir](https://rshype.com.br/) |
 | 127 | DeQgd3Tkada | 08/10 | Lela Brandão Co. | Camisetão Orgulhosamente Brasileira | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-orgulhosamente-brasileira) |
 | 128 | DboWpFSj4_v | 04/08 | Santa Lolla | Mule Couro Confort ButterCream Amarelo | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/mule-couro-confort-buttercream-3006994/p) |
 
@@ -176,8 +178,6 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | DgbU5mFEffg | Artemisi Gallery | Vestido corset com franjas de cristais (TikTok Awards) | coleção The Holy Matter, peça de coleção, sem preço (link: artemisigallery.com/theholymatter) |
 | Dd3qBZcEWgY | Misci | Conjunto blazer e calça bordados "Brasilidade" (cápsula Copa 2026) | coleção cápsula, não aparece mais no site da marca (link: misci.com) |
 | DgYniBtEUrN | Warner Bros. | Boné Verbena Botanicals "Maria's Island" | esgotado (brinde do filme) |
-| DcEc_Uzkbyi | Nega Lora Acessórios | Brincos dourados | peça não localizada no site (link: negaloraacessorios.com) |
-| DcEc_Uzkbyi | RS Hype | Calça Aladim Liocel | não está mais no site (link: rshype.com.br) |
 
 ## Presentes de fã / peça promocional (não à venda)
 - DgIIgLzkW21 — Boné "Gostosas tomam cerveja…" (@perolaseamor_) [link: https://www.instagram.com/perolaseamor_/]
