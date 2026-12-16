@@ -172,9 +172,9 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | DbtCJBzkVkN | WTNB | Blazer Kokuhaku | sem preço |
 | DgbU5mFEffg | Artemisi Gallery | Vestido corset com franjas de cristais (TikTok Awards) | coleção The Holy Matter, peça de coleção, sem preço (link: artemisigallery.com/theholymatter) |
 | Dd3qBZcEWgY | Misci | Conjunto blazer e calça bordados "Brasilidade" (cápsula Copa 2026) | coleção cápsula, não aparece mais no site da marca (link: misci.com) |
+| DgYniBtEUrN | Warner Bros. | Boné Verbena Botanicals "Maria's Island" | esgotado (brinde do filme) |
 
 ## Presentes de fã / peça promocional (não à venda)
-- DgYniBtEUrN — Boné Verbena Botanicals "Maria's Island" (brinde do filme)
 - DgIIgLzkW21 — Boné "Gostosas tomam cerveja…" (@perolaseamor_) [link: https://www.instagram.com/perolaseamor_/]
 - DfpXo2uEWbw — Boné "Patricinha de Boteco" (@tenhouma) [link: https://www.instagram.com/tenhouma/]
 - De7VV_VEca5 — Boné "Samba é Reza" (@bordaebordados) [link: https://www.instagram.com/bordaebordados/]

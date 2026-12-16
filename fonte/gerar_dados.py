@@ -56,7 +56,7 @@ DATES = {'DdOnlnyDbPG': '12/09', 'DdfA5Y9ER5D': '19/09', 'Dd45CxUEYYm': '29/09',
          'Dfx8O1OEbeu': '15/11', 'DbHSmf2EbeK': '22/07', 'DboWpFSj4_v': '04/08', 'DZ6ZcX0Ed_G': '22/06',
          'Datky9kEYoW': '12/07', 'DZ-mVsfkRcs': '24/06', 'DbtCJBzkVkN': '06/08', 'DgbU5mFEffg': '01/12',
          'Dgczj4iEZpz': '02/12', 'DgIIgLzkW21': '24/11', 'DfpXo2uEWbw': '12/11', 'De7VV_VEca5': '25/10',
-         'DeIY2WhkSid': '05/10', 'Dd3qBZcEWgY': '29/09'}
+         'DeIY2WhkSid': '05/10', 'Dd3qBZcEWgY': '29/09', 'DgYniBtEUrN': '28/11'}
 EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR 26',
           'Dgdu6f6Eafc': 'Ana Paula Renault para Campari',
           'DdAF9y2gHfI': 'Rock in Rio', 'DdAL3NTAKO-': 'Rock in Rio', 'DdARJ-RgICp': 'Rock in Rio',
@@ -66,7 +66,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Ana na Rio2C', 'DZ6ZcX0Ed_G': 'Ana - Kérastase', 'DZ-hRQPEXJl': 'Adidas + Reebok',
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Galeria Asaye no BBB 26',
           'DcKCNAOkR0G': 'Lançamento Fitlegs', 'DaJhlz6kSJp': 'Feita para a Ana',
-          'loja-dunia-kimono': 'Atelier Dunia Oliveira no BBB 26', 'loja-louloux-loveflyes': 'LouLoux Shoes no BBB 26', 'loja-negalora-bbb': 'Nega Lora Acessórios no BBB 26', 'Dg6XNKWRVzr': 'Boné Polo Ralph Lauren', 'Dg_BWJlEdbN': 'Calça Fiji RS Hype', 'loja-fitlegs-princess': 'Fitlegs no BBB 26', 'loja-damaria-rosa': 'Damaria no BBB 26', 'loja-sertao-amuleto': 'Sertão Encantado no BBB 26', 'loja-rshype-quimono-preto': 'RS Hype no BBB 26', 'loja-agayu-iemanja': 'Agayu Brand no BBB 26',
+          'loja-dunia-kimono': 'Atelier Dunia Oliveira no BBB 26', 'loja-louloux-loveflyes': 'LouLoux Shoes no BBB 26', 'loja-negalora-bbb': 'Nega Lora Acessórios no BBB 26', 'Dg6XNKWRVzr': 'Boné Polo Ralph Lauren', 'DgYniBtEUrN': 'Boné Warner Bros.', 'Dg_BWJlEdbN': 'Calça Fiji RS Hype', 'loja-fitlegs-princess': 'Fitlegs no BBB 26', 'loja-damaria-rosa': 'Damaria no BBB 26', 'loja-sertao-amuleto': 'Sertão Encantado no BBB 26', 'loja-rshype-quimono-preto': 'RS Hype no BBB 26', 'loja-agayu-iemanja': 'Agayu Brand no BBB 26',
           'DbtCJBzkVkN': 'Look - Summit Mulheres nas Profissões 2026', 'DdFX-eqkS5B': 'Look trench camelo', 'DdOnlnyDbPG': 'Look - Rock In Rio (2º Dia)'}  # 2026-12-08: terno = um look só (pedido da Ane)
 MESES = dict(zip(['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'],
                  ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro',
@@ -148,6 +148,8 @@ for p in posts.values():
         short = 'Galeria Asaye'  # 2026-12-10: as peças Asaye do BBB 26 (camiseta Desarmar Cores + boné Desarmar Cores) num look só
     if p['id'] == 'Dg_BWJlEdbN':
         short = 'Calça Fiji RS Hype'  # 2026-12-15: look novo de dezembro (foto do Drive da Ane), post Dg_BWJlEdbN
+    if p['id'] == 'DgYniBtEUrN':
+        short = 'Boné Warner Bros.'  # 2026-12-16: look novo de novembro (foto do Drive da Ane), esgotado
     if p['id'] == 'Dg6XNKWRVzr':
         short = 'Boné Polo Ralph Lauren'  # 2026-12-14: look novo de dezembro (foto do Drive da Ane), post Dg6XNKWRVzr
     if p['id'] == 'loja-negalora-bbb':
