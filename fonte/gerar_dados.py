@@ -208,6 +208,9 @@ for mm, name, long in GROUPS:
     if mm == 'BBB':  # ordem da aba BBB 26 (pedido da Ane, 2026-12-10); os que não estão na lista vêm depois, na ordem de sempre
         _ordem_bbb = ['DaguesNkbV4', 'loja-damaria-rosa', 'loja-fitlegs-princess', 'loja-rshype-quimono-preto', 'loja-negalora-bbb', 'loja-amapo-reta', 'loja-agayu-iemanja', 'loja-sertao-amuleto']
         ids.sort(key=lambda i: _ordem_bbb.index(i) if i in _ordem_bbb else len(_ordem_bbb))
+    if mm == '07':  # ordem da aba Julho (pedido da Ane, 2026-12-16): Calça Augusta no lugar do Blazer Zénite
+        _ordem_jul = ['DbL8JXQkeFl', 'DbLzfGQEUk6', 'DbMbHSdkZzt', 'DaRUceaEcwC', 'Datky9kEYoW', 'DaqZvaAETh1', 'DagGybRkTVu', 'Dagk_E6kaj9', 'DaYJBX2Ebgg']
+        ids.sort(key=lambda i: _ordem_jul.index(i) if i in _ordem_jul else len(_ordem_jul))
     if mm == '06':  # ordem da aba Maio e junho (pedido da Ane, 2026-12-16); os que não estão na lista vêm depois, na ordem de sempre
         _ordem_mj = ['DZBGYI0kfIb', 'DZ6ZcX0Ed_G', 'DY5IARqkXjO', 'DYs1rS_xQqt', 'DZu_PRtkULg', 'DZn8-8QEar_', 'DY6CydXERDP', 'DZAl5S_kW_1', 'DaItqaKER_g', 'DZ-hRQPEXJl', 'DaJhlz6kSJp', 'DYtM6dzxUqe']
         ids.sort(key=lambda i: _ordem_mj.index(i) if i in _ordem_mj else len(_ordem_mj))
