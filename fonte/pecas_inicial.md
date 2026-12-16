@@ -166,6 +166,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 150 | loja-amapo-reta | 01/04 | Amapô Jeans | Calça Reta Jeans Azul Médio | 689 | amapojeans.com.br | ✅ | 🎯 [abrir](https://amapojeans.com.br/products/calca-reta-jeans-azul-medio-2) |
 | 151 | DZ6ZcX0Ed_G | 22/06 | Mondepars | Blazer Kai Creme | 3.890 | mondepars.com | ✅ | 🎯 [abrir](https://www.mondepars.com/products/blazer-kai-creme) |
 | 152 | DZ6ZcX0Ed_G | 22/06 | Mondepars | Calça Kai Creme | 2.490 | mondepars.com | ✅ | 🎯 [abrir](https://www.mondepars.com/products/calca-kai-creme) |
+| 153 | DZ-hRQPEXJl | 24/06 | Reebok | Tênis Reebok Freestyle Hi Feminino |  | reebok.com.br | ✅ | 🎯 [abrir](https://www.reebok.com.br/tenis-reebok-frestyle-hi-feminino-100258947wfshbc-1/p?idsku=23877) |
 | 127 | DeQgd3Tkada | 08/10 | Lela Brandão Co. | Camisetão Orgulhosamente Brasileira | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-orgulhosamente-brasileira) |
 | 128 | DboWpFSj4_v | 04/08 | Santa Lolla | Mule Couro Confort ButterCream Amarelo | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/mule-couro-confort-buttercream-3006994/p) |
 
@@ -179,7 +180,6 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | Dfx8O1OEbeu | Ralph Lauren | Boné Vintage Polo Corduroy | fora de estoque |
 | DbLzfGQEUk6 | Botti | Sandália Martu Lilás (R$ 1.988) | esgotado |
 | Datky9kEYoW | Francesca | Blazer Zénite Preto (R$ 999) | esgotado no site (outlet); dá para pedir "Avise-me" (link: shopfrancesca.com/produto/blazer-zenite-preto-152332) |
-| DZ-hRQPEXJl | Reebok | Tênis F/S Hi Classic (Centauro) | modelo esgotado |
 | DbtCJBzkVkN | WTNB | Blazer Kokuhaku | sem preço |
 | DgbU5mFEffg | Artemisi Gallery | Vestido corset com franjas de cristais (TikTok Awards) | coleção The Holy Matter, peça de coleção, sem preço (link: artemisigallery.com/theholymatter) |
 | Dd3qBZcEWgY | Misci | Conjunto blazer e calça bordados "Brasilidade" (cápsula Copa 2026) | coleção cápsula, não aparece mais no site da marca (link: misci.com) |
