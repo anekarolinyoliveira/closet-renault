@@ -208,6 +208,9 @@ for mm, name, long in GROUPS:
     if mm == 'BBB':  # ordem da aba BBB 26 (pedido da Ane, 2026-12-10); os que não estão na lista vêm depois, na ordem de sempre
         _ordem_bbb = ['DaguesNkbV4', 'loja-damaria-rosa', 'loja-fitlegs-princess', 'loja-rshype-quimono-preto', 'loja-negalora-bbb', 'loja-amapo-reta', 'loja-agayu-iemanja', 'loja-sertao-amuleto']
         ids.sort(key=lambda i: _ordem_bbb.index(i) if i in _ordem_bbb else len(_ordem_bbb))
+    if mm == '06':  # ordem da aba Maio e junho (pedido da Ane, 2026-12-16); os que não estão na lista vêm depois, na ordem de sempre
+        _ordem_mj = ['DZBGYI0kfIb', 'DZ6ZcX0Ed_G', 'DY5IARqkXjO', 'DYs1rS_xQqt', 'DZu_PRtkULg', 'DZn8-8QEar_', 'DY6CydXERDP', 'DZAl5S_kW_1', 'DaItqaKER_g', 'DZ-hRQPEXJl', 'DaJhlz6kSJp', 'DYtM6dzxUqe']
+        ids.sort(key=lambda i: _ordem_mj.index(i) if i in _ordem_mj else len(_ordem_mj))
     if len(ids) > 18:
         h = (len(ids) + 1) // 2
         racks += [{'name': name + ' I', 'long': long + ' (parte 1)', 'ids': ids[:h]},
