@@ -118,7 +118,7 @@ OCULTOS = {'Dd45CxUEYYm'}  # looks tirados do site a pedido (sandália Corello 2
 for _o in OCULTOS:
     posts.pop(_o, None)
 
-CAPA_ANA = {'loja-negalora-bbb', 'Dagk_E6kaj9', 'DaqZvaAETh1', 'Datky9kEYoW', 'DbMbHSdkZzt', 'DbLzfGQEUk6', 'DbL8JXQkeFl', 'DaItqaKER_g', 'loja-amapo-reta', 'DZAl5S_kW_1', 'DZu_PRtkULg', 'DZn8-8QEar_', 'DYtM6dzxUqe', 'DY6CydXERDP', 'DY5IARqkXjO', 'DZBGYI0kfIb', 'DZ-hRQPEXJl', 'DZ6ZcX0Ed_G', 'loja-louloux-loveflyes', 'loja-fitlegs-princess', 'loja-sertao-amuleto', 'loja-agayu-iemanja', 'loja-damaria-rosa', 'loja-rshype-quimono-preto', 'DaguesNkbV4', 'DZ3sNL8kc7e', 'DYs1rS_xQqt', 'DeQgd3Tkada', 'DeIGMdED5gR', 'DcJ1uNCD3A8', 'DcJvEKeETEM', 'DdXPgmqkb4X', 'DdOnlnyDbPG', 'DgbU5mFEffg', 'Dgczj4iEZpz', 'Dgig04bH3Q9', 'DgfeaHQkcbO', 'DcmidTekXPn', 'DcKCNAOkR0G'}  # foto da Ana grande na capa do cartão, foto da loja pequena no canto (pedido 2026-12-08)
+CAPA_ANA = {'loja-negalora-bbb', 'DaRUceaEcwC', 'Dagk_E6kaj9', 'DaqZvaAETh1', 'Datky9kEYoW', 'DbMbHSdkZzt', 'DbLzfGQEUk6', 'DbL8JXQkeFl', 'DaItqaKER_g', 'loja-amapo-reta', 'DZAl5S_kW_1', 'DZu_PRtkULg', 'DZn8-8QEar_', 'DYtM6dzxUqe', 'DY6CydXERDP', 'DY5IARqkXjO', 'DZBGYI0kfIb', 'DZ-hRQPEXJl', 'DZ6ZcX0Ed_G', 'loja-louloux-loveflyes', 'loja-fitlegs-princess', 'loja-sertao-amuleto', 'loja-agayu-iemanja', 'loja-damaria-rosa', 'loja-rshype-quimono-preto', 'DaguesNkbV4', 'DZ3sNL8kc7e', 'DYs1rS_xQqt', 'DeQgd3Tkada', 'DeIGMdED5gR', 'DcJ1uNCD3A8', 'DcJvEKeETEM', 'DdXPgmqkb4X', 'DdOnlnyDbPG', 'DgbU5mFEffg', 'Dgczj4iEZpz', 'Dgig04bH3Q9', 'DgfeaHQkcbO', 'DcmidTekXPn', 'DcKCNAOkR0G'}  # foto da Ana grande na capa do cartão, foto da loja pequena no canto (pedido 2026-12-08)
 CALCAS = {'DdKl8EdgGrp', 'DZAl5S_kW_1'}  # recortes de calça: cabide de presilha
 looks = []
 for p in posts.values():
