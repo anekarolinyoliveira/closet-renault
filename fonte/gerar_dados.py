@@ -107,7 +107,7 @@ if cy:
 kr = posts.get('DZ6ZcX0Ed_G')
 if kr:
     kr['date'] = '22/06'
-    _ordem = ['Blazer', 'Scarpin']
+    _ordem = ['Blazer', 'Calça', 'Scarpin']
     kr['pieces'].sort(key=lambda x: next((i for i, k in enumerate(_ordem) if k in x['peca']), 9))
 # primeira peça do terno = o blazer
 t = posts.get('DbtCJBzkVkN')

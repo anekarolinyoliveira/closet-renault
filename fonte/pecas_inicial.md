@@ -164,6 +164,8 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 148 | DcEc_Uzkbyi | 15/08 | RS Hype | Calça Aladim Liocel |  | rshype.com.br | ✅ | 🏬 [abrir](https://rshype.com.br/) |
 | 149 | loja-amapo-reta | 01/04 | Amapô Jeans | Calça Reta Jeans Azul Escuro | 689 | amapojeans.com.br | ✅ | 🎯 [abrir](https://amapojeans.com.br/products/calca-reta-jeans-azul-escuro-2) |
 | 150 | loja-amapo-reta | 01/04 | Amapô Jeans | Calça Reta Jeans Azul Médio | 689 | amapojeans.com.br | ✅ | 🎯 [abrir](https://amapojeans.com.br/products/calca-reta-jeans-azul-medio-2) |
+| 151 | DZ6ZcX0Ed_G | 22/06 | Mondepars | Blazer Kai Creme | 3.890 | mondepars.com | ✅ | 🎯 [abrir](https://www.mondepars.com/products/blazer-kai-creme) |
+| 152 | DZ6ZcX0Ed_G | 22/06 | Mondepars | Calça Kai Creme | 2.490 | mondepars.com | ✅ | 🎯 [abrir](https://www.mondepars.com/products/calca-kai-creme) |
 | 127 | DeQgd3Tkada | 08/10 | Lela Brandão Co. | Camisetão Orgulhosamente Brasileira | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-orgulhosamente-brasileira) |
 | 128 | DboWpFSj4_v | 04/08 | Santa Lolla | Mule Couro Confort ButterCream Amarelo | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/mule-couro-confort-buttercream-3006994/p) |
 
@@ -176,7 +178,6 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | Dd45CxUEYYm | Corello | Sandália Anabela Couro Nobuck Marrom (R$ 379,90) | esgotado |
 | Dfx8O1OEbeu | Ralph Lauren | Boné Vintage Polo Corduroy | fora de estoque |
 | DbLzfGQEUk6 | Botti | Sandália Martu Lilás (R$ 1.988) | esgotado |
-| DZ6ZcX0Ed_G | Mondepars | Blazer Kai + Calça Kai Off White (3.890 / 2.490) | cor não está no site |
 | Datky9kEYoW | Francesca | Blazer Zénite Preto (R$ 999) | esgotado no site (outlet); dá para pedir "Avise-me" (link: shopfrancesca.com/produto/blazer-zenite-preto-152332) |
 | DZ-hRQPEXJl | Reebok | Tênis F/S Hi Classic (Centauro) | modelo esgotado |
 | DbtCJBzkVkN | WTNB | Blazer Kokuhaku | sem preço |
