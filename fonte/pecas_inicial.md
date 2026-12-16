@@ -176,7 +176,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 ## Presentes de fã / peça promocional (não à venda)
 - DgYniBtEUrN — Boné Verbena Botanicals "Maria's Island" (brinde do filme)
 - DgIIgLzkW21 — Boné "Gostosas tomam cerveja…" (@perolaseamor_) [link: https://www.instagram.com/perolaseamor_/]
-- DfpXo2uEWbw — Boné "Patricinha de Boteco" (@tenhouma)
+- DfpXo2uEWbw — Boné "Patricinha de Boteco" (@tenhouma) [link: https://www.instagram.com/tenhouma/]
 - De7VV_VEca5 — Boné "Samba é Reza" (@bordaebordados)
 
 <!-- 2026-12-08 (pedido da Ane): terno = um look só (DbtCJBzkVkN, fotos novas da Ana de terno); bonequinha "Ana Paulinha" (DeIY2WhkSid) removida do site; Fitlegs RENAULT10 vai para a aba Cupons. -->
