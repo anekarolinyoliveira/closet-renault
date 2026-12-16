@@ -66,7 +66,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Ana na Rio2C', 'DcEc_Uzkbyi': 'Ana no SP2B', 'Db6opCqEW7p': 'Ana - Look BRUXONA', 'DZ6ZcX0Ed_G': 'Ana - Kérastase', 'DZ-hRQPEXJl': 'Adidas + Reebok',
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Galeria Asaye no BBB 26',
           'DcKCNAOkR0G': 'Lançamento Fitlegs', 'DaJhlz6kSJp': 'Feita para a Ana',
-          'loja-dunia-kimono': 'Atelier Dunia Oliveira no BBB 26', 'loja-louloux-loveflyes': 'LouLoux Shoes no BBB 26', 'loja-negalora-bbb': 'Nega Lora Acessórios no BBB 26', 'Dg6XNKWRVzr': 'Boné Polo Ralph Lauren', 'DgYniBtEUrN': 'Boné Warner Bros.', 'Dg_BWJlEdbN': 'Calça Fiji RS Hype', 'loja-fitlegs-princess': 'Fitlegs no BBB 26', 'loja-damaria-rosa': 'Damaria no BBB 26', 'loja-sertao-amuleto': 'Sertão Encantado no BBB 26', 'loja-rshype-quimono-preto': 'RS Hype no BBB 26', 'loja-agayu-iemanja': 'Agayu Brand no BBB 26',
+          'loja-dunia-kimono': 'Atelier Dunia Oliveira no BBB 26', 'loja-louloux-loveflyes': 'LouLoux Shoes no BBB 26', 'loja-negalora-bbb': 'Nega Lora Acessórios no BBB 26', 'loja-amapo-reta': 'Amapô Jeans no BBB 26', 'Dg6XNKWRVzr': 'Boné Polo Ralph Lauren', 'DgYniBtEUrN': 'Boné Warner Bros.', 'Dg_BWJlEdbN': 'Calça Fiji RS Hype', 'loja-fitlegs-princess': 'Fitlegs no BBB 26', 'loja-damaria-rosa': 'Damaria no BBB 26', 'loja-sertao-amuleto': 'Sertão Encantado no BBB 26', 'loja-rshype-quimono-preto': 'RS Hype no BBB 26', 'loja-agayu-iemanja': 'Agayu Brand no BBB 26',
           'DbtCJBzkVkN': 'Look - Summit Mulheres nas Profissões 2026', 'DdFX-eqkS5B': 'Look trench camelo', 'DdOnlnyDbPG': 'Look - Rock In Rio (2º Dia)'}  # 2026-12-08: terno = um look só (pedido da Ane)
 MESES = dict(zip(['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'],
                  ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro',
@@ -172,6 +172,8 @@ for p in posts.values():
         short = 'Adidas + Reebok'  # 2026-12-09: calça Adidas + tênis Reebok (2 posts de 24/06) num look só
     if p['id'] == 'DZ6ZcX0Ed_G':
         short = 'Ana - Kérastase'
+    if p['id'] == 'loja-amapo-reta':
+        short = 'Amapô Jeans'  # 2026-12-16: card novo da Amapô na aba BBB 26 (foto mandada pela Ane no chat)
     if p['id'] == 'Db6opCqEW7p':
         short = 'Ana - Look BRUXONA'  # 2026-12-16: look do broche WTNB passou para o post Db6opCqEW7p (11/08), com as outras peças do post
     if p['id'] == 'DcEc_Uzkbyi':
