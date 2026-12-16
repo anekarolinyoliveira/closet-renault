@@ -163,6 +163,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 147 | DcEc_Uzkbyi | 15/08 | Nega Lora Acessórios | Brincos dourados |  | negaloraacessorios.com | ✅ | 🏬 [abrir](https://www.negaloraacessorios.com/) |
 | 148 | DcEc_Uzkbyi | 15/08 | RS Hype | Calça Aladim Liocel |  | rshype.com.br | ✅ | 🏬 [abrir](https://rshype.com.br/) |
 | 149 | loja-amapo-reta | 01/04 | Amapô Jeans | Calça Reta Jeans Azul Escuro | 689 | amapojeans.com.br | ✅ | 🎯 [abrir](https://amapojeans.com.br/products/calca-reta-jeans-azul-escuro-2) |
+| 150 | loja-amapo-reta | 01/04 | Amapô Jeans | Calça Reta Jeans Azul Médio | 689 | amapojeans.com.br | ✅ | 🎯 [abrir](https://amapojeans.com.br/products/calca-reta-jeans-azul-medio-2) |
 | 127 | DeQgd3Tkada | 08/10 | Lela Brandão Co. | Camisetão Orgulhosamente Brasileira | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-orgulhosamente-brasileira) |
 | 128 | DboWpFSj4_v | 04/08 | Santa Lolla | Mule Couro Confort ButterCream Amarelo | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/mule-couro-confort-buttercream-3006994/p) |
 
