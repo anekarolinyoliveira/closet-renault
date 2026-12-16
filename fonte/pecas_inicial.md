@@ -83,6 +83,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 72 | Db6opCqEW7p | 11/08 | WTNB (Glassy) | Broche Coração Flecha (vidro soprado, peça única) | 6.000 | wtnb.com | ✅ | 📷 [abrir](https://www.instagram.com/wtnb_______/) |
 | 72b | Db6opCqEW7p | 11/08 | Aludra Brand | Bota | | aludrabrand.com.br | ✅ | 🏬 [abrir](https://www.aludrabrand.com.br/) |
 | 72c | Db6opCqEW7p | 11/08 | Paullie Alfaiataria | Blazer | | instagram.com | ✅ | 📷 [abrir](https://www.instagram.com/paullie_alfaiataria/) |
+| 72d | Db6opCqEW7p | 11/08 | Sol Brand | Vestido Cetim Longo Sol x Thaise Juriatti Preto | 898 | solbrand.com.br | ✅ | 🏬 [abrir](https://www.solbrand.com.br/) |
 | 73 | DbtCJBzkVkN | 06/08 | AC Gromann | Calça Alfaiataria Ampla Preto | 1.090 | acgromann.com | ✅ | 🎯 [abrir](https://www.acgromann.com/produtos/calca-alfaiataria-ampla-preta-26) |
 | 74 | DbtCJBzkVkN | 06/08 | Haight | Camisa Paola Off White | 848 | haight.com | ✅ | 🎯 [abrir](https://www.haight.com.br/produto/camisa-paola-off-white-154308) |
 | 75 | DbtCJBzkVkN | 06/08 | Elisa Parpinelli | Anel Urânia Branco Grande | 2.180 | elisaparpinelli.com | ✅ | 🎯 [abrir](https://elisaparpinelli.com.br/produto/anel-urania-branco-grande/) |
@@ -180,7 +181,6 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | DgbU5mFEffg | Artemisi Gallery | Vestido corset com franjas de cristais (TikTok Awards) | coleção The Holy Matter, peça de coleção, sem preço (link: artemisigallery.com/theholymatter) |
 | Dd3qBZcEWgY | Misci | Conjunto blazer e calça bordados "Brasilidade" (cápsula Copa 2026) | coleção cápsula, não aparece mais no site da marca (link: misci.com) |
 | DgYniBtEUrN | Warner Bros. | Boné Verbena Botanicals "Maria's Island" | esgotado (brinde do filme) |
-| Db6opCqEW7p | Sol Brand | Vestido | peça não localizada no site |
 
 ## Presentes de fã / peça promocional (não à venda)
 - DgIIgLzkW21 — Boné "Gostosas tomam cerveja…" (@perolaseamor_) [link: https://www.instagram.com/perolaseamor_/]
