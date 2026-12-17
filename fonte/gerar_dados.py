@@ -63,7 +63,7 @@ EVENTS = {'Dgig04bH3Q9': 'TikTok Awards BR 26', 'DgbU5mFEffg': 'TikTok Awards BR
           'DdAdx1EANMo': 'Rock in Rio', 'DdArLBtAFuf': 'Rock in Rio',
           'Dcuf1WAETbg': 'Ana/Practical Magic 2', 'DdHW2WlkSC7': 'Premiere em Los Angeles', 'DbLzfGQEUk6': 'Ana - Carrie Bradshaw', 'DbL8JXQkeFl': 'Ana - Samantha Jones', 'DbMbHSdkZzt': 'Ana - Charlotte York', 'Dc1uLi6Ea8i': 'Look - Los Angeles',
           'DYs1rS_xQqt': 'Ana/Encontro', 'DYs0HXWR4Co': 'Encontro com Patricia Poeta',
-          'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Ana na Rio2C', 'DcEc_Uzkbyi': 'Ana no SP2B', 'Db6opCqEW7p': 'Ana - Look BRUXONA', 'DZ6ZcX0Ed_G': 'Ana - Kérastase', 'DZ-hRQPEXJl': 'Adidas + Reebok',
+          'DYtM6dzxUqe': 'Presente de Patricia Poeta', 'DZBGYI0kfIb': 'Ana na Rio2C', 'DcEc_Uzkbyi': 'Ana no SP2B', 'DcohYyiACRh': 'Ana - Loungerie', 'Db6opCqEW7p': 'Ana - Look BRUXONA', 'DZ6ZcX0Ed_G': 'Ana - Kérastase', 'DZ-hRQPEXJl': 'Adidas + Reebok',
           'DffICJIkZd4': 'Rock The Mountain', 'DaguesNkbV4': 'Galeria Asaye no BBB 26',
           'DcKCNAOkR0G': 'Lançamento Fitlegs', 'DaJhlz6kSJp': 'Feita para a Ana',
           'loja-dunia-kimono': 'Atelier Dunia Oliveira no BBB 26', 'loja-louloux-loveflyes': 'LouLoux Shoes no BBB 26', 'loja-negalora-bbb': 'Nega Lora Acessórios no BBB 26', 'loja-amapo-reta': 'Amapô Jeans no BBB 26', 'Dg6XNKWRVzr': 'Boné Polo Ralph Lauren', 'DgYniBtEUrN': 'Boné Warner Bros.', 'Dg_BWJlEdbN': 'Calça Fiji RS Hype', 'loja-fitlegs-princess': 'Fitlegs no BBB 26', 'loja-damaria-rosa': 'Damaria no BBB 26', 'loja-sertao-amuleto': 'Sertão Encantado no BBB 26', 'loja-rshype-quimono-preto': 'RS Hype no BBB 26', 'loja-agayu-iemanja': 'Agayu Brand no BBB 26',
@@ -172,6 +172,8 @@ for p in posts.values():
         short = 'Adidas + Reebok'  # 2026-12-09: calça Adidas + tênis Reebok (2 posts de 24/06) num look só
     if p['id'] == 'DZ6ZcX0Ed_G':
         short = 'Ana - Kérastase'
+    if p['id'] == 'DcohYyiACRh':
+        short = 'Ana - Loungerie'  # 2026-12-17: pedido da Ane
     if p['id'] == 'Dcuf1WAETbg':
         short = 'Ana/Practical Magic 2'  # 2026-12-17: vestido Argalji + brincos Thais Squillaro (post DdHW2WlkSC7) num look só
     if p['id'] == 'loja-amapo-reta':
