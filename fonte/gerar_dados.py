@@ -114,7 +114,7 @@ t = posts.get('DbtCJBzkVkN')
 if t:
     t['pieces'].sort(key=lambda x: 0 if 'Blazer' in x['peca'] else 1)
 
-OCULTOS = {'Dd45CxUEYYm'}  # looks tirados do site a pedido (sandália Corello 2026-12-08; mule Santa Lolla voltou com link em 2026-12-09); continuam no pecas_inicial.md
+OCULTOS = {'Dd45CxUEYYm', 'DboWpFSj4_v'}  # mule Santa Lolla tirado de novo em 2026-12-17; looks tirados do site a pedido (sandália Corello 2026-12-08; mule Santa Lolla voltou com link em 2026-12-09); continuam no pecas_inicial.md
 for _o in OCULTOS:
     posts.pop(_o, None)
 
