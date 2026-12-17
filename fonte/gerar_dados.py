@@ -228,6 +228,9 @@ for mm, name, long in GROUPS:
     if mm == '08':  # ordem da aba Agosto (pedido da Ane, 2026-12-17); os que não estão na lista vêm depois, na ordem de sempre
         _ordem_ago = ['Dcuf1WAETbg', 'DcbcYlpkfCD', 'DcEc_Uzkbyi', 'DbtCJBzkVkN', 'Dci2G_ykbBl', 'Db6opCqEW7p', 'DcohYyiACRh', 'DcKCNAOkR0G', 'DckQ8TtEbtF', 'DcJ1uNCD3A8', 'DcO20iakf0b', 'DcJvEKeETEM', 'DcmidTekXPn', 'DcmoFxLEQTo', 'Dbn97FhkaxX', 'DcmdWMgkV9m']
         ids.sort(key=lambda i: _ordem_ago.index(i) if i in _ordem_ago else len(_ordem_ago))
+    if mm == '09':  # ordem da aba Setembro (pedido da Ane, 2026-12-17); os que não estão na lista vêm depois, na ordem de sempre
+        _ordem_set = ['Dd3qBZcEWgY', 'DdFX-eqkS5B', 'DdAF9y2gHfI', 'DdOnlnyDbPG', 'Dd2DZxPDyop', 'Dd2MuC1kbSr', 'Dc2AccGEZis', 'Dc1uLi6Ea8i', 'DdKl8EdgGrp', 'DdXUNJSkRwS', 'DdfoL6jkZzL', 'DdgpJv9EZ5q', 'DdXPgmqkb4X', 'Dd1IpQhkcnd', 'Dd1b550Echi', 'Dc9sNBLEdDO', 'DdPzZX1kaiZ']
+        ids.sort(key=lambda i: _ordem_set.index(i) if i in _ordem_set else len(_ordem_set))
     if len(ids) > 18:
         h = (len(ids) + 1) // 2
         racks += [{'name': name + ' I', 'long': long + ' (parte 1)', 'ids': ids[:h]},
