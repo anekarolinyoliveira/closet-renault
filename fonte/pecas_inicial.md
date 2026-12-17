@@ -26,7 +26,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 15 | DfDdmR2Ec4C | 28/10 | Lela Brandão Co. | Camisetão Latina Collab Frida & Lela | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-latina-collab-frida-lela) |
 | 16 | Dd1IpQhkcnd | 27/09 | Lela Brandão Co. | Camisetão Movimento Gym Babe | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-movimento-gym-babe) |
 | 17 | DeIGMdED5gR | 05/10 | Lela Brandão Co. | Camisetão Feito no Brasil | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-feito-no-brasil) |
-| 18 | DeINWYSkUmD | 05/10 | CALMA | Boné Calma Brasil | 169 | calmasaopaulo.com | ⚠️ | 🔎 [abrir](https://www.calmasaopaulo.com/search/?q=bone+calma+brasil) |
+| 18 | DeINWYSkUmD | 05/10 | CALMA | Boné Calma Brasil | 169 | calmasaopaulo.com | ⚠️ |  |
 | 19 | Dd1b550Echi | 28/09 | Palha Praiana | Boné "Carinha de princesa, fígado de Zeca Pagodinho" | 80 | @palha.praiana | ✅ | 📷 [abrir](https://www.instagram.com/palha.praiana/) |
 | 20 | DfIdELWj6TS | 30/10 | Terreiro Urbano | Camiseta Bruxa de Terreiro | 99 | terreirourbano.com | ✅ | 🎯 [abrir](https://www.terreirourbano.com/terreirourbano/product/bruxa-de-terreiro) |
 | 21 | DeiHJhTEZfW | 15/10 | Miss Victtoria | Pijama M.3/4 (20107) | 791 | missvicttoria.com.br | ✅ | 🎯 [abrir](https://www.missvicttoria.com.br/produto/pijama-m-3-4-20107-166057) |
