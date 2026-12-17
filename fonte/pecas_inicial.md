@@ -169,7 +169,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 151 | DZ6ZcX0Ed_G | 22/06 | Mondepars | Blazer Kai Creme | 3.890 | mondepars.com | ✅ | 🎯 [abrir](https://www.mondepars.com/products/blazer-kai-creme) |
 | 152 | DZ6ZcX0Ed_G | 22/06 | Mondepars | Calça Kai Creme | 2.490 | mondepars.com | ✅ | 🎯 [abrir](https://www.mondepars.com/products/calca-kai-creme) |
 | 153 | DZ-hRQPEXJl | 24/06 | Reebok | Tênis Reebok Freestyle Hi Feminino | 699,99 | reebok.com.br | ✅ | 🎯 [abrir](https://www.reebok.com.br/tenis-reebok-frestyle-hi-feminino-100258947wfshbc-1/p?idsku=23877) |
-| 127 | DeQgd3Tkada | 08/10 | Lela Brandão Co. | Camisetão Orgulhosamente Brasileira | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-orgulhosamente-brasileira) |
+| 127 | DeQgd3Tkada | 08/10 | Lela Brandão Co. | Camisetão Orgulhosamente Brasileira | 154,80 | lelabrandao.co | ⚠️ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-orgulhosamente-brasileira) |
 | 128 | DboWpFSj4_v | 04/08 | Santa Lolla | Mule Couro Confort ButterCream Amarelo | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/mule-couro-confort-buttercream-3006994/p) |
 
 ## Esgotadas / sem preço (entram como "inspiração")
