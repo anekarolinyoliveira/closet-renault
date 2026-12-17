@@ -118,6 +118,8 @@ OCULTOS = {'Dd45CxUEYYm'}  # looks tirados do site a pedido (sandália Corello 2
 for _o in OCULTOS:
     posts.pop(_o, None)
 
+NOMES = {'DcbcYlpkfCD': 'Ana/Altas Horas', 'DbtCJBzkVkN': 'Look - Ana, Summit Mulheres na profissões', 'DcEc_Uzkbyi': 'Look - Ana, SP2B', 'Dci2G_ykbBl': 'Look - Ana, Startup Summit', 'DcKCNAOkR0G': 'Ana X FitLegs', 'DcO20iakf0b': 'Ana X Agayu Brand', 'DcJvEKeETEM': 'Ana X Asaye', 'DcmidTekXPn': 'Ana X Sertão', 'DcmoFxLEQTo': 'Ana X RS Hype', 'Dbn97FhkaxX': 'Ana - Lenny Niemeyer', 'DcmdWMgkV9m': 'Ana X Damaria'}  # nome no cartão E no título ao abrir (pedido da Ane, 2026-12-17)
+EVENTS.update(NOMES)
 FOTO_NOVA = {'Dci2G_ykbBl': '2'}  # foto principal trocada (só looks SEM destaque/): o celular baixa a nova
 CAPA_ANA = {'loja-negalora-bbb', 'Dbn97FhkaxX', 'DbtCJBzkVkN', 'Db6opCqEW7p', 'DcEc_Uzkbyi', 'DcO20iakf0b', 'DcbcYlpkfCD', 'Dci2G_ykbBl', 'DckQ8TtEbtF', 'DcmoFxLEQTo', 'DcohYyiACRh', 'DcpKVbfgLUZ', 'Dcuf1WAETbg', 'DagGybRkTVu', 'DaRUceaEcwC', 'Dagk_E6kaj9', 'DaqZvaAETh1', 'Datky9kEYoW', 'DbMbHSdkZzt', 'DbLzfGQEUk6', 'DbL8JXQkeFl', 'DaItqaKER_g', 'loja-amapo-reta', 'DZAl5S_kW_1', 'DZu_PRtkULg', 'DZn8-8QEar_', 'DYtM6dzxUqe', 'DY6CydXERDP', 'DY5IARqkXjO', 'DZBGYI0kfIb', 'DZ-hRQPEXJl', 'DZ6ZcX0Ed_G', 'loja-louloux-loveflyes', 'loja-fitlegs-princess', 'loja-sertao-amuleto', 'loja-agayu-iemanja', 'loja-damaria-rosa', 'loja-rshype-quimono-preto', 'DaguesNkbV4', 'DZ3sNL8kc7e', 'DYs1rS_xQqt', 'DeQgd3Tkada', 'DeIGMdED5gR', 'DcJ1uNCD3A8', 'DcJvEKeETEM', 'DdXPgmqkb4X', 'DdOnlnyDbPG', 'DgbU5mFEffg', 'Dgczj4iEZpz', 'Dgig04bH3Q9', 'DgfeaHQkcbO', 'DcmidTekXPn', 'DcKCNAOkR0G'}  # foto da Ana grande na capa do cartão, foto da loja pequena no canto (pedido 2026-12-08)
 CALCAS = {'DdKl8EdgGrp', 'DZAl5S_kW_1'}  # recortes de calça: cabide de presilha
@@ -195,6 +197,8 @@ for p in posts.values():
         short = 'Look - Summit Mulheres nas Profissões 2026'  # nome completo no cartão, sem cortar
     if p['id'] == 'DdOnlnyDbPG':
         short = 'Look - Rock In Rio (2º Dia)'  # 2026-12-09: blazer azul + Power Boot Bluetim (post DdNGae8kaDl) num look só, novo nome (pedido da Ane)
+    if p['id'] in NOMES:
+        short = NOMES[p['id']]  # nomes novos da aba Agosto (pedido da Ane, 2026-12-17)
     title = EVENTS.get(p['id']) or (first['peca'] if n == 1 else 'Look ' + ' + '.join(stores[:3]))
     sub = ' · '.join(stores[:3]) + f' — {n} ' + ('peças' if n > 1 else 'peça')
     looks.append({'id': p['id'], 'd': int(mm) * 100 + int(dd), 'mm': mm, 'title': title, 'short': short, 'sub': sub,
