@@ -48,7 +48,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 38 | DdFX-eqkS5B | 09/09 | Carol Bassi | Trench Coat Sarah Camelo | 3.039 | carolbassi.com.br | ✅ | 🎯 [abrir](https://www.carolbassi.com.br/roupas/casaco/trench/trench) |
 | 39 | DdFX-eqkS5B | 09/09 | Closet Deluxe | Camisa Tricoline Laço Frontal Manga Longa | 679,90 | closetdeluxe.com.br | ✅ | 🏬 [abrir](https://www.closetdeluxe.com.br/closet-deluxe/camisa/) |
 | 37 | DdFX-eqkS5B | 09/09 | Carolina Melgarejo | Shorts em Crepe | 350 | carolinamelgarejo.com.br | ✅ | 🏬 [abrir](https://www.carolinamelgarejo.com.br/produtos/) |
-| 36 | DdFrTfakaW5 | 09/09 | KOZZE | Óculos Magrin Preto | 119,90 | kozze.com.br | ✅ | 🎯 [abrir](https://www.kozze.com.br/produtos/magrin-preto/) |
+| 36 | DdFX-eqkS5B | 09/09 | KOZZE | Óculos Magrin Preto | 119,90 | kozze.com.br | ✅ | 🎯 [abrir](https://www.kozze.com.br/produtos/magrin-preto/) |
 | 40 | DcmdWMgkV9m | 28/08 | Damaria | Chunky Jacket Brownie | 599 | damariaeco.com.br | ✅ | 🏬 [abrir](https://www.damariaeco.com.br/produtos/) |
 | 42 | DdAF9y2gHfI | 07/09 | D-AURA | Quimono Nidus Azul Cobalto | 728 | daura.co | ✅ | 🎯 [abrir](https://daura.co/produtos/quimono-nidus-azul-cobalto-fci41/) |
 | 46 | DdAF9y2gHfI | 07/09 | ElevenByTen | Jeans Luma Claro | 389,90 | elevenbyten.com.br | ✅ | 🎯 [abrir](https://elevenbyten.com.br/products/jeans-luma-claro-1) |
