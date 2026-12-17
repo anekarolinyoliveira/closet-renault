@@ -62,7 +62,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 51 | Dc1uLi6Ea8i | 03/09 | NK Store | Shorts Alfaiataria Jump Blair | 2.390,90 | nk.com.br | ✅ | 🏬 [abrir](https://www.nk.com.br/new-in) |
 | 52 | Dc1uLi6Ea8i | 03/09 | LouLoux Shoes | Rino Carmim | 749 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/rino-carmim) |
 | 54 | DcpKVbfgLUZ | 29/08 | Misci | Bolsa Mamis Pirarucu | 6.180 | misci.com.br | ✅ | 🎯 [abrir](https://www.misci.com/bolsa-mamis-pirarucu-000415002/p) |
-| 55 | DckQ8TtEbtF | 27/08 | Mondepars | Boné Azul Marinho | 269 | mondepars.com | ✅ | 🎯 [abrir](https://www.mondepars.com/products/bone-azul-marinho) |
+| 55 | DckQ8TtEbtF | 27/08 | Mondepars | Boné Azul Marinho | 289 | mondepars.com | ✅ | 🎯 [abrir](https://www.mondepars.com/products/bone-azul-marinho) |
 | 56 | DcO20iakf0b | 19/08 | Agayu Brand | Camiseta "Eu sou da Bahia…" Branca | 129 | agayubrand.com.br | ✅ | 🎯 [abrir](https://agayubrand.com.br/produtos/eu-sou-da-bahia-0734bb42-d57f-4d54-8204-ae2af481018a/) |
 | 57 | DcmoFxLEQTo | 28/08 | RS Hype | Calça Fiji Areia | 419 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-fiji-areia/) |
 | 58 | DcmidTekXPn | 28/08 | Sertão Encantado | Camiseta Sertão Brasileiro (marrom) | 209 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://www.sertaoencantado.com.br/produtos/esgotada-camiseta-sertao-brasileiro) |
