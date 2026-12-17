@@ -37,7 +37,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 25 | Dd2DZxPDyop | 28/09 | Viva Shop | Camiseta Erva_venenosa.mp3 | 129,90 | vivashopoficial.com.br | ✅ | 🎯 [abrir](https://www.vivashopoficial.com.br/vivashopoficial/product/erva_venenosa-mp3-rita-lee-379cfb28-e480-4351-b5e6-29ae46f068e1) |
 | 26 | DdOnlnyDbPG | 18/09 | Rosie | Regata Clássica Canelada Algodão Off White | 119 | rosieiadoreyou.com.br | ✅ | 🏬 [abrir](https://rosieiadoreyou.com.br/produtos/) |
 | 27 | DeiZostkYF6 | 15/10 | KOZZE | Óculos Lux Turtle | 99,90 | kozze.com.br | ✅ | 🎯 [abrir](https://www.kozze.com.br/produtos/lux-turtle-1oiog/) |
-| 28 | DdfoL6jkZzL | 19/09 | Bershka | Jaqueta Boxy Efeito Couro | 319 | bershka.com | ✅ | 🎯 [abrir](https://www.bershka.com/br/jaqueta-boxy-efeito-couro-c0p226926753.html) |
+| 28 | DdfoL6jkZzL | 19/09 | Bershka | Jaqueta Boxy Efeito Couro | 319 | bershka.com | ✅ | 🎯 [abrir](https://www.bershka.com/br/jaqueta-boxy-efeito-couro-c0p230328148.html?colorId=501) |
 | 29 | DdgpJv9EZ5q | 19/09 | Birkenstock | Mocassim Moc Lace Low | ~1.001 (€170) | birkenstock.com | ✅ | 🎯 [abrir](https://www.birkenstock.com/de-en/highwood-moc-lace-low-natural-leather/highwoodmoc-suede-naturalleather-S005400-rubber-u_1.html) |
 | 30 | DdOnlnyDbPG | 12/09 | LouLoux Shoes | Power Boot Bluetim | 898 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/power-boot-bluetim) |
 | 31 | DdXUNJSkRwS | 16/09 | Virginia Cavalheiro | Cinto Fino Couro Aligátor Fivela Dourada | 350 | virginiacavalheiro.com.br | ✅ | 🎯 [abrir](https://www.virginiacavalheiro.com.br/cintos/couro-legitimo/cinto-fino-de-couro-aligator-com-fivela-dourada-2-0-cm) |
