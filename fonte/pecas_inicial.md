@@ -32,6 +32,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 21 | DeiHJhTEZfW | 15/10 | Miss Victtoria | Pijama M.3/4 (20107) | 791 | missvicttoria.com.br | ✅ | 🎯 [abrir](https://www.missvicttoria.com.br/produto/pijama-m-3-4-20107-166055) |
 | 22 | DeiNi7-kath | 15/10 | TALGUí | Vestido Otília Rosa | 449 | talgui.com.br | ✅ | 🎯 [abrir](https://talgui.com.br/produtos/vestido-otilia-rosa/) |
 | 23 | Dd3qBZcEWgY | 29/09 | Santa Lolla | Scarpin Couro Confort Amarelo Bico Fino | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/scarpin-couro-confort-buttercream-3007854/p) |
+| 155 | Dd3qBZcEWgY | 29/09 | Casa de Brígida | Blusa de linho bordada, frente única, gola desfiada (usada como cachecol) |  | instagram.com | ✅ | 📷 [abrir](https://www.instagram.com/casadebrigida/) |
 | 24 | Dd2MuC1kbSr | 28/09 | Amapô Jeans | Calça Reta Jeans Azul Escuro | 689 | amapojeans.com.br | ✅ | 🏬 [abrir](https://amapojeans.com.br/collections/reta) |
 | 25 | Dd2DZxPDyop | 28/09 | Viva Shop | Camiseta Erva_venenosa.mp3 | 129,90 | vivashopoficial.com.br | ✅ | 🎯 [abrir](https://www.vivashopoficial.com.br/vivashopoficial/product/erva_venenosa-mp3-rita-lee-379cfb28-e480-4351-b5e6-29ae46f068e1) |
 | 26 | DdOnlnyDbPG | 18/09 | Rosie | Regata Clássica Canelada Algodão Off White | 119 | rosieiadoreyou.com.br | ✅ | 🏬 [abrir](https://rosieiadoreyou.com.br/produtos/) |
