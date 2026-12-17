@@ -29,7 +29,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 18 | DeINWYSkUmD | 05/10 | CALMA | Boné Calma Brasil | 169 | calmasaopaulo.com | ✅ | 🔎 [abrir](https://www.calmasaopaulo.com/search/?q=bone+calma+brasil) |
 | 19 | Dd1b550Echi | 28/09 | Palha Praiana | Boné "Carinha de princesa, fígado de Zeca Pagodinho" | 80 | @palha.praiana | ✅ | 📷 [abrir](https://www.instagram.com/palha.praiana/) |
 | 20 | DfIdELWj6TS | 30/10 | Terreiro Urbano | Camiseta Bruxa de Terreiro | 99 | terreirourbano.com | ✅ | 🎯 [abrir](https://www.terreirourbano.com/terreirourbano/product/bruxa-de-terreiro) |
-| 21 | DeiHJhTEZfW | 15/10 | Miss Victtoria | Pijama M.3/4 (20107) | 791 | missvicttoria.com.br | ✅ | 🎯 [abrir](https://www.missvicttoria.com.br/produto/pijama-m-3-4-20107-166055) |
+| 21 | DeiHJhTEZfW | 15/10 | Miss Victtoria | Pijama M.3/4 (20107) | 791 | missvicttoria.com.br | ✅ | 🎯 [abrir](https://www.missvicttoria.com.br/produto/pijama-m-3-4-20107-166057) |
 | 22 | DeiNi7-kath | 15/10 | TALGUí | Vestido Otília Rosa | 449 | talgui.com.br | ✅ | 🎯 [abrir](https://talgui.com.br/produtos/vestido-otilia-rosa/) |
 | 23 | Dd3qBZcEWgY | 29/09 | Santa Lolla | Scarpin Couro Confort Amarelo Bico Fino | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/scarpin-couro-confort-buttercream-3007854/p) |
 | 155 | Dd3qBZcEWgY | 29/09 | Casa de Brígida | Blusa de linho bordada, frente única, gola desfiada (usada como cachecol) |  | instagram.com | ✅ | 📷 [abrir](https://www.instagram.com/casadebrigida/) |
