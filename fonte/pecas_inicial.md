@@ -68,6 +68,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 58 | DcmidTekXPn | 28/08 | Sertão Encantado | Camiseta Sertão Brasileiro (marrom) | 209 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://www.sertaoencantado.com.br/produtos/esgotada-camiseta-sertao-brasileiro) |
 | 59 | Dcuf1WAETbg | 31/08 | Argalji | Vestido Escultura (premiere Practical Magic 2) | 6.900 | argalji.com | ✅ | 🎯 [abrir](https://www.argalji.com/product-page/vestido-escultura-1) |
 | 41 | Dcuf1WAETbg | 31/08 | Thais Squillaro | Brincos coleção Copihue | 320 | @t_squillaro | ✅ | 📷 [abrir](https://www.instagram.com/t_squillaro/) |
+| 154 | Dcuf1WAETbg | 31/08 | Yar | Pulseira Argola Titã G (Ouro) | 1.150 | yar.com.br | ✅ | 🎯 [abrir](https://yar.com.br/products/pulseira-argola-tita-g-1?variant=42446702673982) |
 | 60 | DcohYyiACRh | 29/08 | Loungerie | Camisa Manga Longa Cetim Taylor Ecru | 249,90 | loungerie.com.br | ✅ | 🎯 [abrir](https://www.loungerie.com.br/camisa-manga-longa-cetim-taylor-ecru-15-08-0038-993/p) |
 | 61 | DcohYyiACRh | 29/08 | Loungerie | Calça Cetim Taylor Ecru | 249,90 | loungerie.com.br | ✅ | 🎯 [abrir](https://www.loungerie.com.br/calca-cetim-taylor-ecru-25-01-0063-993/p) |
 | 62 | Dci2G_ykbBl | 26/08 | Lança Perfume | Blusa Alongada de Malha | 543 | lancaperfume.com.br | ✅ | 🎯 [abrir](https://www.lancaperfume.com.br/blusa-alongada-de-malha-502bl010094/p) |
