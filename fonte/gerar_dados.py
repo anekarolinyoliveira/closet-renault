@@ -234,6 +234,9 @@ for mm, name, long in GROUPS:
     if mm == '10':  # ordem da aba Outubro (pedido da Ane, 2026-12-17); os que não estão na lista vêm depois, na ordem de sempre
         _ordem_out = ['DfIdELWj6TS', 'DeiNi7-kath', 'DeiHJhTEZfW', 'DfDdmR2Ec4C', 'DeQgd3Tkada', 'DeIGMdED5gR', 'De7VV_VEca5', 'DeINWYSkUmD', 'DeiZostkYF6']
         ids.sort(key=lambda i: _ordem_out.index(i) if i in _ordem_out else len(_ordem_out))
+    if mm == '11':  # ordem da aba Novembro (pedido da Ane, 2026-12-17); os que não estão na lista vêm depois, na ordem de sempre
+        _ordem_nov = ['Df7gl1rkZZ9', 'DffICJIkZd4', 'Df2F1hjkZge', 'Dfx8O1OEbeu', 'DfpXo2uEWbw', 'DgIIgLzkW21', 'DgYniBtEUrN']
+        ids.sort(key=lambda i: _ordem_nov.index(i) if i in _ordem_nov else len(_ordem_nov))
     if len(ids) > 18:
         h = (len(ids) + 1) // 2
         racks += [{'name': name + ' I', 'long': long + ' (parte 1)', 'ids': ids[:h]},
