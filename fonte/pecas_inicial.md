@@ -43,7 +43,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 31 | DdXUNJSkRwS | 16/09 | Virginia Cavalheiro | Cinto Fino Couro Aligátor Fivela Dourada | 350 | virginiacavalheiro.com.br | ✅ | 🎯 [abrir](https://www.virginiacavalheiro.com.br/cintos/couro-legitimo/cinto-fino-de-couro-aligator-com-fivela-dourada-2-0-cm) |
 | 32 | DdXPgmqkb4X | 16/09 | Damaria | Conjunto Ana Paula Azul (pijama, sob encomenda) | 399 | damariaeco.com.br | ✅ | 🎯 [abrir](https://www.damariaeco.com.br/produtos/pijama-ana-paula-azul-sob-encomenda-7zb2i/) |
 | 33 | DdPzZX1kaiZ | 13/09 | Aviator Nation | Moletom gola careca 5 listras | ~946,70 (US$185) | @aviatornation | ✅ | 📷 [abrir](https://www.instagram.com/aviatornation/) |
-| 34 | DdKl8EdgGrp | 11/09 | AYLLA | Regata Stardust Preta | 537 | shopaylla.com.br | ✅ | 🏬 [abrir](https://www.shopaylla.com.br/shop-all/) |
+| 34 | DdKl8EdgGrp | 11/09 | AYLLA | Regata Stardust Preta | 537 | shopaylla.com.br | ✅ | 🎯 [abrir](https://www.shopaylla.com.br/produtos/regata-stardust-preta/) |
 | 35 | DdKl8EdgGrp | 11/09 | Another Place | Calça Baggy Sky Dark Blue | 598 | anotherplace.com.br | ✅ | 🎯 [abrir](https://anotherplace.com.br/produtos/calca-baggy-sky-dark/) |
 | 38 | DdFX-eqkS5B | 09/09 | Carol Bassi | Trench Coat Sarah Camelo | 3.039 | carolbassi.com.br | ✅ | 🎯 [abrir](https://www.carolbassi.com.br/roupas/casaco/trench/trench) |
 | 39 | DdFX-eqkS5B | 09/09 | Closet Deluxe | Camisa Tricoline Laço Frontal Manga Longa | 679,90 | closetdeluxe.com.br | ✅ | 🏬 [abrir](https://www.closetdeluxe.com.br/closet-deluxe/camisa/) |
