@@ -21,7 +21,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 10 | Df7gl1rkZZ9 | 18/11 | Zara | Moletom Interlock com Capuz – Azulão (ref 3641/814/420) | 229 | zara.com.br | ✅ | 🔎 [abrir](https://www.zara.com/br/pt/search?searchTerm=3641814) |
 | 11 | Df7gl1rkZZ9 | 19/11 | Zara | Jeans ZW Collection Barrel Cintura Média (ref 9632/269/406) | 399 | zara.com | ✅ | 🔎 [abrir](https://www.zara.com/br/pt/search?searchTerm=9632269) |
 | 12 | Df7gl1rkZZ9 | 18/11 | Zara | Sandália de Salto com Tiras Cruzadas (ref 3398/710/420) | 279 | zara.com | ✅ | 🔎 [abrir](https://www.zara.com/br/pt/search?searchTerm=3398710) |
-| 13 | Df2F1hjkZge | 17/11 | CORI | Trench Coat Memory Mostarda | 1.749,16 | cori.com.br | ✅ | 🎯 [abrir](https://www.cori.com.br/trench-coat-memory-mostarda-3261901/p) |
+| 13 | Df2F1hjkZge | 17/11 | CORI | Trench Coat Memory Mostarda | 2.498,80 | cori.com.br | ✅ | 🎯 [abrir](https://www.cori.com.br/trench-coat-memory-mostarda-3261901/p) |
 | 14 | DffICJIkZd4 | 08/11 | Das Haus (Rober Dognani) | Camiseta da Princesa | 320 | @dashausloja | ✅ | 📷 [abrir](https://www.instagram.com/dashausloja/) |
 | 15 | DfDdmR2Ec4C | 28/10 | Lela Brandão Co. | Camisetão Latina Collab Frida & Lela | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-latina-collab-frida-lela) |
 | 16 | Dd1IpQhkcnd | 27/09 | Lela Brandão Co. | Camisetão Movimento Gym Babe | 154,80 | lelabrandao.co | ✅ | 🎯 [abrir](https://www.lelabrandao.co/products/camisetao-movimento-gym-babe) |
