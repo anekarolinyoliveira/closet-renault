@@ -66,7 +66,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 56 | DcO20iakf0b | 19/08 | Agayu Brand | Camiseta "Eu sou da Bahia…" Branca | 129 | agayubrand.com.br | ✅ | 🎯 [abrir](https://agayubrand.com.br/produtos/eu-sou-da-bahia-0734bb42-d57f-4d54-8204-ae2af481018a/) |
 | 57 | DcmoFxLEQTo | 28/08 | RS Hype | Calça Fiji Areia | 419 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-fiji-areia/) |
 | 58 | DcmidTekXPn | 28/08 | Sertão Encantado | Camiseta Sertão Brasileiro (marrom) | 209 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://www.sertaoencantado.com.br/produtos/esgotada-camiseta-sertao-brasileiro) |
-| 59 | Dcuf1WAETbg | 31/08 | Argalji | Vestido Escultura (premiere Practical Magic 2) | 6.900 | argalji.com.br | ✅ | 🏬 [abrir](https://www.argalji.com.br/) |
+| 59 | Dcuf1WAETbg | 31/08 | Argalji | Vestido Escultura (premiere Practical Magic 2) | 6.900 | argalji.com | ✅ | 🎯 [abrir](https://www.argalji.com/product-page/vestido-escultura-1) |
 | 41 | Dcuf1WAETbg | 31/08 | Thais Squillaro | Brincos coleção Copihue | 320 | @t_squillaro | ✅ | 📷 [abrir](https://www.instagram.com/t_squillaro/) |
 | 60 | DcohYyiACRh | 29/08 | Loungerie | Camisa Manga Longa Cetim Taylor Ecru | 249,90 | loungerie.com.br | ✅ | 🎯 [abrir](https://www.loungerie.com.br/camisa-manga-longa-cetim-taylor-ecru-15-08-0038-993/p) |
 | 61 | DcohYyiACRh | 29/08 | Loungerie | Calça Cetim Taylor Ecru | 249,90 | loungerie.com.br | ✅ | 🎯 [abrir](https://www.loungerie.com.br/calca-cetim-taylor-ecru-25-01-0063-993/p) |
