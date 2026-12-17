@@ -49,7 +49,6 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 37 | DdFX-eqkS5B | 09/09 | Carolina Melgarejo | Shorts em Crepe | 350 | carolinamelgarejo.com.br | ✅ | 🏬 [abrir](https://www.carolinamelgarejo.com.br/produtos/) |
 | 36 | DdFrTfakaW5 | 09/09 | KOZZE | Óculos Magrin Preto | 119,90 | kozze.com.br | ✅ | 🎯 [abrir](https://www.kozze.com.br/produtos/magrin-preto/) |
 | 40 | DcmdWMgkV9m | 28/08 | Damaria | Chunky Jacket Brownie | 599 | damariaeco.com.br | ✅ | 🏬 [abrir](https://www.damariaeco.com.br/produtos/) |
-| 41 | DdHW2WlkSC7 | 10/09 | Thais Squillaro | Brincos coleção Copihue | 320 | @t_squillaro | ✅ | 📷 [abrir](https://www.instagram.com/t_squillaro/) |
 | 42 | DdAF9y2gHfI | 07/09 | D-AURA | Quimono Nidus Azul Cobalto | 728 | daura.co | ✅ | 🎯 [abrir](https://daura.co/produtos/quimono-nidus-azul-cobalto-fci41/) |
 | 46 | DdAF9y2gHfI | 07/09 | ElevenByTen | Jeans Luma Claro | 389,90 | elevenbyten.com.br | ✅ | 🎯 [abrir](https://elevenbyten.com.br/products/jeans-luma-claro-1) |
 | 45 | DdAF9y2gHfI | 07/09 | Virginia Cavalheiro | Cinto Faixa | 600 | virginiacavalheiro.com.br | ✅ | 🏬 [abrir](https://virginiacavalheiro.com.br/cintos/cinto-faixa) |
@@ -68,6 +67,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 57 | DcmoFxLEQTo | 28/08 | RS Hype | Calça Fiji Areia | 419 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-fiji-areia/) |
 | 58 | DcmidTekXPn | 28/08 | Sertão Encantado | Camiseta Sertão Brasileiro (marrom) | 209 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://www.sertaoencantado.com.br/produtos/esgotada-camiseta-sertao-brasileiro) |
 | 59 | Dcuf1WAETbg | 31/08 | Argalji | Vestido Escultura (premiere Practical Magic 2) | 6.900 | argalji.com.br | ✅ | 🏬 [abrir](https://www.argalji.com.br/) |
+| 41 | Dcuf1WAETbg | 31/08 | Thais Squillaro | Brincos coleção Copihue | 320 | @t_squillaro | ✅ | 📷 [abrir](https://www.instagram.com/t_squillaro/) |
 | 60 | DcohYyiACRh | 29/08 | Loungerie | Camisa Manga Longa Cetim Taylor Ecru | 249,90 | loungerie.com.br | ✅ | 🎯 [abrir](https://www.loungerie.com.br/camisa-manga-longa-cetim-taylor-ecru-15-08-0038-993/p) |
 | 61 | DcohYyiACRh | 29/08 | Loungerie | Calça Cetim Taylor Ecru | 249,90 | loungerie.com.br | ✅ | 🎯 [abrir](https://www.loungerie.com.br/calca-cetim-taylor-ecru-25-01-0063-993/p) |
 | 62 | Dci2G_ykbBl | 26/08 | Lança Perfume | Blusa Alongada de Malha | 543 | lancaperfume.com.br | ✅ | 🎯 [abrir](https://www.lancaperfume.com.br/blusa-alongada-de-malha-502bl010094/p) |

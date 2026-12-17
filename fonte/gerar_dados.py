@@ -172,6 +172,8 @@ for p in posts.values():
         short = 'Adidas + Reebok'  # 2026-12-09: calça Adidas + tênis Reebok (2 posts de 24/06) num look só
     if p['id'] == 'DZ6ZcX0Ed_G':
         short = 'Ana - Kérastase'
+    if p['id'] == 'Dcuf1WAETbg':
+        short = 'Premiere Practical Magic 2'  # 2026-12-17: vestido Argalji + brincos Thais Squillaro (post DdHW2WlkSC7) num look só
     if p['id'] == 'loja-amapo-reta':
         short = 'Amapô Jeans'  # 2026-12-16: card novo da Amapô na aba BBB 26 (foto mandada pela Ane no chat)
     if p['id'] == 'Db6opCqEW7p':
