@@ -56,7 +56,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 43 | DdAF9y2gHfI | 07/09 | LouLoux Shoes | Bota El Camino Coyote | 1.289 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/el-camino-coyote) |
 | 44 | DdAF9y2gHfI | 07/09 | Misci | Bolsa Mini Bambolê | 2.680 | misci.com | ✅ | 🎯 [abrir](https://www.misci.com/bolsa-mini-bambole-000210084/p) |
 | 47 | Dc9sNBLEdDO | 06/09 | Aviator Nation | Venice Trucker Hat (boné) | ~237,80 (US$46,40) | @aviatornation | ✅ | 📷 [abrir](https://www.instagram.com/aviatornation/) |
-| 48 | Dc2AccGEZis | 03/09 | ElevenByTen | Regata Kaya | 159,90 | elevenbyten.com | ✅ | 🏬 [abrir](https://elevenbyten.com.br/) |
+| 48 | Dc2AccGEZis | 03/09 | ElevenByTen | Regata Kaya | 159,90 | elevenbyten.com | ✅ | 🎯 [abrir](https://elevenbyten.com.br/products/regata-kaya-1) |
 | 49 | Dc2AccGEZis | 03/09 | À La Garçonne | Bermuda Alfaiataria | 1.998 | alagarconne.com | ✅ | 🏬 [abrir](https://www.alagarconne.com.br/vestuario/bermudas/) |
 | 50 | Dc2AccGEZis | 03/09 | Barreto | Sandália Sabrina | 1.989 | shoesbarreto.com.br | ✅ | 🎯 [abrir](https://www.shoesbarreto.com.br/prod/17/sandalia-sabrina) |
 | 53 | Dc1uLi6Ea8i | 03/09 | Cohí | Camisa Oversized Busan Rosa Claro | 750 | cohi.com.br | ✅ | 🎯 [abrir](https://www.cohi.com.br/produtos/camisa-oversized-busan11111) |
