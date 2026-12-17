@@ -89,8 +89,8 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 74 | DbtCJBzkVkN | 06/08 | Haight | Camisa Paola Off White | 848 | haight.com | ✅ | 🎯 [abrir](https://www.haight.com.br/produto/camisa-paola-off-white-154308) |
 | 75 | DbtCJBzkVkN | 06/08 | Elisa Parpinelli | Anel Urânia Branco Grande | 2.180 | elisaparpinelli.com | ✅ | 🎯 [abrir](https://elisaparpinelli.com.br/produto/anel-urania-branco-grande/) |
 | 76 | DbtCJBzkVkN | 06/08 | Aludra Brand | Sandália Chiara Preta | 490 | aludrabrand.com | ✅ | 🎯 [abrir](https://www.aludrabrand.com.br/collections/sandalias/products/sandalia-chiara-preta) |
-| 77 | Dbn97FhkaxX | 04/08 | Lenny Niemeyer | Camisa Easy Amarelo Mango | 628 | lennyniemeyer.com | ✅ | 🏬 [abrir](https://www.lennyniemeyer.com.br/off/roupas) |
-| 78 | Dbn97FhkaxX | 04/08 | Lenny Niemeyer | Short Comfort Tricoline Amarelo Mango | 428 | lennyniemeyer.com | ✅ | 🏬 [abrir](https://www.lennyniemeyer.com.br/off/roupas) |
+| 77 | Dbn97FhkaxX | 04/08 | Lenny Niemeyer | Camisa Easy Amarelo Mango | 628 | lennyniemeyer.com | ✅ | 🎯 [abrir](https://www.lennyniemeyer.com.br/camisa-easy-amarelo-mango-27040605/p) |
+| 78 | Dbn97FhkaxX | 04/08 | Lenny Niemeyer | Short Comfort Tricoline Amarelo Mango | 428 | lennyniemeyer.com | ✅ | 🎯 [abrir](https://www.lennyniemeyer.com.br/short-comfort-tricoline-amarelo-mango-27010543/p) |
 | 79 | DbL8JXQkeFl | 22/07 | Loungerie | Camisola Longa Cetim Olímpia Off White | 429,90 | loungerie.com | ✅ | 🏬 [abrir](https://www.loungerie.com.br/olimpia) |
 | 80 | DbLzfGQEUk6 | 24/07 | Alphorria | Vestido de Festa Longo Saia Removível Pink | 3.249,90 | alphorria.com | ✅ | 🏬 [abrir](https://www.alphorria.com.br/) |
 | 82 | DbMbHSdkZzt | 24/07 | Têre Studio | Blusa Zíper Preto | 478 | studiotere.com | ✅ | 🎯 [abrir](https://www.studiotere.com/products/blusa-ziper) |
