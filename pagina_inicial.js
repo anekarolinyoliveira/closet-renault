@@ -45,7 +45,7 @@ window.CLOSET_INICIAL = {
     { nome:'Calças',                  tipos:['Calças'],                            foto:'DbtCJBzkVkN',                                 texto:'Alfaiataria, jeans, wide leg e boca de sino.' },
     { nome:'Blusas e camisas',        tipos:['Blusas','Camisetas','Regatas e tops'], foto:'/fotos/DfIdELWj6TS.jpg',                    texto:'Blusas, camisas, camisetas, regatas e tops.' },
     { nome:'Blazers e casacos',       tipos:['Blazers','Jaquetas e casacos'],      foto:'DZBGYI0kfIb',                                 texto:'Alfaiataria, jaquetas, trench coats, quimonos e moletons.' },
-    { nome:'Calçados',                tipos:['Calçados'],                          foto:'/previa_fotos/calcados-scarpin-dourado.jpg', posicao:'60% 50%', texto:'Scarpins, botas, sandálias, mules e tênis.' },
+    { nome:'Calçados',                tipos:['Calçados'],                          foto:'/previa_fotos/calcados-scarpin-dourado-2.jpg', posicao:'50% 0%', texto:'Scarpins, botas, sandálias, mules e tênis.' },
     { nome:'Camisetas',               tipos:['Camisetas'],                         foto:'/fotos/Dd2DZxPDyop.jpg',   posicao:'50% 35%', texto:'As estampadas que viraram assunto.' },
     { nome:'Regatas e tops',          tipos:['Regatas e tops'],                    foto:'DdKl8EdgGrp',                                 texto:'Regatas, croppeds e bodies.' },
     { nome:'Shorts e saias',          tipos:['Shorts e saias'],                    foto:'Dc1uLi6Ea8i',                                 texto:'Shorts de alfaiataria, bermudas e saias.' },
