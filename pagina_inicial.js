@@ -66,7 +66,7 @@ window.CLOSET_INICIAL = {
   emAlta: {
     titulo: 'Em alta',
     texto:  'As peças da Ana que todo mundo quer saber onde comprar.',
-    pecas:  [],
+    pecas:  ['Misci Conjunto blazer e calça bordados', 'Artemisi Vestido corset', 'Das Haus Camiseta da Princesa', 'LouLoux Power Boot Bluetim', 'Fitlegs Cacharrel Dedinho Solaris', 'Cohí Blazer Alfaiataria Manzoni', 'Zara Moletom Interlock'],
     tipos:  ['Vestidos','Conjuntos','Bonés','Jaquetas e casacos','Blazers','Camisetas','Calças','Calçados','Bolsas','Blusas'],
   },
 
