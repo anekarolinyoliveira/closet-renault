@@ -128,7 +128,7 @@ window.CLOSET_INICIAL = {
                inteira, sem cortar). Roupas e calçados: de preferência foto da Ana. */
   fotosDasPecas: [
     // Ana/Altas Horas: cada cartão aproxima a foto da Ana na própria peça
-    { peca:'Gravata Pina',             foto:'DcbcYlpkfCD', zoom:300, posicao:'54% 35%' },
+    { peca:'Gravata Pina',             foto:'/previa_fotos/peca-gravata-pina.jpg', posicao:'55% 30%' },
     { peca:'Camisa Dua Box',           foto:'/previa_fotos/peca-camisa-dua-box.jpg', posicao:'50% 30%' },
     { peca:'Blazer Kai Lapela Dupla',  foto:'/previa_fotos/peca-blazer-kai-lapela-dupla.jpg', posicao:'50% 30%' },
     { peca:'Calça Kai',                foto:'/previa_fotos/peca-calca-kai.jpg', posicao:'50% 30%' },
