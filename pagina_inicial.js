@@ -45,7 +45,7 @@ window.CLOSET_INICIAL = {
     { nome:'Blazers e casacos',       tipos:['Blazers','Jaquetas e casacos'],      foto:'DZBGYI0kfIb',                                 texto:'Alfaiataria, jaquetas, trench coats, quimonos e moletons.' },
     { nome:'Calças',                  tipos:['Calças'],                            foto:'DbtCJBzkVkN',                                 texto:'Alfaiataria, jeans, wide leg e boca de sino.' },
     { nome:'Shorts e saias',          tipos:['Shorts e saias'],                    foto:'Dc1uLi6Ea8i',                                 texto:'Shorts de alfaiataria, bermudas e saias.' },
-    { nome:'Vestidos',                tipos:['Vestidos'],                          foto:'DgbU5mFEffg',                                 texto:'Do tapete vermelho do TikTok Awards ao dia a dia.' },
+    { nome:'Vestidos',                tipos:['Vestidos'],                          foto:'/previa_fotos/vestidos-preto-tomara-que-caia.jpg', posicao:'54% 0%', texto:'Do tapete vermelho do TikTok Awards ao dia a dia.' },
     { nome:'Conjuntos',               tipos:['Conjuntos'],                         foto:'Dd3qBZcEWgY',                                 texto:'Conjuntos bordados e moda praia.' },
     { nome:'Macacões',                tipos:['Macacões'],                          foto:'loja-fitlegs-princess',                       texto:'Os macacões que ela usou na casa.' },
     { nome:'Pijamas',                 tipos:['Pijamas'],                           foto:'/previa_fotos/pijamas-listrado-rosa.jpg', posicao:'52% 30%', texto:'Pijamas para ficar em casa com conforto.' },
