@@ -171,6 +171,10 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 153 | DZ-hRQPEXJl | 24/06 | Reebok | Tênis Reebok Freestyle Hi Feminino | 699,99 | reebok.com.br | ✅ | 🎯 [abrir](https://www.reebok.com.br/tenis-reebok-frestyle-hi-feminino-100258947wfshbc-1/p?idsku=23877) |
 | 127 | DeQgd3Tkada | 08/10 | Lela Brandão Co. | Camisetão Orgulhosamente Brasileira | 154,80 | lelabrandao.co | ⚠️ |  |
 | 128 | DboWpFSj4_v | 04/08 | Santa Lolla | Mule Couro Confort ButterCream Amarelo | 289,90 | santalolla.com.br | ✅ | 🎯 [abrir](https://www.santalolla.com.br/mule-couro-confort-buttercream-3006994/p) |
+| 156 | loja-domingao-huck | 26/04 | Mondepars | Blazer Kai Cinza Claro | 3.890 | mondepars.com | ⚠️ | 🎯 [abrir](https://www.mondepars.com/products/blazer-kai-cinza-claro) |
+| 157 | loja-domingao-huck | 26/04 | Mondepars | Calça Kai Cinza Claro | 2.490 | mondepars.com | ⚠️ | 🎯 [abrir](https://www.mondepars.com/products/calca-kai-cinza-claro) |
+| 158 | loja-domingao-huck | 26/04 | Mondepars | Camisa Dua Rosa | 1.690 | mondepars.com | ⚠️ | 🎯 [abrir](https://www.mondepars.com/products/camisa-dua-rosa) |
+| 159 | loja-domingao-huck | 26/04 | Francesca | Scarpin Gia Cinza | 1.998 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/scarpin-gia-cinza-152746) |
 
 ## Esgotadas / sem preço (entram como "inspiração")
 
