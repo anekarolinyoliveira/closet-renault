@@ -23,11 +23,13 @@ Junte várias mudanças num push só quando der. Nunca use `git push --force`.
 | Fotos extras da Ana no mesmo look (botões "Ana 2", "Ana 3"…) | `fotos/<código>_2.jpg`, `_3.jpg`… |
 | Versão limpa da foto principal (sem botão de play) | `destaque/<código>.jpg` — **se existir, o cartão usa ESTA, não a de `fotos/`** |
 | Foto da loja (modelo ou produto) | `modelo_loja/<código>.jpg` (segunda: `<código>_2.jpg`) |
+| **Página inicial: cards, fotos e textos** de Encontre a peça, Em alta, Acessórios, "A Ana em…" (Mondepars), duas lojas (Francesca/Misci) e Looks da Ana | **`pagina_inicial.js`** (pode editar à vontade) |
+| Fotos novas para esses cards | `previa_fotos/<nome>.jpg` (ou use uma foto que já está em `fotos/`) |
 | Gerado automaticamente — NÃO editar à mão | `data.js` |
 | Visual do site (build React) — NÃO mexer | `index.html` (só o `?v=` muda sozinho), `assets/`, `lilas/`, `recorte/`, `colagem/`, `CNAME`, `.nojekyll` |
 
 **Código do look** = o código do post do Instagram: em `instagram.com/closetanarenault/p/DdFX-eqkS5B/` o código é `DdFX-eqkS5B`.
-Mudanças de visual/layout/textos fixos do site: NÃO fazer aqui; avisar que isso é com quem montou o site.
+Os cards, fotos e textos da página inicial ficam em `pagina_inicial.js` e PODEM ser mudados (veja "Página inicial" abaixo). Já o desenho do site (cores, fontes, tamanhos, ordem das seções, menu) fica no build: NÃO mexer aqui; avisar que isso é com quem montou o site.
 
 ## A tabela de peças (`fonte/pecas_inicial.md`)
 Seção "Peças com loja e preço", uma linha por peça:
@@ -66,7 +68,26 @@ Seção "Peças com loja e preço", uma linha por peça:
 
 **Look novo** — linha(s) novas na tabela com o código do post + foto `fotos/<código>.jpg`. O mês/arara sai da data.
 
+## Página inicial (`pagina_inicial.js`)
+Tudo o que a Ane muda com frequência na parte central do site está nesse arquivo, explicado nos comentários dele. Leia o topo do arquivo antes de mexer.
+
+| Pedido | O que fazer em `pagina_inicial.js` |
+|---|---|
+| Trocar a foto de uma faixa de "Encontre a peça" | No item dela em `encontre`, trocar `foto`. Foto principal de um look = só o código (`'DdFX-eqkS5B'`); outra foto = caminho (`'/fotos/DdFX-eqkS5B_2.jpg'` ou `'/previa_fotos/nome.jpg'`). Se cortar mal, ajustar `posicao` (`'50% 20%'` mostra mais o alto). |
+| Mudar título ou texto de uma faixa | `nome` e `texto` do item. |
+| Mudar a ordem / tirar / criar faixa | Mover, apagar ou copiar a linha inteira. `tipos` diz quais peças entram (lista de tipos no topo do arquivo). |
+| Trocar a foto de um acessório | `acessorios.cards` → `foto` (e `posicao`). |
+| Escolher as peças de "Em alta" | `emAlta.pecas`: um pedaço do nome de cada peça (loja e/ou peça), na ordem, ex. `['Zara Camisa Listrada', 'Santa Lolla Scarpin']`. Vazio `[]` = o site escolhe sozinho. Peça não encontrada é pulada (aparece um aviso no console do navegador). |
+| Título/texto de Em alta ou Acessórios | `emAlta.titulo`/`texto`, `acessorios.titulo`/`texto`. A última palavra do título de Em alta fica em itálico. |
+| Trocar a loja/fotos do "A Ana em…" (Mondepars) | `marca`: `loja` (igual ao nome na lista de peças), `texto`, `fotos` (`foto`, `look` que abre ao tocar, `posicao`). |
+| Francesca / Misci | `duasLojas`. |
+| Looks da Ana: foto grande, legenda, grupos | `looksDaAna.fotoGrande` (`look`, `foto` opcional, `legenda`), `looksDaAna.texto`, `looksDaAna.grupos` (`nome`, `endereco`, `looks` = códigos na ordem). |
+
+Foto nova mandada pela Ane: converter para .jpg (largura até ~1400 px), salvar em `previa_fotos/`, e usar `'/previa_fotos/<nome>.jpg'`. Roupas e calçados: sempre foto da Ana; foto de produto/modelo só em acessórios.
+
+Depois de editar: `python fonte/gerar_dados.py` — ele confere o arquivo e mostra **"pagina_inicial.js: OK"** (se mostrar ATENÇÃO, corrigir a vírgula/aspas indicada antes de publicar; com erro o site não quebra, mas volta para os cards antigos). Ele também troca o `?v=` do arquivo no `index.html` para o celular baixar a versão nova. Depois, publicar como sempre e conferir no ar.
+
 ## Cuidados
 - Nunca apagar fotos sem pedido claro; para tirar algo do site, prefira `OCULTOS`.
-- Não mexer no visual (`assets/`, `index.html` além do `?v=`).
+- Não mexer no visual (`assets/`, `index.html` além do `?v=`). Cards/fotos/textos da página inicial: só em `pagina_inicial.js`.
 - Depois de publicar, sempre conferir no ar e dizer em uma frase o que mudou.

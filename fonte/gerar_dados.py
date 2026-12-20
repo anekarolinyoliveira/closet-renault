@@ -271,9 +271,16 @@ with open(os.path.join(HERE, 'data.js'), 'w', encoding='utf-8') as f:
 _idx = os.path.join(HERE, 'index.html')
 _h = open(_idx, encoding='utf-8').read()
 _v = time.strftime('%Y%m%d%H%M')
-_h2 = re.sub(r'data\.js\?v=[\w]+', 'data.js?v=' + _v, _h)
+_h2 = re.sub(r'(data|pagina_inicial)\.js\?v=[\w]+', lambda m: m.group(1) + '.js?v=' + _v, _h)  # pagina_inicial.js também (cards da Ane)
 if _h2 != _h:
     open(_idx, 'w', encoding='utf-8', newline='').write(_h2)
+# confere se o pagina_inicial.js está escrito certo (vírgulas, aspas, colchetes)
+try:
+    import subprocess
+    _r = subprocess.run(['node', '--check', os.path.join(HERE, 'pagina_inicial.js')], capture_output=True, text=True)
+    print('pagina_inicial.js: OK' if _r.returncode == 0 else 'ATENÇÃO pagina_inicial.js com erro (o site vai usar os cards de antes):\n' + _r.stderr[-800:])
+except FileNotFoundError:
+    print('pagina_inicial.js: não conferido (Node não instalado)')
 print(len(looks), 'looks,', sum(len(l['pieces']) for l in looks), 'peças,',
       sum(1 for l in looks for x in l['pieces'] if x['link']), 'com link; araras:',
       [(r['name'], len(r['ids'])) for r in racks], 'sem foto:', missing)
