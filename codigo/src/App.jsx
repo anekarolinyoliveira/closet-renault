@@ -61,8 +61,8 @@ export default function App() {
               <video id="ccVid" src="/colagem/ana_blazer.mp4" poster="/colagem/ana_blazer_poster.jpg" muted loop playsInline autoPlay preload="auto" aria-label="Vídeo da Ana Paula com blazer bordado" />
             </div>
           </div>
-          <p className="para p-tr hu">Do tapete vermelho ao robe de plumas: o estilo da Ana, peça por peça, com a loja e o preço de cada uma</p>
-          <p className="para p-bl hu">Fan page não oficial, feita com carinho por @closetanarenault.</p>
+          <p className="para p-tr hu">O guarda-roupa da Ana Paula Renault aberto para você: cada look, cada peça e as marcas nacionais que fazem o estilo dela.</p>
+          <p className="para p-bl hu">Fan page não oficial, reconhecida pela Ana Paula Renault.</p>
         </div></div>
       </section>
 
