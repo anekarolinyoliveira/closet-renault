@@ -49,7 +49,7 @@ window.CLOSET_INICIAL = {
     { nome:'Conjuntos',               tipos:['Conjuntos'],                         foto:'Dd3qBZcEWgY',                                 texto:'Conjuntos bordados e moda praia.' },
     { nome:'Macacões',                tipos:['Macacões'],                          foto:'loja-fitlegs-princess',                       texto:'Os macacões que ela usou na casa.' },
     { nome:'Pijamas',                 tipos:['Pijamas'],                           foto:'/previa_fotos/pijamas-listrado-rosa.jpg', posicao:'52% 30%', texto:'Pijamas para ficar em casa com conforto.' },
-    { nome:'Bonés',                   tipos:['Bonés'],                             foto:'/previa_fotos/bones-ny-preto.jpg', posicao:'39% 0%', texto:'Os bonés que a Ana não tira da cabeça.' },
+    { nome:'Bonés da Renault',        tipos:['Bonés'],                             foto:'/previa_fotos/bones-ny-preto.jpg', posicao:'39% 0%', texto:'A coleção de boné da Ana Paula' },
     { nome:'Joias',                   tipos:['Joias'],                             foto:'/previa_fotos/anel-camafeu.jpg', posicao:'45% 45%', texto:'Brincos, colares, pulseiras e broches.' },
     { nome:'Óculos, cintos e lenços', tipos:['Óculos, cintos e lenços'],           foto:'/previa_fotos/oculos-preto.jpg', posicao:'50% 40%', texto:'Os detalhes que fecham o look.' },
     { nome:'Bolsas',                  tipos:['Bolsas'],                            foto:'/previa_fotos/calcas-jeans-bolsa-branca.jpg', posicao:'45% 0%', texto:'Bolsas do dia a dia e de festa.' },
