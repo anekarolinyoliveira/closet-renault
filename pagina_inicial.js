@@ -108,7 +108,7 @@ window.CLOSET_INICIAL = {
   /* 5. DUAS LOJAS — uma foto e um texto para cada loja. */
   duasLojas: [
     { loja:'Francesca', foto:'/fotos/DZBGYI0kfIb.jpg', look:'DZBGYI0kfIb', posicao:'50% 25%', texto:'A alfaiataria branca que virou marca da Ana.' },
-    { loja:'Misci',     foto:'/fotos/Dd3qBZcEWgY.jpg', look:'Dd3qBZcEWgY', posicao:'50% 30%', texto:'Um conjunto de alfaiataria que, feito no Brasil, é mais gostoso.' },
+    { loja:'Misci',     foto:'/fotos/Dd3qBZcEWgY.jpg', look:'Dd3qBZcEWgY', posicao:'50% 30%', texto:'Ser brasileiro é abraçar a brasilidade.' },
   ],
 
   /* 6. LOOKS DA ANA
