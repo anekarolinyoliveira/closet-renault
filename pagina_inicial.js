@@ -8,6 +8,7 @@
      4. A ANA EM ...     (as 2 fotos da Mondepars)
      5. DUAS LOJAS       (Francesca e Misci)
      6. LOOKS DA ANA     (a foto grande e a lista de ocasiões)
+     7. FOTOS DAS PEÇAS  (a foto do cartão de cada peça)
 
    COMO ESCREVER
    - Texto sempre entre aspas simples: 'assim'. Se o texto tiver aspas
@@ -112,4 +113,25 @@ window.CLOSET_INICIAL = {
       { nome:'Campanhas publicitárias', endereco:'campanhas', looks:['Dgdu6f6Eafc','DZ6ZcX0Ed_G','DdFX-eqkS5B'] },
     ],
   },
+
+  /* 7. FOTOS DAS PEÇAS — a foto do cartão de cada peça (página da loja,
+     páginas de peças, Em alta). Peça que não está aqui usa a foto
+     principal do look (por isso um look de 5 peças mostra 5 fotos iguais).
+     peca    = o nome da peça igual está na lista de peças (maiúsculas e
+               acentos não importam)
+     foto    = código do look ('DcbcYlpkfCD'), ou caminho ('/fotos/CODIGO_2.jpg',
+               '/previa_fotos/nome.jpg', '/modelo_loja/CODIGO.jpg')
+     zoom    = opcional: aproxima a foto. 100 = foto inteira, 200 = 2x mais perto.
+               Use junto com posicao para mostrar só a peça (ex.: a gravata).
+     posicao = opcional: qual parte da foto aparece ('50% 30%')
+     produto = opcional: true para foto de produto com fundo branco (aparece
+               inteira, sem cortar). Roupas e calçados: de preferência foto da Ana. */
+  fotosDasPecas: [
+    // Ana/Altas Horas: cada cartão aproxima a foto da Ana na própria peça
+    { peca:'Gravata Pina',             foto:'DcbcYlpkfCD', zoom:300, posicao:'54% 35%' },
+    { peca:'Camisa Dua Box',           foto:'DcbcYlpkfCD', zoom:160, posicao:'50% 50%' },
+    { peca:'Blazer Kai Lapela Dupla',  foto:'DcbcYlpkfCD', zoom:150, posicao:'65% 59%' },
+    { peca:'Calça Kai',                foto:'DcbcYlpkfCD', zoom:150, posicao:'32% 100%' },
+    { peca:'Slingback Olivia Preto',   foto:'/modelo_loja/DcbcYlpkfCD.jpg', posicao:'50% 55%' },  // o sapato não aparece na foto da Ana: foto da Vicenza
+  ],
 };

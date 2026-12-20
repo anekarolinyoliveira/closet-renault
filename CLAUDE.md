@@ -23,7 +23,7 @@ Junte várias mudanças num push só quando der. Nunca use `git push --force`.
 | Fotos extras da Ana no mesmo look (botões "Ana 2", "Ana 3"…) | `fotos/<código>_2.jpg`, `_3.jpg`… |
 | Versão limpa da foto principal (sem botão de play) | `destaque/<código>.jpg` — **se existir, o cartão usa ESTA, não a de `fotos/`** |
 | Foto da loja (modelo ou produto) | `modelo_loja/<código>.jpg` (segunda: `<código>_2.jpg`) |
-| **Página inicial: cards, fotos e textos** de Encontre a peça, Em alta, Acessórios, "A Ana em…" (Mondepars), duas lojas (Francesca/Misci) e Looks da Ana | **`pagina_inicial.js`** (pode editar à vontade) |
+| **Página inicial: cards, fotos e textos** de Encontre a peça, Em alta, Acessórios, "A Ana em…" (Mondepars), duas lojas (Francesca/Misci) e Looks da Ana, **e a foto do cartão de cada peça** | **`pagina_inicial.js`** (pode editar à vontade) |
 | Fotos novas para esses cards | `previa_fotos/<nome>.jpg` (ou use uma foto que já está em `fotos/`) |
 | Gerado automaticamente — NÃO editar à mão | `data.js` |
 | Visual do site (build React) — NÃO mexer | `index.html` (só o `?v=` muda sozinho), `assets/`, `lilas/`, `recorte/`, `colagem/`, `CNAME`, `.nojekyll` |
@@ -82,6 +82,7 @@ Tudo o que a Ane muda com frequência na parte central do site está nesse arqui
 | Trocar a loja/fotos do "A Ana em…" (Mondepars) | `marca`: `loja` (igual ao nome na lista de peças), `texto`, `fotos` (`foto`, `look` que abre ao tocar, `posicao`). |
 | Francesca / Misci | `duasLojas`. |
 | Looks da Ana: foto grande, legenda, grupos | `looksDaAna.fotoGrande` (`look`, `foto` opcional, `legenda`), `looksDaAna.texto`, `looksDaAna.grupos` (`nome`, `endereco`, `looks` = códigos na ordem). |
+| **Foto do cartão de cada peça** (página da loja, páginas de peças, Em alta). Ex.: look de 5 peças mostrando 5 fotos iguais | `fotosDasPecas`: uma linha por peça, `{ peca:'Gravata Pina', foto:'DcbcYlpkfCD', zoom:300, posicao:'54% 35%' }`. `peca` = nome igual à lista de peças. `zoom` aproxima a foto da Ana na peça (100 = inteira); `posicao` escolhe o pedaço. Outra foto: caminho (`'/fotos/CODIGO_2.jpg'`, `'/previa_fotos/nome.jpg'`). `produto:true` = foto de produto com fundo branco, inteira. Isto é permitido: não é mudança de visual. Conferir abrindo a página da loja (`closetrenault.com/#loja-<nome>`). |
 
 Foto nova mandada pela Ane: converter para .jpg (largura até ~1400 px), salvar em `previa_fotos/`, e usar `'/previa_fotos/<nome>.jpg'`. Roupas e calçados: sempre foto da Ana; foto de produto/modelo só em acessórios.
 
