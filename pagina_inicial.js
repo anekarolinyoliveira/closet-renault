@@ -95,8 +95,8 @@ window.CLOSET_INICIAL = {
     loja:  'Mondepars',
     texto: 'Do terno creme da Kérastase ao terno preto do Altas Horas: a alfaiataria Mondepars que a Ana usou.',
     fotos: [
-      { foto:'/fotos/DZ6ZcX0Ed_G.jpg?v=2', look:'DZ6ZcX0Ed_G', posicao:'50% 20%', zoom:'cover' },
-      { foto:'/fotos/DcbcYlpkfCD.jpg', look:'DcbcYlpkfCD', posicao:'50% 10%', zoom:'cover' },
+      { foto:'/previa_fotos/mondepars-cinza.jpg', look:'loja-domingao-huck', posicao:'50% 20%', zoom:'cover' },
+      { foto:'/previa_fotos/mondepars-preto.jpg', look:'DcbcYlpkfCD', posicao:'50% 20%', zoom:'cover' },
     ],
   },
 
