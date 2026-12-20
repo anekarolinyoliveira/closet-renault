@@ -54,7 +54,7 @@ window.CLOSET_INICIAL = {
     { nome:'Joias',                   tipos:['Joias'],                             foto:'/previa_fotos/anel-camafeu.jpg', posicao:'45% 45%', texto:'Brincos, colares, pulseiras e broches.' },
     { nome:'Óculos, cintos e lenços', tipos:['Óculos, cintos e lenços'],           foto:'/previa_fotos/oculos-preto.jpg', posicao:'50% 40%', texto:'Os detalhes que fecham o look.' },
     { nome:'Bolsas',                  tipos:['Bolsas'],                            foto:'/previa_fotos/calcas-jeans-bolsa-branca.jpg', posicao:'45% 0%', texto:'Bolsas do dia a dia e de festa.' },
-    { nome:'Calçados',                tipos:['Calçados'],                          foto:'/previa_fotos/calcados-bota-azul.jpg', posicao:'50% 0%', texto:'Scarpins, botas, sandálias, mules e tênis.' },
+    { nome:'Calçados',                tipos:['Calçados'],                          foto:'/previa_fotos/calcados-bota-azul.jpg?v=2', posicao:'50% 80%', texto:'Scarpins, botas, sandálias, mules e tênis.' },
   ],
 
   /* 2. EM ALTA
@@ -89,7 +89,7 @@ window.CLOSET_INICIAL = {
     loja:  'Mondepars',
     texto: 'Do terno creme da Kérastase ao terno preto do Altas Horas: a alfaiataria Mondepars que a Ana usou.',
     fotos: [
-      { foto:'/fotos/DZ6ZcX0Ed_G.jpg', look:'DZ6ZcX0Ed_G', posicao:'50% 25%' },
+      { foto:'/fotos/DZ6ZcX0Ed_G.jpg?v=2', look:'DZ6ZcX0Ed_G', posicao:'50% 25%' },
       { foto:'/fotos/DcbcYlpkfCD.jpg', look:'DcbcYlpkfCD', posicao:'50% 0%' },
     ],
   },
