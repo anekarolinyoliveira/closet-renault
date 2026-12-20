@@ -41,22 +41,22 @@ window.CLOSET_INICIAL = {
      Para tirar uma faixa: apague a linha inteira dela.
      Uma faixa com mais de um tipo vira uma página com filtros (ex.: Blusas e camisas). */
   encontre: [
-    { nome:'Vestidos',                tipos:['Vestidos'],                          foto:'DgbU5mFEffg',                                 texto:'Do tapete vermelho do TikTok Awards ao dia a dia.' },
-    { nome:'Calças',                  tipos:['Calças'],                            foto:'DbtCJBzkVkN',                                 texto:'Alfaiataria, jeans, wide leg e boca de sino.' },
-    { nome:'Blusas e camisas',        tipos:['Blusas','Camisetas','Regatas e tops'], foto:'/fotos/DfIdELWj6TS.jpg',                    texto:'Blusas, camisas, camisetas, regatas e tops.' },
-    { nome:'Blazers e casacos',       tipos:['Blazers','Jaquetas e casacos'],      foto:'DZBGYI0kfIb',                                 texto:'Alfaiataria, jaquetas, trench coats, quimonos e moletons.' },
-    { nome:'Calçados',                tipos:['Calçados'],                          foto:'/previa_fotos/calcados-bota-azul.jpg', posicao:'50% 0%', texto:'Scarpins, botas, sandálias, mules e tênis.' },
     { nome:'Camisetas',               tipos:['Camisetas'],                         foto:'/fotos/Dd2DZxPDyop.jpg',   posicao:'50% 35%', texto:'As estampadas que viraram assunto.' },
     { nome:'Regatas e tops',          tipos:['Regatas e tops'],                    foto:'/previa_fotos/regatas-branca-jeans.jpg', posicao:'48% 0%', texto:'Regatas, croppeds e bodies.' },
-    { nome:'Shorts e saias',          tipos:['Shorts e saias'],                    foto:'Dc1uLi6Ea8i',                                 texto:'Shorts de alfaiataria, bermudas e saias.' },
-    { nome:'Macacões',                tipos:['Macacões'],                          foto:'loja-fitlegs-princess',                       texto:'Os macacões que ela usou na casa.' },
-    { nome:'Conjuntos',               tipos:['Conjuntos'],                         foto:'Dd3qBZcEWgY',                                 texto:'Conjuntos bordados e moda praia.' },
+    { nome:'Blusas e camisas',        tipos:['Blusas','Camisetas','Regatas e tops'], foto:'/fotos/DfIdELWj6TS.jpg',                    texto:'Blusas, camisas, camisetas, regatas e tops.' },
+    { nome:'Blazers e casacos',       tipos:['Blazers','Jaquetas e casacos'],      foto:'DZBGYI0kfIb',                                 texto:'Alfaiataria, jaquetas, trench coats, quimonos e moletons.' },
     { nome:'Jaquetas e casacos',      tipos:['Jaquetas e casacos'],                foto:'/previa_fotos/jaquetas-trench-caramelo.jpg', posicao:'48% 30%', texto:'Trench coats, couro, quimonos e moletons.' },
+    { nome:'Calças',                  tipos:['Calças'],                            foto:'DbtCJBzkVkN',                                 texto:'Alfaiataria, jeans, wide leg e boca de sino.' },
+    { nome:'Shorts e saias',          tipos:['Shorts e saias'],                    foto:'Dc1uLi6Ea8i',                                 texto:'Shorts de alfaiataria, bermudas e saias.' },
+    { nome:'Vestidos',                tipos:['Vestidos'],                          foto:'DgbU5mFEffg',                                 texto:'Do tapete vermelho do TikTok Awards ao dia a dia.' },
+    { nome:'Conjuntos',               tipos:['Conjuntos'],                         foto:'Dd3qBZcEWgY',                                 texto:'Conjuntos bordados e moda praia.' },
     { nome:'Pijamas',                 tipos:['Pijamas'],                           foto:'/previa_fotos/pijamas-listrado-rosa.jpg', posicao:'52% 30%', texto:'Pijamas para ficar em casa com conforto.' },
     { nome:'Bonés',                   tipos:['Bonés'],                             foto:'Dc9sNBLEdDO',                                 texto:'Os bonés com frase que ela adora.' },
     { nome:'Joias',                   tipos:['Joias'],                             foto:'/previa_fotos/anel-camafeu.jpg', posicao:'45% 45%', texto:'Brincos, colares, pulseiras e broches.' },
-    { nome:'Bolsas',                  tipos:['Bolsas'],                            foto:'DcpKVbfgLUZ',              posicao:'80% 88%', texto:'Bolsas do dia a dia e de festa.' },
     { nome:'Óculos, cintos e lenços', tipos:['Óculos, cintos e lenços'],           foto:'/previa_fotos/oculos-preto.jpg', posicao:'50% 40%', texto:'Os detalhes que fecham o look.' },
+    { nome:'Calçados',                tipos:['Calçados'],                          foto:'/previa_fotos/calcados-bota-azul.jpg', posicao:'50% 0%', texto:'Scarpins, botas, sandálias, mules e tênis.' },
+    { nome:'Macacões',                tipos:['Macacões'],                          foto:'loja-fitlegs-princess',                       texto:'Os macacões que ela usou na casa.' },
+    { nome:'Bolsas',                  tipos:['Bolsas'],                            foto:'DcpKVbfgLUZ',              posicao:'80% 88%', texto:'Bolsas do dia a dia e de festa.' },
   ],
 
   /* 2. EM ALTA
