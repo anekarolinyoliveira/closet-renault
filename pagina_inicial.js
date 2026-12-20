@@ -93,7 +93,7 @@ window.CLOSET_INICIAL = {
      O python fonte/gerar_dados.py para com erro se alguma foto ficar sem zoom. */
   marca: {
     loja:  'Mondepars',
-    texto: 'Do terno creme da Kérastase ao terno preto do Altas Horas: a alfaiataria Mondepars que a Ana usou.',
+    texto: 'A Ana de terno: as peças Mondepars que ela usou.',
     fotos: [
       { foto:'/previa_fotos/mondepars-cinza.jpg', look:'loja-domingao-huck', posicao:'50% 20%', zoom:'cover' },
       { foto:'/previa_fotos/mondepars-preto.jpg', look:'DcbcYlpkfCD', posicao:'50% 20%', zoom:'cover' },
