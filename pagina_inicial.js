@@ -43,7 +43,7 @@ window.CLOSET_INICIAL = {
   encontre: [
     { nome:'Blusas e Camisetas',        tipos:['Blusas','Camisetas','Regatas e tops'], foto:'/fotos/DfIdELWj6TS.jpg',                    texto:'Blusas, camisas, camisetas, regatas e tops.' },
     { nome:'Blazers e casacos',       tipos:['Blazers','Jaquetas e casacos'],      foto:'DZBGYI0kfIb',                                 texto:'Alfaiataria, jaquetas, trench coats, quimonos e moletons.' },
-    { nome:'Calças',                  tipos:['Calças'],                            foto:'/previa_fotos/calcas-jeans-bolsa-branca.jpg', posicao:'45% 0%', texto:'Alfaiataria, jeans, wide leg e boca de sino.' },
+    { nome:'Calças',                  tipos:['Calças'],                            foto:'DbtCJBzkVkN',                                 texto:'Alfaiataria, jeans, wide leg e boca de sino.' },
     { nome:'Shorts e saias',          tipos:['Shorts e saias'],                    foto:'Dc1uLi6Ea8i',                                 texto:'Shorts de alfaiataria, bermudas e saias.' },
     { nome:'Vestidos',                tipos:['Vestidos'],                          foto:'DgbU5mFEffg',                                 texto:'Do tapete vermelho do TikTok Awards ao dia a dia.' },
     { nome:'Conjuntos',               tipos:['Conjuntos'],                         foto:'Dd3qBZcEWgY',                                 texto:'Conjuntos bordados e moda praia.' },
@@ -52,7 +52,7 @@ window.CLOSET_INICIAL = {
     { nome:'Bonés',                   tipos:['Bonés'],                             foto:'Dc9sNBLEdDO',                                 texto:'Os bonés com frase que ela adora.' },
     { nome:'Joias',                   tipos:['Joias'],                             foto:'/previa_fotos/anel-camafeu.jpg', posicao:'45% 45%', texto:'Brincos, colares, pulseiras e broches.' },
     { nome:'Óculos, cintos e lenços', tipos:['Óculos, cintos e lenços'],           foto:'/previa_fotos/oculos-preto.jpg', posicao:'50% 40%', texto:'Os detalhes que fecham o look.' },
-    { nome:'Bolsas',                  tipos:['Bolsas'],                            foto:'DcpKVbfgLUZ',              posicao:'80% 88%', texto:'Bolsas do dia a dia e de festa.' },
+    { nome:'Bolsas',                  tipos:['Bolsas'],                            foto:'/previa_fotos/calcas-jeans-bolsa-branca.jpg', posicao:'45% 0%', texto:'Bolsas do dia a dia e de festa.' },
     { nome:'Calçados',                tipos:['Calçados'],                          foto:'/previa_fotos/calcados-bota-azul.jpg', posicao:'50% 0%', texto:'Scarpins, botas, sandálias, mules e tênis.' },
   ],
 
