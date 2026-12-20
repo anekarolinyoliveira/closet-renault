@@ -131,7 +131,7 @@ window.CLOSET_INICIAL = {
     { peca:'Gravata Pina',             foto:'DcbcYlpkfCD', zoom:300, posicao:'54% 35%' },
     { peca:'Camisa Dua Box',           foto:'/previa_fotos/peca-camisa-dua-box.jpg', posicao:'50% 30%' },
     { peca:'Blazer Kai Lapela Dupla',  foto:'DcbcYlpkfCD', zoom:150, posicao:'65% 59%' },
-    { peca:'Calça Kai',                foto:'DcbcYlpkfCD', zoom:150, posicao:'32% 100%' },
+    { peca:'Calça Kai',                foto:'/previa_fotos/peca-calca-kai.jpg', posicao:'50% 30%' },
     { peca:'Slingback Olivia Preto',   foto:'/modelo_loja/DcbcYlpkfCD.jpg', posicao:'50% 55%' },  // o sapato não aparece na foto da Ana: foto da Vicenza
   ],
 };
