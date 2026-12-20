@@ -43,7 +43,6 @@ window.CLOSET_INICIAL = {
   encontre: [
     { nome:'Blusas e Camisetas',        tipos:['Blusas','Camisetas','Regatas e tops'], foto:'/fotos/DfIdELWj6TS.jpg',                    texto:'Blusas, camisas, camisetas, regatas e tops.' },
     { nome:'Blazers e casacos',       tipos:['Blazers','Jaquetas e casacos'],      foto:'DZBGYI0kfIb',                                 texto:'Alfaiataria, jaquetas, trench coats, quimonos e moletons.' },
-    { nome:'Jaquetas e casacos',      tipos:['Jaquetas e casacos'],                foto:'/previa_fotos/jaquetas-trench-caramelo.jpg', posicao:'48% 30%', texto:'Trench coats, couro, quimonos e moletons.' },
     { nome:'Calças',                  tipos:['Calças'],                            foto:'DbtCJBzkVkN',                                 texto:'Alfaiataria, jeans, wide leg e boca de sino.' },
     { nome:'Shorts e saias',          tipos:['Shorts e saias'],                    foto:'Dc1uLi6Ea8i',                                 texto:'Shorts de alfaiataria, bermudas e saias.' },
     { nome:'Vestidos',                tipos:['Vestidos'],                          foto:'DgbU5mFEffg',                                 texto:'Do tapete vermelho do TikTok Awards ao dia a dia.' },
