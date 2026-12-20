@@ -66,7 +66,7 @@ window.CLOSET_INICIAL = {
   emAlta: {
     titulo: 'Em alta',
     texto:  'As peças da Ana que todo mundo quer saber onde comprar.',
-    pecas:  ['Misci Conjunto blazer e calça bordados', 'Sertão Encantado Camiseta Galo 7 Raios', 'Das Haus Camiseta da Princesa', 'LouLoux Power Boot Bluetim', 'Fitlegs Cacharrel Dedinho Solaris', 'Galeria Asaye Camiseta Desarmar Cores', 'Damaria Conjunto Ana Paula Rosa'],
+    pecas:  ['Misci Conjunto blazer e calça bordados', 'Sertão Encantado Camiseta Galo 7 Raios', 'Das Haus Camiseta da Princesa', 'LouLoux Power Boot Bluetim', 'Fitlegs Cacharrel Dedinho Solaris', 'Galeria Asaye Camiseta Desarmar Cores', 'Damaria Conjunto Ana Paula Rosa', 'RS Hype Quimono Linho Puro Bordado Branco'],
     tipos:  ['Vestidos','Conjuntos','Bonés','Jaquetas e casacos','Blazers','Camisetas','Calças','Calçados','Bolsas','Blusas'],
   },
 
