@@ -65,7 +65,7 @@ window.CLOSET_INICIAL = {
      Peça que não for encontrada é pulada. No automático, só entram peças com link da loja. */
   emAlta: {
     titulo: 'Em alta',
-    texto:  'O estilo que a Ana mais repete: as peças que mais aparecem nos looks dela.',
+    texto:  'As peças da Ana que todo mundo quer saber onde comprar.',
     pecas:  [],
     tipos:  ['Vestidos','Conjuntos','Bonés','Jaquetas e casacos','Blazers','Camisetas','Calças','Calçados','Bolsas','Blusas'],
   },
