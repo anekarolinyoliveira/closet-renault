@@ -51,7 +51,7 @@ window.CLOSET_INICIAL = {
     { nome:'Shorts e saias',          tipos:['Shorts e saias'],                    foto:'Dc1uLi6Ea8i',                                 texto:'Shorts de alfaiataria, bermudas e saias.' },
     { nome:'Macacões',                tipos:['Macacões'],                          foto:'loja-fitlegs-princess',                       texto:'Os macacões que ela usou na casa.' },
     { nome:'Conjuntos',               tipos:['Conjuntos'],                         foto:'Dd3qBZcEWgY',                                 texto:'Conjuntos bordados e moda praia.' },
-    { nome:'Jaquetas e casacos',      tipos:['Jaquetas e casacos'],                foto:'Df2F1hjkZge',                                 texto:'Trench coats, couro, quimonos e moletons.' },
+    { nome:'Jaquetas e casacos',      tipos:['Jaquetas e casacos'],                foto:'/previa_fotos/jaquetas-trench-caramelo.jpg', posicao:'48% 30%', texto:'Trench coats, couro, quimonos e moletons.' },
     { nome:'Pijamas',                 tipos:['Pijamas'],                           foto:'DeiHJhTEZfW',                                 texto:'Cetim e conforto para ficar em casa.' },
     { nome:'Bonés',                   tipos:['Bonés'],                             foto:'Dc9sNBLEdDO',                                 texto:'Os bonés com frase que ela adora.' },
     { nome:'Joias',                   tipos:['Joias'],                             foto:'/previa_fotos/anel-camafeu.jpg', posicao:'45% 45%', texto:'Brincos, colares, pulseiras e broches.' },
