@@ -214,8 +214,9 @@ def is_bbb(l):  # BBB 26 fica num grupo só dele, fora dos meses
 racks = []
 cup = [l['id'] for l in looks if any(x.get('cupom') for x in l['pieces'])]
 # cupons: só no menu do topo (CUPONS), não nas araras do catálogo — pedido 2026-12-08
+SEM_ARARA = {'loja-domingao-huck'}  # looks que NÃO entram em nenhuma aba de mês (só aparecem em Looks da Ana) — pedido da Ane, 2026-12-20
 for mm, name, long in GROUPS:
-    ids = [l['id'] for l in looks if (is_bbb(l) if mm == 'BBB' else (not is_bbb(l) and (l['mm'] == mm or (mm == '06' and l['mm'] == '05'))))]
+    ids = [l['id'] for l in looks if l['id'] not in SEM_ARARA and (is_bbb(l) if mm == 'BBB' else (not is_bbb(l) and (l['mm'] == mm or (mm == '06' and l['mm'] == '05'))))]
     if mm == 'BBB':  # ordem da aba BBB 26 (pedido da Ane, 2026-12-10); os que não estão na lista vêm depois, na ordem de sempre
         _ordem_bbb = ['DaguesNkbV4', 'loja-damaria-rosa', 'loja-fitlegs-princess', 'loja-rshype-quimono-preto', 'loja-negalora-bbb', 'loja-amapo-reta', 'loja-agayu-iemanja', 'loja-sertao-amuleto']
         ids.sort(key=lambda i: _ordem_bbb.index(i) if i in _ordem_bbb else len(_ordem_bbb))

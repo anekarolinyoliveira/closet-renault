@@ -107,7 +107,7 @@ window.CLOSET_INICIAL = {
     texto: 'A produção completa de cada aparição: roupa, sapato, brinco e colar, com o link de todas as peças.',
     fotoGrande: { look:'DdFX-eqkS5B', foto:'', legenda:'Bioderma' },   // foto vazia = foto principal do look
     grupos: [
-      { nome:'Programas de TV',         endereco:'tv',        looks:['DcbcYlpkfCD','DYs1rS_xQqt','Dd3qBZcEWgY'] },
+      { nome:'Programas de TV',         endereco:'tv',        looks:['DcbcYlpkfCD','DYs1rS_xQqt','Dd3qBZcEWgY','loja-domingao-huck'] },
       { nome:'Eventos e premiações',    endereco:'eventos',   looks:['DgbU5mFEffg','Dgig04bH3Q9','DdAF9y2gHfI','DdOnlnyDbPG','DZBGYI0kfIb','Dcuf1WAETbg','DcEc_Uzkbyi','DbtCJBzkVkN','Dci2G_ykbBl'] },
       { nome:'Campanhas publicitárias', endereco:'campanhas', looks:['Dgdu6f6Eafc','DZ6ZcX0Ed_G','DdFX-eqkS5B'] },
     ],
