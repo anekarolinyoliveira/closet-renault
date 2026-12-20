@@ -144,5 +144,6 @@ window.CLOSET_INICIAL = {
     { peca:'Blazer Kai Lapela Dupla',  foto:'/previa_fotos/peca-blazer-kai-lapela-dupla.jpg', posicao:'50% 30%' },
     { peca:'Calça Kai',                foto:'/previa_fotos/peca-calca-kai.jpg', posicao:'50% 30%' },
     { peca:'Slingback Olivia Preto',   foto:'/modelo_loja/DcbcYlpkfCD.jpg', posicao:'50% 55%' },  // o sapato não aparece na foto da Ana: foto da Vicenza
+    { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%' },
   ],
 };
