@@ -95,7 +95,7 @@ window.CLOSET_INICIAL = {
      apareça do tamanho da outra, com 'cover'. Não apague o zoom.
      O python fonte/gerar_dados.py para com erro se alguma foto ficar sem zoom. */
   marca: {
-    chamada: 'A Ana em',
+    chamada: 'Ana Paula Renault em',
     titulo:  'Mondepars',
     loja:  'Mondepars',
     texto: 'A Ana de terno: as peças Mondepars que ela usou.',
