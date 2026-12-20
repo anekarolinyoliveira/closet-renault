@@ -296,7 +296,7 @@ if _sem or re.search(r'\.ffe-fotos a\[data-id', _css):
     print('\nPARE, NÃO PUBLIQUE: as fotos da Mondepars ("A Ana em...") ficaram de tamanhos diferentes.')
     if _sem: print('  Foto sem zoom em pagina_inicial.js (marca.fotos):', *_sem, sep='\n    ')
     else: print('  O CSS do site voltou a ter zoom próprio para a foto (.ffe-fotos a[data-id=...]); avise a Bruna.')
-    print('  Coloque zoom nas duas (hoje: terno branco zoom:130 posicao \'60% 12%\', terno preto zoom:135 posicao \'50% 5%\')')
+    print('  Coloque zoom nas duas (hoje as duas com zoom:\'cover\')')
     print('  e confira no site que a Ana aparece do mesmo tamanho nas duas fotos.\n')
     raise SystemExit(1)
 print('Fotos da Mondepars: OK (as duas com zoom)')
