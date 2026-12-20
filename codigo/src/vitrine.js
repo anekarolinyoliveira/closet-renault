@@ -40,7 +40,7 @@ const ART = 'DgbU5mFEffg';
 const PICK = { cc:ART, vcard:ART, avs:['DcO20iakf0b','DeiZostkYF6','DdOnlnyDbPG'],
   mq:[{foto:'campari', video:'/previa_fotos/campari_ana_largo.mp4', poster:'/previa_fotos/campari_ana_largo.jpg', id:'Dgdu6f6Eafc', name:'Ana Paula Renault para Campari', styl:[['Julia Gimenez','juuliagimenez'],['Manoela Muniz','manumuniz__']]}] };  // stylists pedidas 2026-12-09
 const bg = (el,src)=>{ el.style.backgroundImage = `url("${src}")`; };
-$('cl').style.background = 'url("colagem/blazer_costas.jpg") 50% 45%/cover no-repeat'; $('cr').style.background = 'url("colagem/ana_blazer.jpg") 50% 20%/cover no-repeat';
+$('cl').style.background = 'url("colagem/blazer_costas.jpg") 50% 45%/cover no-repeat'; $('cr').style.background = 'url("colagem/ana_blazer_feito.jpg") 50% 20%/cover no-repeat';
 bg($('vcard'), capa(PICK.vcard)); $('vcard').style.backgroundPosition = '50% 28%';
 $('vcardT').textContent = 'Artemisi Gallery · veja na Ana →';
 [...$('avs').children].forEach((i,k)=>bg(i, foto(PICK.avs[k])));
