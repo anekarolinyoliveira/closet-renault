@@ -41,8 +41,6 @@ window.CLOSET_INICIAL = {
      Para tirar uma faixa: apague a linha inteira dela.
      Uma faixa com mais de um tipo vira uma página com filtros (ex.: Blusas e camisas). */
   encontre: [
-    { nome:'Camisetas',               tipos:['Camisetas'],                         foto:'/fotos/Dd2DZxPDyop.jpg',   posicao:'50% 35%', texto:'As estampadas que viraram assunto.' },
-    { nome:'Regatas e tops',          tipos:['Regatas e tops'],                    foto:'/previa_fotos/regatas-branca-jeans.jpg', posicao:'48% 0%', texto:'Regatas, croppeds e bodies.' },
     { nome:'Blusas e camisas',        tipos:['Blusas','Camisetas','Regatas e tops'], foto:'/fotos/DfIdELWj6TS.jpg',                    texto:'Blusas, camisas, camisetas, regatas e tops.' },
     { nome:'Blazers e casacos',       tipos:['Blazers','Jaquetas e casacos'],      foto:'DZBGYI0kfIb',                                 texto:'Alfaiataria, jaquetas, trench coats, quimonos e moletons.' },
     { nome:'Jaquetas e casacos',      tipos:['Jaquetas e casacos'],                foto:'/previa_fotos/jaquetas-trench-caramelo.jpg', posicao:'48% 30%', texto:'Trench coats, couro, quimonos e moletons.' },
