@@ -84,13 +84,17 @@ window.CLOSET_INICIAL = {
 
   /* 4. A ANA EM ... — uma loja com 2 fotos lado a lado.
      loja = nome da loja igual ao da lista de peças (o botão abre as peças dela).
-     look = código do look que abre ao tocar na foto. */
+     look = código do look que abre ao tocar na foto.
+     zoom = aproxima a foto (100 = inteira). AS DUAS FOTOS TÊM QUE MOSTRAR A ANA
+     DO MESMO TAMANHO: hoje 130 (terno branco) e 135 (terno preto). Não apague o
+     zoom; se trocar uma foto, ajuste o zoom até a Ana ficar do tamanho da outra.
+     O python fonte/gerar_dados.py para com erro se alguma foto ficar sem zoom. */
   marca: {
     loja:  'Mondepars',
     texto: 'Do terno creme da Kérastase ao terno preto do Altas Horas: a alfaiataria Mondepars que a Ana usou.',
     fotos: [
-      { foto:'/fotos/DZ6ZcX0Ed_G.jpg?v=2', look:'DZ6ZcX0Ed_G', posicao:'50% 25%' },
-      { foto:'/fotos/DcbcYlpkfCD.jpg', look:'DcbcYlpkfCD', posicao:'50% 0%' },
+      { foto:'/fotos/DZ6ZcX0Ed_G.jpg?v=2', look:'DZ6ZcX0Ed_G', posicao:'60% 12%', zoom:130 },
+      { foto:'/fotos/DcbcYlpkfCD.jpg', look:'DcbcYlpkfCD', posicao:'50% 5%', zoom:135 },
     ],
   },
 

@@ -285,6 +285,21 @@ try:
     print('pagina_inicial.js: OK' if _r.returncode == 0 else 'ATENÇÃO pagina_inicial.js com erro (o site vai usar os cards de antes):\n' + _r.stderr[-800:])
 except FileNotFoundError:
     print('pagina_inicial.js: não conferido (Node não instalado)')
+# Mondepars ("A Ana em..."): as duas fotos têm que mostrar a Ana do mesmo tamanho (pedido da Bruna, 20/12).
+# Cada foto precisa de zoom em pagina_inicial.js; sem ele a foto do terno branco volta a ficar mais larga.
+_pi = open(os.path.join(HERE, 'pagina_inicial.js'), encoding='utf-8').read()
+_m = re.search(r'marca\s*:\s*\{.*?fotos\s*:\s*\[(.*?)\]\s*,?\s*\}', _pi, re.S)
+_fotos = re.findall(r'\{[^{}]*foto\s*:[^{}]*\}', _m.group(1)) if _m else []
+_sem = [f for f in _fotos if not re.search(r'zoom\s*:', f)]
+_css = ''.join(open(os.path.join(HERE, 'assets', n), encoding='utf-8').read() for n in os.listdir(os.path.join(HERE, 'assets')) if n.endswith('.css'))
+if _sem or re.search(r'\.ffe-fotos a\[data-id', _css):
+    print('\nPARE, NÃO PUBLIQUE: as fotos da Mondepars ("A Ana em...") ficaram de tamanhos diferentes.')
+    if _sem: print('  Foto sem zoom em pagina_inicial.js (marca.fotos):', *_sem, sep='\n    ')
+    else: print('  O CSS do site voltou a ter zoom próprio para a foto (.ffe-fotos a[data-id=...]); avise a Bruna.')
+    print('  Coloque zoom nas duas (hoje: terno branco zoom:130 posicao \'60% 12%\', terno preto zoom:135 posicao \'50% 5%\')')
+    print('  e confira no site que a Ana aparece do mesmo tamanho nas duas fotos.\n')
+    raise SystemExit(1)
+print('Fotos da Mondepars: OK (as duas com zoom)')
 print(len(looks), 'looks,', sum(len(l['pieces']) for l in looks), 'peças,',
       sum(1 for l in looks for x in l['pieces'] if x['link']), 'com link; araras:',
       [(r['name'], len(r['ids'])) for r in racks], 'sem foto:', missing)
