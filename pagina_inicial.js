@@ -83,7 +83,10 @@ window.CLOSET_INICIAL = {
   },
 
   /* 4. A ANA EM ... — uma loja com 2 fotos lado a lado.
-     loja = nome da loja igual ao da lista de peças (o botão abre as peças dela).
+     chamada = a linha pequena de cima (ex.: 'A Ana em', 'Ana Paula Renault em'). Pode mudar à vontade.
+     titulo  = o nome grande (ex.: 'Mondepars', 'Ana Paula Renault'). Pode mudar à vontade.
+               Vazio = usa o nome da loja.
+     loja = nome da loja igual ao da lista de peças (o botão VER AS PEÇAS abre as peças dela).
      look = código do look que abre ao tocar na foto.
      zoom = 'cover' (foto inteira, mais nítida) ou um número para aproximar (130).
      AS DUAS FOTOS TÊM QUE MOSTRAR A ANA DO MESMO TAMANHO e sem perder qualidade:
@@ -92,6 +95,8 @@ window.CLOSET_INICIAL = {
      apareça do tamanho da outra, com 'cover'. Não apague o zoom.
      O python fonte/gerar_dados.py para com erro se alguma foto ficar sem zoom. */
   marca: {
+    chamada: 'A Ana em',
+    titulo:  'Mondepars',
     loja:  'Mondepars',
     texto: 'A Ana de terno: as peças Mondepars que ela usou.',
     fotos: [
