@@ -47,7 +47,7 @@ window.CLOSET_INICIAL = {
     { nome:'Blazers e casacos',       tipos:['Blazers','Jaquetas e casacos'],      foto:'DZBGYI0kfIb',                                 texto:'Alfaiataria, jaquetas, trench coats, quimonos e moletons.' },
     { nome:'Calçados',                tipos:['Calçados'],                          foto:'/previa_fotos/calcados-bota-azul.jpg', posicao:'50% 0%', texto:'Scarpins, botas, sandálias, mules e tênis.' },
     { nome:'Camisetas',               tipos:['Camisetas'],                         foto:'/fotos/Dd2DZxPDyop.jpg',   posicao:'50% 35%', texto:'As estampadas que viraram assunto.' },
-    { nome:'Regatas e tops',          tipos:['Regatas e tops'],                    foto:'DdKl8EdgGrp',                                 texto:'Regatas, croppeds e bodies.' },
+    { nome:'Regatas e tops',          tipos:['Regatas e tops'],                    foto:'/previa_fotos/regatas-branca-jeans.jpg', posicao:'48% 0%', texto:'Regatas, croppeds e bodies.' },
     { nome:'Shorts e saias',          tipos:['Shorts e saias'],                    foto:'Dc1uLi6Ea8i',                                 texto:'Shorts de alfaiataria, bermudas e saias.' },
     { nome:'Macacões',                tipos:['Macacões'],                          foto:'loja-fitlegs-princess',                       texto:'Os macacões que ela usou na casa.' },
     { nome:'Conjuntos',               tipos:['Conjuntos'],                         foto:'Dd3qBZcEWgY',                                 texto:'Conjuntos bordados e moda praia.' },
