@@ -50,13 +50,13 @@ window.CLOSET_INICIAL = {
     { nome:'Shorts e saias',          tipos:['Shorts e saias'],                    foto:'Dc1uLi6Ea8i',                                 texto:'Shorts de alfaiataria, bermudas e saias.' },
     { nome:'Vestidos',                tipos:['Vestidos'],                          foto:'DgbU5mFEffg',                                 texto:'Do tapete vermelho do TikTok Awards ao dia a dia.' },
     { nome:'Conjuntos',               tipos:['Conjuntos'],                         foto:'Dd3qBZcEWgY',                                 texto:'Conjuntos bordados e moda praia.' },
+    { nome:'Macacões',                tipos:['Macacões'],                          foto:'loja-fitlegs-princess',                       texto:'Os macacões que ela usou na casa.' },
     { nome:'Pijamas',                 tipos:['Pijamas'],                           foto:'/previa_fotos/pijamas-listrado-rosa.jpg', posicao:'52% 30%', texto:'Pijamas para ficar em casa com conforto.' },
     { nome:'Bonés',                   tipos:['Bonés'],                             foto:'Dc9sNBLEdDO',                                 texto:'Os bonés com frase que ela adora.' },
     { nome:'Joias',                   tipos:['Joias'],                             foto:'/previa_fotos/anel-camafeu.jpg', posicao:'45% 45%', texto:'Brincos, colares, pulseiras e broches.' },
     { nome:'Óculos, cintos e lenços', tipos:['Óculos, cintos e lenços'],           foto:'/previa_fotos/oculos-preto.jpg', posicao:'50% 40%', texto:'Os detalhes que fecham o look.' },
-    { nome:'Calçados',                tipos:['Calçados'],                          foto:'/previa_fotos/calcados-bota-azul.jpg', posicao:'50% 0%', texto:'Scarpins, botas, sandálias, mules e tênis.' },
-    { nome:'Macacões',                tipos:['Macacões'],                          foto:'loja-fitlegs-princess',                       texto:'Os macacões que ela usou na casa.' },
     { nome:'Bolsas',                  tipos:['Bolsas'],                            foto:'DcpKVbfgLUZ',              posicao:'80% 88%', texto:'Bolsas do dia a dia e de festa.' },
+    { nome:'Calçados',                tipos:['Calçados'],                          foto:'/previa_fotos/calcados-bota-azul.jpg', posicao:'50% 0%', texto:'Scarpins, botas, sandálias, mules e tênis.' },
   ],
 
   /* 2. EM ALTA
