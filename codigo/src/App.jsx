@@ -19,7 +19,7 @@ export default function App() {
           <svg className="notch" viewBox="0 0 560 61" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C34 0 46 6 60 22 L78 44 C88 56 98 61 116 61 L444 61 C462 61 472 56 482 44 L500 22 C514 6 526 0 560 0 Z" /></svg>
           <a className="logo" href="#top">CLOSET RENAULT</a>
           <nav className="nav l hu" aria-label="Seções">
-            <a href="#looks">LOOKS</a><a href="#todos" id="pecasLink">PEÇAS</a><button id="cupBtn" type="button">CUPONS</button><a className="hideM" href="#novos">NOVIDADES</a><a className="hideM" href={IG} target="_blank" rel="noopener">INSTAGRAM</a>
+            <a href="#looks">LOOKS</a><a href="#todos" id="pecasLink">PEÇAS</a><button id="cupBtn" type="button">CUPONS</button><a className="hideM" href="#novos">NOVIDADES</a><a href={IG} target="_blank" rel="noopener">INSTAGRAM</a>
           </nav>
           <div className="nav r hu">
             <a className="hideM" href="#todos">TODOS OS LOOKS</a>
