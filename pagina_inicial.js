@@ -159,5 +159,6 @@ window.CLOSET_INICIAL = {
      look = código do look · texto = a mensagem · de = nome ou @ do fã (opcional, pode apagar) */
   mensagensDeFas: [
     { look:'DfpXo2uEWbw', texto:'Um boné, quatro fãs e muito carinho envolvido! Foi muito especial escolher esse presente, e mais especial ainda ver a Ana usando! Mais do que um boné, foi um pedacinho do carinho de nós quatro chegando até ela!', de:'@ddllover_ @lovezjubs @vilanellewife @itxsvick' },
+    { look:'De7VV_VEca5', texto:'Escolhi esse boné porque acredito que “samba é reza” traduz muito da sua essência: essa força, essa entrega e essa capacidade de transformar sentimento em expressão. E te ver usando me fez ainda mais feliz: minha cartinha chegou, você sabe um pouquinho do que sinto e do quanto me transformou. Às vezes, o carinho encontra o caminho!', de:'Anna Beatriz Gimenes' },
   ],
 };
