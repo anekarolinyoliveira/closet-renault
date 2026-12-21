@@ -9,6 +9,8 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 
 | # | Post | Data | Loja | Peça | Preço (R$) | Site | St | Link |
 |---|---|---|---|---|---|---|---|---|
+| 125 | Dgig04bH3Q9 | 04/12 | Insider Store | Blusa Segunda Pele Manga Longa Skin Cropped | 145 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/skin-cropped-long-sleeve) |
+| 126 | Dgig04bH3Q9 | 04/12 | Insider Store | Saia Envelope Breeze | 198 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/saia-envelope-breeze) |
 | 1 | Dgig04bH3Q9 | 04/12 | Nega Lora Acessórios | Broche | 70 | negaloraacessorios.com | ✅ | 🏬 [abrir](https://www.negaloraacessorios.com/) |
 | 2 | Dgig04bH3Q9 | 04/12 | Nega Lora Acessórios | Brinco Renault | 180 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/brinco-renault) |
 | 3 | Dgig04bH3Q9 | 04/12 | Nega Lora Acessórios | Bracelete G | 150 | negaloraacessorios.com | ✅ | 🏬 [abrir](https://www.negaloraacessorios.com/) |
@@ -155,8 +157,6 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 130 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Choker Bandana | 100 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/c%C3%B3pia-de-choker-bandana-1) |
 | 131 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Mix Iansã | 400 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/mix-ians%C3%A3) |
 | 132 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Bandana Lisa | 40 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/bandana-lisa) |
-| 125 | Dgczj4iEZpz | 02/12 | Insider Store | Blusa Segunda Pele Manga Longa Skin Cropped | 145 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/skin-cropped-long-sleeve) |
-| 126 | Dgczj4iEZpz | 02/12 | Insider Store | Saia Envelope Breeze | 198 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/saia-envelope-breeze) |
 | 142 | Dg6XNKWRVzr | 14/12 | Polo Ralph Lauren | Boné Masculino Preto (Iguatemi 365) | 430 | iguatemi365.com | ✅ | 🎯 [abrir](https://www.iguatemi365.com/bone-masculino-68596-311290/p) |
 | 143 | Dg_BWJlEdbN | 15/12 | RS Hype | Calça Fiji Areia | 419 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-fiji-areia/) |
 | 144 | DcEc_Uzkbyi | 15/08 | Sertão Encantado | Camiseta Galo 7 Raios | 146,30 | sertaoencantado.com.br | ✅ | 🎯 [abrir](https://sertaoencantado.com.br/produtos/galo-7-raios-1m5fx/) |
