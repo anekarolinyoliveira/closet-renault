@@ -256,7 +256,8 @@ function renderVitrine(){
   const al = byId[fg.look]; $('laN').textContent = al ? `${al.pieces.length} peças` : '';
   /* a foto grande passa sozinha pelos looks das categorias (pedido da Ane, 21/12): a cada 4 s troca com um esmaecer */
   const ph = $('laPh'), slides = [{ u:fotoCI(fg.foto, fg.look), id:fg.look, leg:fg.legenda||'', pos:fg.posicao||'' }];
-  OCASIOES.forEach(o=>o.ids.forEach(id=>{ const l = byId[id]; if(l && !slides.some(x=>x.id===id)) slides.push({ u:fotoAny(id), id, leg:l.short.replace(/^(Look - |Ana\/|Ana - |Ana na |Ana Paula Renault para )/,'').replace(/^Ana, /,''), pos:'' }); }));
+  const fora = new Set(lista(LA.foraDasFotos, []).map(String));
+  OCASIOES.forEach(o=>o.ids.forEach(id=>{ const l = byId[id]; if(l && !fora.has(id) && !slides.some(x=>x.id===id)) slides.push({ u:fotoAny(id), id, leg:l.short.replace(/^(Look - |Ana\/|Ana - |Ana na |Ana Paula Renault para )/,'').replace(/^Ana, /,''), pos:'' }); }));
   if(slides.length > 1 && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)){
     const fade = document.createElement('span'); fade.className = 'la-fade'; ph.insertBefore(fade, ph.firstChild);
     let k = 0, pausa = false;
