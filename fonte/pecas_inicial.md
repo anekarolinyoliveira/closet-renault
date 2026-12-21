@@ -176,6 +176,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 158 | loja-domingao-huck | 26/04 | Mondepars | Camisa Dua Rosa | 1.690 | mondepars.com | ⚠️ | 🎯 [abrir](https://www.mondepars.com/products/camisa-dua-rosa) |
 | 159 | loja-domingao-huck | 26/04 | Francesca | Scarpin Gia Cinza | 1.998 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/scarpin-gia-cinza-152746) |
 | 160 | loja-gilo-iemanja | 20/12 | Gilo | Boné Dad Hat Azul "Cria de Iemanjá" | 99 | usegilo.com.br | ✅ | 🎯 [abrir](https://usegilo.com.br/produtos/bone-dad-hat-azul-cria-de-iemanja-11l7f/) |
+| 161 | loja-mondepars-bone-marrom | 02/05 | Mondepars | Boné Dad Hat Marrom | 289 | mondepars.com | ⚠️ |  |
 
 ## Esgotadas / sem preço (entram como "inspiração")
 
