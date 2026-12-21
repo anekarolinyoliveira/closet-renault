@@ -158,7 +158,7 @@ window.CLOSET_INICIAL = {
   /* 9. ORDEM DAS ABAS DE PEÇAS — a ordem dos cartões dentro de uma aba (ex.: Bonés da Renault).
      Nome do tipo (lista no topo) → códigos dos looks, na ordem. O que não estiver na lista vem depois, na ordem de sempre. */
   ordemDasAbas: {
-    'Bonés': ['loja-gilo-iemanja', 'DgYniBtEUrN', 'Dfx8O1OEbeu', 'De7VV_VEca5', 'DckQ8TtEbtF', 'loja-mondepars-bone-marrom', 'loja-bershka-ny', 'DcJ1uNCD3A8', 'DfpXo2uEWbw', 'DgIIgLzkW21'],
+    'Bonés': ['loja-gilo-iemanja', 'DgYniBtEUrN', 'Dfx8O1OEbeu', 'De7VV_VEca5', 'DckQ8TtEbtF', 'loja-mondepars-bone-marrom', 'loja-bershka-ny', 'DcJ1uNCD3A8', 'DfpXo2uEWbw', 'DgIIgLzkW21', 'Dg6XNKWRVzr', 'loja-disney-mickey', 'loja-youcom-positano', 'Dd1b550Echi', 'DeINWYSkUmD', 'Dc9sNBLEdDO', 'DaguesNkbV4'],
   },
 
   /* 8. MENSAGENS DE FÃS — recado de quem deu o presente, aparece num quadrinho abaixo da data quando abre o look.
