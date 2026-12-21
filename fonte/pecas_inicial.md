@@ -175,6 +175,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 157 | loja-domingao-huck | 26/04 | Mondepars | Calça Kai Cinza Claro | 2.490 | mondepars.com | ⚠️ | 🎯 [abrir](https://www.mondepars.com/products/calca-kai-cinza-claro) |
 | 158 | loja-domingao-huck | 26/04 | Mondepars | Camisa Dua Rosa | 1.690 | mondepars.com | ⚠️ | 🎯 [abrir](https://www.mondepars.com/products/camisa-dua-rosa) |
 | 159 | loja-domingao-huck | 26/04 | Francesca | Scarpin Gia Cinza | 1.998 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/scarpin-gia-cinza-152746) |
+| 160 | loja-gilo-iemanja | 20/12 | Gilo | Boné Dad Hat Azul "Cria de Iemanjá" | 99 | usegilo.com.br | ✅ | 🎯 [abrir](https://usegilo.com.br/produtos/bone-dad-hat-azul-cria-de-iemanja-11l7f/) |
 
 ## Esgotadas / sem preço (entram como "inspiração")
 
