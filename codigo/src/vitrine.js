@@ -254,6 +254,22 @@ function renderVitrine(){
   if($('laLeg')) $('laLeg').textContent = fg.legenda || ''; $('laPh').setAttribute('aria-label', `Abrir o look ${fg.legenda||''}`.trim());
   if(LA.texto && $('laSub')) $('laSub').textContent = LA.texto;
   const al = byId[fg.look]; $('laN').textContent = al ? `${al.pieces.length} peças` : '';
+  /* a foto grande passa sozinha pelos looks das categorias (pedido da Ane, 21/12): a cada 4 s troca com um esmaecer */
+  const ph = $('laPh'), slides = [{ u:fotoCI(fg.foto, fg.look), id:fg.look, leg:fg.legenda||'', pos:fg.posicao||'' }];
+  OCASIOES.forEach(o=>o.ids.forEach(id=>{ const l = byId[id]; if(l && !slides.some(x=>x.id===id)) slides.push({ u:fotoAny(id), id, leg:l.short.replace(/^(Look - |Ana\/|Ana - |Ana na |Ana Paula Renault para )/,'').replace(/^Ana, /,''), pos:'' }); }));
+  if(slides.length > 1 && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)){
+    const fade = document.createElement('span'); fade.className = 'la-fade'; ph.insertBefore(fade, ph.firstChild);
+    let k = 0, pausa = false;
+    ph.addEventListener('mouseenter', ()=>pausa = true); ph.addEventListener('mouseleave', ()=>pausa = false);
+    const mostra = sl => { ph.style.backgroundImage = `url('${sl.u}')`; ph.style.backgroundPosition = sl.pos || ''; ph.dataset.id = sl.id;
+      if($('laLeg')) $('laLeg').textContent = sl.leg; const l = byId[sl.id]; $('laN').textContent = l ? `${l.pieces.length} peças` : ''; ph.setAttribute('aria-label', `Abrir o look ${sl.leg}`.trim()); };
+    setInterval(()=>{ if(pausa || document.hidden) return; const r = ph.getBoundingClientRect(); if(r.bottom < 0 || r.top > innerHeight) return;
+      k = (k+1) % slides.length; const sl = slides[k], im = new Image();
+      im.onload = ()=>{ fade.style.transition = 'none'; fade.style.opacity = 0; fade.style.backgroundImage = `url('${sl.u}')`; fade.style.backgroundPosition = sl.pos || '';
+        requestAnimationFrame(()=>requestAnimationFrame(()=>{ fade.style.transition = 'opacity .9s ease'; fade.style.opacity = 1; }));
+        setTimeout(()=>{ mostra(sl); fade.style.transition = 'none'; fade.style.opacity = 0; }, 950); };
+      im.src = sl.u; }, 4000);
+  }
 }
 
 /* tiras: setas, arrastar com o mouse e "3 de 17" */

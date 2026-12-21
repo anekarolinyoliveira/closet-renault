@@ -237,6 +237,8 @@ html.done .hu{opacity:1} html.done .lw .ch{clip-path:none;opacity:1}
 .todas .pillb:hover{background:var(--pill);color:#fff}
 .la{display:grid;grid-template-columns:calc(520*var(--u)) minmax(0,1fr);gap:calc(64*var(--u));align-items:center;margin-top:calc(96*var(--u))}
 .la-ph{position:relative;display:block;aspect-ratio:520/660;border-radius:calc(16*var(--u));background:#DCC9E2 50% 20%/cover no-repeat;overflow:hidden}
+.la-fade{position:absolute;inset:0;background:50% 20%/cover no-repeat;opacity:0;pointer-events:none}
+.la-ph .la-cap{z-index:1}
 .la-cap{position:absolute;left:calc(18*var(--u));bottom:calc(18*var(--u));background:rgba(255,255,255,.92);border-radius:99px;padding:calc(10*var(--u)) calc(16*var(--u));font-size:calc(13*var(--u));color:var(--muted);white-space:nowrap}
 .la-cap b{color:var(--ink);font-weight:600}
 .cat .la-tx .sub{max-width:calc(440*var(--u))}
