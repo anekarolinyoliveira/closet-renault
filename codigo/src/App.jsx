@@ -7,7 +7,6 @@ import { startVitrine } from './vitrine';
 import './vitrine.css';
 
 const IG = 'https://www.instagram.com/closetanarenault/';
-const cap = <svg viewBox="0 0 24 24"><path d="M3.5 15.2C3.3 9.6 7.2 5.6 12 5.6s8.3 3.7 8 8.9" /><path d="M3.5 15.2c5.6-1.6 11.4-1.8 16.5-.7l2 1.2c.6.4.3 1.2-.4 1.2-6-.1-12-.5-18.1-1.7z" /><path d="M12 5.6c-1.9 2.4-2.6 5.3-2.4 8.4" /><path d="M14.4 6c1.3 2 1.8 4.4 1.7 7.6" /><circle cx="12" cy="5" r=".7" /></svg>;
 const heart = <svg viewBox="0 0 16 16"><path d="M8 13.6S2.4 10.3 2.4 6.1A3.1 3.1 0 0 1 8 4.2a3.1 3.1 0 0 1 5.6 1.9c0 4.2-5.6 7.5-5.6 7.5z" /></svg>;
 
 export default function App() {
@@ -26,7 +25,6 @@ export default function App() {
             <a className="hideM" href="#todos">TODOS OS LOOKS</a>
             <a className="pillb hideM" href={IG} target="_blank" rel="noopener">@CLOSETANARENAULT</a>
             <button className="round" id="favBtn" aria-label="Ver favoritos">{heart}<span className="cnt" id="favCnt" hidden>0</span></button>
-            <a className="round capBtn" href="#peca-bones-da-renault" aria-label="Ver os Bonés da Renault" title="Bonés da Renault">{cap}</a>
           </div>
           <svg className="rays hu" viewBox="0 0 1408 924" preserveAspectRatio="none" aria-hidden="true">
             <line x1="704" y1="610" x2="0" y2="300" /><line x1="704" y1="610" x2="0" y2="470" /><line x1="704" y1="610" x2="90" y2="924" />
