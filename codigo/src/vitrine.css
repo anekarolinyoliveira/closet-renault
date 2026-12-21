@@ -576,3 +576,8 @@ section.lojas{height:auto}
 .m-msg small{display:block;font-size:11px;letter-spacing:.14em;font-weight:600;opacity:.6;margin-bottom:8px}
 .m-msg q{display:block;font-style:italic;font-size:16px;line-height:1.45;quotes:'“' '”'}
 .m-msg span{display:block;margin-top:8px;font-size:14px;opacity:.7}
+
+/* botão de boné embaixo do coração: abre direto a aba Bonés da Renault (pedido da Ane, 21/12) */
+.nav.r .capBtn{position:absolute;right:0;top:calc(100% + 10*var(--u))}
+.round.capBtn svg{width:calc(23*var(--u));height:calc(23*var(--u));stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:820px){ .round.capBtn svg{width:calc(19*var(--u));height:calc(19*var(--u))} }
