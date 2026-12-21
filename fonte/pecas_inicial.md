@@ -179,6 +179,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 161 | loja-mondepars-bone-marrom | 02/05 | Mondepars | Boné Dad Hat Marrom | 289 | mondepars.com | ⚠️ |  |
 | 162 | loja-youcom-positano | 14/08 | Youcom | Boné Amarelo Manteiga "Positano Italy" | 79,90 | youcom.com.br | ⚠️ |  |
 | 163 | loja-bershka-ny | 27/07 | Bershka | Boné Bordado NY Preto | 109 | bershka.com | ⚠️ |  |
+| 164 | loja-disney-mickey | 30/06 | Disney Parks | Boné: Mickey Mouse |  | disneyparks | ⚠️ |  |
 
 ## Esgotadas / sem preço (entram como "inspiração")
 
