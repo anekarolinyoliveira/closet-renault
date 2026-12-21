@@ -304,9 +304,12 @@ const FOTO_PECA = {
   'colar mini casulo branco':['/modelo_loja/DbLzfGQEUk6.jpg',1],
   'sandalia martu lilas (r$ 1.988)':'/fotos/DbLzfGQEUk6_2.jpg',
 };
+const CANTO = {};
 /* pagina_inicial.js → fotosDasPecas: a Ane escolhe a foto do cartão de cada peça (20/12). Vale por cima da lista acima. */
 try { (Array.isArray(CI.fotosDasPecas) ? CI.fotosDasPecas : []).forEach(x=>{
-  if(!x || !x.peca || !x.foto) return;
+  if(!x || !x.peca) return;
+  if(x.canto) CANTO[norm(String(x.peca)).trim()] = fotoCI(String(x.canto).trim());  // foto pequena da loja no canto do cartão
+  if(!x.foto) return;
   const o = { u:fotoCI(String(x.foto).trim()) };
   if(x.zoom) o.z = /^\d+(\.\d+)?$/.test(String(x.zoom)) ? x.zoom+'%' : String(x.zoom);
   if(x.posicao) o.pos = String(x.posicao);
@@ -317,10 +320,14 @@ const fotoPeca = x => { const f = FOTO_PECA[norm(x.p.peca)]; if(!f) return { u:f
 /* posts de marca do BBB (id "loja-…"): a Ane juntou todas as peças da marca num look só.
    Na prévia, cada peça dessas abre sozinha, com a própria foto (pedido da usuária, 19/12). */
 const solo = x => { const l = byId[x.look]; if(!l || !String(x.look).startsWith('loja-')) return ''; const k = l.pieces.indexOf(x.p); return k<0 ? '' : ` data-pk="${k}"`; };
+/* foto pequena da loja no canto: a escolhida em fotosDasPecas (canto) ou, em look de 1 peça com a Ana na capa, a foto da loja do look */
+const miniDe = x => { const c = CANTO[norm(x.p.peca)], lk = byId[x.look];
+  const u = c || ((lk && lk.capaAna && lk.modelo && lk.pieces.length===1 && !FOTO_PECA[norm(x.p.peca)]) ? modSrc(lk.modelo[0]) : '');
+  return u ? `<i class="pc-mini" style="background-image:url('${u}')"></i>` : ''; };
 function cardPeca(x){
   const p = x.p, sold = stLabel[p.st], fp = fotoPeca(x);
   const btn = p.link ? `<a class="pillb" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">${p.tipo==='📷'?'INSTAGRAM':'VER NA LOJA'} ↗</a>` : `<span class="tag">${sold||'Sem link'}</span>`;
-  const lk = byId[x.look], mini = (lk && lk.capaAna && lk.modelo && lk.pieces.length===1 && !FOTO_PECA[norm(p.peca)]) ? `<i class="pc-mini" style="background-image:url('${modSrc(lk.modelo[0])}')"></i>` : '';  // foto pequena da loja no canto (look de 1 peça com foto da Ana na capa)
+  const mini = miniDe(x);  // foto pequena da loja no canto (look de 1 peça com foto da Ana na capa)
   return `<article class="pcard"><a class="pc-im${fp.prod?' prod':''}" href="#" data-id="${x.look}"${solo(x)} style="background-image:url('${fp.u}')${fp.z?`;background-size:${fp.z}`:''}${fp.pos?`;background-position:${fp.pos}`:''}">${mini}<em>${solo(x)?'Ver a peça':'Ver o look completo'}</em></a>
     <div class="pc-tx"><small>${esc(p.loja)}</small><b>${esc(p.peca)}</b>${p.preco?`<span class="pr">R$ ${esc(p.preco)}</span>`:''}${sold&&p.link?`<span class="nt">${esc(sold)}</span>`:''}</div>${btn}</article>`;
 }
@@ -361,7 +368,7 @@ const FF = {
 const brl = v => v ? `R$ ${v}` : '';
 function cardFF(x){
   const p = x.p, fp = fotoPeca(x);
-  return `<article class="ffp"><a class="ffp-im${fp.prod?' prod':''}" href="#" data-id="${x.look}"${solo(x)} style="background-image:url('${fp.u}')${fp.z?`;background-size:${fp.z}`:''}${fp.pos?`;background-position:${fp.pos}`:''}" aria-label="Ver o look com ${esc(p.peca)}"></a>
+  return `<article class="ffp"><a class="ffp-im${fp.prod?' prod':''}" href="#" data-id="${x.look}"${solo(x)} style="background-image:url('${fp.u}')${fp.z?`;background-size:${fp.z}`:''}${fp.pos?`;background-position:${fp.pos}`:''}" aria-label="Ver o look com ${esc(p.peca)}">${miniDe(x)}</a>
     <small>${esc(p.loja)}</small><b>${esc(p.peca)}</b>${p.preco?`<span class="pr">${brl(esc(p.preco))}</span>`:''}${p.link?`<a class="ffp-lk" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">Ver na loja ↗</a>`:''}</article>`;
 }
 function aplicarCI(){

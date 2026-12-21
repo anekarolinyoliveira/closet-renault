@@ -419,7 +419,7 @@ section.lojas{height:auto}
 .ff-car{display:flex;gap:calc(20*var(--u));overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
 .ff-car::-webkit-scrollbar{display:none}
 .ffp{flex:0 0 calc((100% - 3*20*var(--u))/4);scroll-snap-align:start;min-width:0}
-.ffp-im{display:block;aspect-ratio:3/4;background-size:cover;background-position:50% 30%;background-color:#E9DFEC;border-radius:calc(4*var(--u));margin-bottom:calc(14*var(--u))}
+.ffp-im{position:relative;display:block;aspect-ratio:3/4;background-size:cover;background-position:50% 30%;background-color:#E9DFEC;border-radius:calc(4*var(--u));margin-bottom:calc(14*var(--u))}
 .ffp-im.prod{background-color:#fff;background-size:contain;background-position:center;background-origin:content-box;padding:calc(14*var(--u))}
 .ffp small{display:block;font-size:calc(12*var(--u));font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 .ffp b{display:block;margin-top:calc(4*var(--u));font-size:calc(14*var(--u));font-weight:400;line-height:1.35;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
