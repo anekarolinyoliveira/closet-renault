@@ -127,6 +127,7 @@ export default function App() {
           <span className="lvl" id="mTag">LOOK</span>
           <h3 id="mTitle"></h3>
           <div className="dt" id="mDate"></div>
+          <div className="m-msg" id="mMsg" hidden></div>
           <div className="pcs" id="mPcs"></div>
           <button className="m-fav" id="mFav">Salvar nos favoritos</button>
           <p className="fine">Preços como saíram na legenda do post; podem ter mudado na loja.</p>

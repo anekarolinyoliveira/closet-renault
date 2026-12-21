@@ -502,6 +502,10 @@ function pieceHTML(p){
     const note = [p.obs||'', /coleção/.test(p.obs||'') ? '' : linkNote[p.tipo]||'', (sold&&p.link&&!/coleção/.test(p.obs||''))?sold:''].filter(Boolean).join(' · ');
     return `<div class="pc"><div><div class="s">${esc(p.loja)}</div><div class="n">${esc(p.peca)}</div>${p.cupom?`<button class="cup" data-cup="${esc(p.cupom)}">CUPOM <b>${esc(p.cupom)}</b> · copiar</button>`:''}${p.preco?`<div class="pr">R$ ${esc(p.preco)}</div>`:''}${note?`<div class="nt">${esc(note)}</div>`:''}</div>${right}</div>`;
 }
+/* pagina_inicial.js → mensagensDeFas: recado do fã que deu o presente, aparece abaixo da data ao abrir o look (21/12) */
+const MSG_FA = {};
+try { (Array.isArray(CI.mensagensDeFas) ? CI.mensagensDeFas : []).forEach(x=>{ if(x && x.look && x.texto) MSG_FA[String(x.look).trim()] = { texto:String(x.texto), de:x.de ? String(x.de) : '' }; }); }
+catch(e){ console.warn('pagina_inicial.js (Mensagens de fãs):', e); }
 function openLook(id){
   const l = byId[id]; if(!l) return; curId = id; lastFocus = document.activeElement;
   const src = l.limpa ? foto(id) : fotoAny(id);
@@ -514,6 +518,7 @@ function openLook(id){
   const ig = $('mIg'); const daLoja = l.src==='loja' && !l.ig; ig.href = l.ig ? `https://www.instagram.com/p/${l.ig}/` : daLoja ? l.pieces[0].link : `https://www.instagram.com/closetanarenault/p/${id}/`; ig.textContent = daLoja ? 'Foto da loja ↗' : 'Ver post no Instagram ↗'; ig.style.display = (daLoja && !l.pieces[0].link) ? 'none' : '';  // look da loja sem link (peça esgotada): sem botão
   $('mTag').textContent = `${l.pieces.length} ${l.pieces.length>1?'PEÇAS':'PEÇA'}`;
   $('mTitle').textContent = l.title; $('mDate').textContent = l.dateLong;
+  const ms = MSG_FA[id]; $('mMsg').hidden = !ms; $('mMsg').innerHTML = ms ? `<small>💌 MENSAGEM DO FÃ</small><q>${esc(ms.texto)}</q>${ms.de?`<span>— ${esc(ms.de)}</span>`:''}` : '';
   $('mPcs').innerHTML = l.pieces.map(pieceHTML).join('');
   markFav(); $('mFav').style.display = '';
   modalOpen = true; if(lenis) lenis.stop(); $('scrim').classList.add('show'); $('modal').classList.add('show'); document.body.style.overflow='hidden';
@@ -539,7 +544,7 @@ function openCupons(){
   $('mTag').textContent = `${pcs.length} ${pcs.length>1?'CUPONS':'CUPOM'}`;
   $('mTitle').textContent = 'Cupons'; $('mDate').textContent = 'Descontos para usar nas lojas. Toque no cupom para copiar.';
   $('mPcs').innerHTML = pcs.map(pieceHTML).join('');
-  $('mFav').style.display = 'none';
+  $('mFav').style.display = 'none'; $('mMsg').hidden = true;
 }
 $('cupBtn').onclick = e=>{ e.preventDefault(); openCupons(); };
 function markFav(){ const on = favs.includes(curId); $('mFav').classList.toggle('on', on); $('mFav').textContent = on ? 'Nos seus favoritos ✓' : 'Salvar nos favoritos'; }

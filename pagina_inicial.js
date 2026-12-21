@@ -154,4 +154,10 @@ window.CLOSET_INICIAL = {
     { peca:'Bracelete M', foto:'/fotos/Dgig04bH3Q9_3.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%' },
   ],
+
+  /* 8. MENSAGENS DE FÃS — recado de quem deu o presente, aparece num quadrinho abaixo da data quando abre o look.
+     look = código do look · texto = a mensagem · de = nome ou @ do fã (opcional, pode apagar) */
+  mensagensDeFas: [
+    { look:'DfpXo2uEWbw', texto:'Um boné, quatro fãs e muito carinho envolvido! Foi muito especial escolher esse presente, e mais especial ainda ver a Ana usando! Mais do que um boné, foi um pedacinho do carinho de nós quatro chegando até ela!', de:'@ddllover_ @lovezjubs @vilanellewife @itxsvick' },
+  ],
 };
