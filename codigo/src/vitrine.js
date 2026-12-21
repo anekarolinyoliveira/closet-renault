@@ -487,7 +487,7 @@ function openLook(id){
   $('mSw').innerHTML = views.length>1 ? views.map((v,k)=>`<button data-k="${k}">${v.t}</button>`).join('') : '';
   $('mSw').onclick = e=>{ const b=e.target.closest('button'); if(b) show(+b.dataset.k); };
   $('mImg').alt = l.title; show(0);
-  const ig = $('mIg'); ig.href = l.src==='loja' ? l.pieces[0].link : `https://www.instagram.com/closetanarenault/p/${id}/`; ig.textContent = l.src==='loja' ? 'Foto da loja ↗' : 'Ver post no Instagram ↗';
+  const ig = $('mIg'); const daLoja = l.src==='loja' && !l.ig; ig.href = l.ig ? `https://www.instagram.com/p/${l.ig}/` : daLoja ? l.pieces[0].link : `https://www.instagram.com/closetanarenault/p/${id}/`; ig.textContent = daLoja ? 'Foto da loja ↗' : 'Ver post no Instagram ↗';
   $('mTag').textContent = `${l.pieces.length} ${l.pieces.length>1?'PEÇAS':'PEÇA'}`;
   $('mTitle').textContent = l.title; $('mDate').textContent = l.dateLong;
   $('mPcs').innerHTML = l.pieces.map(pieceHTML).join('');

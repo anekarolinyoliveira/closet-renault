@@ -247,8 +247,11 @@ for mm, name, long in GROUPS:
                   {'name': name + ' II', 'long': long + ' (parte 2)', 'ids': ids[h:]}]
     elif ids:
         racks.append({'name': name, 'long': long, 'ids': ids})
+POST_IG = {'loja-gilo-iemanja': 'DhMGOTSERBg'}  # look 'loja-' que também tem post no Instagram: o botão vira 'Ver post no Instagram' (2026-12-21)
 for l in looks:
     del l['d'], l['mm']
+    if l['id'] in POST_IG:
+        l['ig'] = POST_IG[l['id']]
     # fotos da loja (modelo vestindo a peça ou foto do produto): modelo_loja/<id>.jpg, <id>_2.jpg ...
     mods = [f for f in sorted(os.listdir(os.path.join(HERE, 'modelo_loja')))
             if f.endswith('.jpg') and (f == l['id'] + '.jpg' or f.startswith(l['id'] + '_'))]
