@@ -146,8 +146,11 @@ window.CLOSET_INICIAL = {
     { peca:'Slingback Olivia Preto',   foto:'/modelo_loja/DcbcYlpkfCD.jpg', posicao:'50% 55%' },  // o sapato não aparece na foto da Ana: foto da Vicenza
     { peca:'Camiseta Galo 7 Raios',          canto:'/modelo_loja/DcEc_Uzkbyi.jpg' },   // canto = foto pequena da loja no canto (sem 'foto', fica a foto do look)
     { peca:'Camiseta Desarmar Cores Branca', canto:'/modelo_loja/DaguesNkbV4_2.jpg' },
-    { peca:'Blusa Segunda Pele Manga Longa Skin Cropped', foto:'/fotos/Dgig04bH3Q9_2.jpg', canto:'/modelo_loja/Dgig04bH3Q9_2.jpg' },   // TikTok Awards (Look 3): peças da Insider com a foto da Ana de Insider
-    { peca:'Saia Envelope Breeze', foto:'/fotos/Dgig04bH3Q9_2.jpg', canto:'/modelo_loja/Dgig04bH3Q9_3.jpg' },
+    { peca:'Blusa Segunda Pele Manga Longa Skin Cropped', canto:'/modelo_loja/Dgig04bH3Q9_2.jpg' },   // TikTok Awards (Look 3): foto principal = Insider; peças da Nega Lora com a foto da Ana de Nega Lora
+    { peca:'Saia Envelope Breeze', canto:'/modelo_loja/Dgig04bH3Q9_3.jpg' },
+    { peca:'Broche', foto:'/fotos/Dgig04bH3Q9_3.jpg' },
+    { peca:'Bracelete G', foto:'/fotos/Dgig04bH3Q9_3.jpg' },
+    { peca:'Bracelete M', foto:'/fotos/Dgig04bH3Q9_3.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%' },
   ],
 };
