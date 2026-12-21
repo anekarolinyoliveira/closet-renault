@@ -269,6 +269,7 @@ html.done .hu{opacity:1} html.done .lw .ch{clip-path:none;opacity:1}
 .pc-im{position:relative;display:block;width:100%;aspect-ratio:4/5;border-radius:calc(16*var(--u));background:#DCC9E2 50% 22%/cover no-repeat;overflow:hidden}
 .pc-im em{position:absolute;left:calc(12*var(--u));bottom:calc(12*var(--u));font-style:normal;background:rgba(255,255,255,.92);color:var(--ink);font-size:calc(12*var(--u));font-weight:500;padding:calc(7*var(--u)) calc(12*var(--u));border-radius:99px;opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
 .pc-im:hover em{opacity:1;transform:none}
+.pc-mini{position:absolute;right:calc(8*var(--u));bottom:calc(8*var(--u));width:34%;aspect-ratio:4/5;border-radius:calc(10*var(--u));border:2px solid #fff;background-size:cover;background-position:50% 25%;box-shadow:0 4px 12px rgba(38,19,42,.25)}
 .pc-tx{padding:calc(14*var(--u)) 0 calc(12*var(--u))}
 .pc-tx small{display:block;font-size:calc(12*var(--u));color:var(--muted)}
 .pc-tx b{display:block;margin-top:calc(4*var(--u));font-size:calc(16*var(--u));line-height:1.25;font-weight:620;letter-spacing:-.01em}

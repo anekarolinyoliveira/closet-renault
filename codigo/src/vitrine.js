@@ -320,7 +320,8 @@ const solo = x => { const l = byId[x.look]; if(!l || !String(x.look).startsWith(
 function cardPeca(x){
   const p = x.p, sold = stLabel[p.st], fp = fotoPeca(x);
   const btn = p.link ? `<a class="pillb" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">${p.tipo==='📷'?'INSTAGRAM':'VER NA LOJA'} ↗</a>` : `<span class="tag">${sold||'Sem link'}</span>`;
-  return `<article class="pcard"><a class="pc-im${fp.prod?' prod':''}" href="#" data-id="${x.look}"${solo(x)} style="background-image:url('${fp.u}')${fp.z?`;background-size:${fp.z}`:''}${fp.pos?`;background-position:${fp.pos}`:''}"><em>${solo(x)?'Ver a peça':'Ver o look completo'}</em></a>
+  const lk = byId[x.look], mini = (lk && lk.capaAna && lk.modelo && lk.pieces.length===1 && !FOTO_PECA[norm(p.peca)]) ? `<i class="pc-mini" style="background-image:url('${modSrc(lk.modelo[0])}')"></i>` : '';  // foto pequena da loja no canto (look de 1 peça com foto da Ana na capa)
+  return `<article class="pcard"><a class="pc-im${fp.prod?' prod':''}" href="#" data-id="${x.look}"${solo(x)} style="background-image:url('${fp.u}')${fp.z?`;background-size:${fp.z}`:''}${fp.pos?`;background-position:${fp.pos}`:''}">${mini}<em>${solo(x)?'Ver a peça':'Ver o look completo'}</em></a>
     <div class="pc-tx"><small>${esc(p.loja)}</small><b>${esc(p.peca)}</b>${p.preco?`<span class="pr">R$ ${esc(p.preco)}</span>`:''}${sold&&p.link?`<span class="nt">${esc(sold)}</span>`:''}</div>${btn}</article>`;
 }
 function tileLook(id){ const l = byId[id]; if(!l) return '';
