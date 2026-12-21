@@ -356,6 +356,9 @@ function paginaPeca(s){
   let g = GRUPOS.find(G=>slug(G.nome)===s), sub = null, nomeTira = null;
   if(!g){ const ts = TIRAS.find(T=>slug(T.nome)===s && T.tipos.length===1); nomeTira = ts ? ts.nome : null; const t = ts ? ts.tipos[0] : TODAS.find(t=>slug(t)===s); if(!t) return false; g = GRUPOS.find(G=>G.tipos.includes(t)) || null; sub = t; }
   const tipos = sub ? [sub] : g.tipos, list = pecasDe(tipos), n = nLooks(tipos);
+  { const O = (CI.ordemDasAbas && typeof CI.ordemDasAbas==='object') ? CI.ordemDasAbas : {};  // ordem escolhida pela Ane (21/12); o resto vai depois, na ordem de sempre
+    const pos = x=>{ const o = Array.isArray(O[x.tipo]) ? O[x.tipo].map(String) : []; const i = Math.min(...x.looks.map(id=>{ const k=o.indexOf(id); return k<0?999:k; })); return i; };
+    list.sort((a,b)=>pos(a)-pos(b)); }
   const ti = TIRAS.findIndex(T=>slug(T.nome)===s);
   $('pgN').textContent = ti>=0 ? `${n2(ti)} · PEÇA POR PEÇA` : 'PEÇA POR PEÇA';
   $('pgT').textContent = nomeTira || (sub ? rot(sub) : g.nome);
