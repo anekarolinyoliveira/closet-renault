@@ -177,6 +177,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 159 | loja-domingao-huck | 26/04 | Francesca | Scarpin Gia Cinza | 1.998 | shopfrancesca.com | ✅ | 🎯 [abrir](https://www.shopfrancesca.com/produto/scarpin-gia-cinza-152746) |
 | 160 | loja-gilo-iemanja | 20/12 | Gilo | Boné Dad Hat Azul "Cria de Iemanjá" | 99 | usegilo.com.br | ✅ | 🎯 [abrir](https://usegilo.com.br/produtos/bone-dad-hat-azul-cria-de-iemanja-11l7f/) |
 | 161 | loja-mondepars-bone-marrom | 02/05 | Mondepars | Boné Dad Hat Marrom | 289 | mondepars.com | ⚠️ |  |
+| 162 | loja-youcom-positano | 14/08 | Youcom | Boné Amarelo Manteiga "Positano Italy" | 79,90 | youcom.com.br | ⚠️ |  |
 
 ## Esgotadas / sem preço (entram como "inspiração")
 
