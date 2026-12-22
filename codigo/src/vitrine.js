@@ -451,7 +451,11 @@ function paginaLoja(s){
   $('pgT').textContent = o.nome;
   $('pgSub').textContent = `${o.n} ${o.n>1?'peças':'peça'} desta loja em ${o.looks.size} ${o.looks.size>1?'looks':'look'} da Ana. Toque na foto para ver o look completo.`;
   $('pgChips').innerHTML = '';
-  $('pgGrid').className = 'pg-grid'; $('pgGrid').innerHTML = o.pecas.map(cardPeca).join('');
+  /* ordem escolhida pela Ane (pagina_inicial.js → ordemDasLojas, 22/12): nomes das peças na ordem; o resto vai depois */
+  const OL = (CI.ordemDasLojas && typeof CI.ordemDasLojas==='object') ? CI.ordemDasLojas : {};
+  const ord = (Object.entries(OL).find(([k])=>slug(k)===o.s)||[])[1], ol = Array.isArray(ord) ? ord.map(x=>norm(String(x)).trim()) : [];
+  const pos = x=>{ const i = ol.indexOf(norm(x.p.peca).trim()); return i<0 ? 999 : i; };
+  $('pgGrid').className = 'pg-grid'; $('pgGrid').innerHTML = o.pecas.slice().sort((a,b)=>pos(a)-pos(b)).map(cardPeca).join('');
   return true;
 }
 function paginaLooks(s){

@@ -177,6 +177,12 @@ window.CLOSET_INICIAL = {
     'Bonés': ['loja-gilo-iemanja', 'DgYniBtEUrN', 'Dfx8O1OEbeu', 'De7VV_VEca5', 'DckQ8TtEbtF', 'loja-mondepars-bone-marrom', 'loja-bershka-ny', 'DcJ1uNCD3A8', 'DfpXo2uEWbw', 'DgIIgLzkW21', 'Dg6XNKWRVzr', 'loja-disney-mickey', 'loja-youcom-positano', 'Dd1b550Echi', 'DeINWYSkUmD', 'Dc9sNBLEdDO', 'DaguesNkbV4'],
   },
 
+  /* 10. ORDEM DAS LOJAS — a ordem dos cartões na página de uma loja (ex.: Mondepars).
+     Nome da loja → nomes das peças (iguais à lista de peças), na ordem. O que não estiver na lista vem depois. */
+  ordemDasLojas: {
+    'Mondepars': ['Blazer Kai Creme', 'Calça Kai Creme', 'Blazer Kai Cinza Claro', 'Camisa Dua Rosa', 'Calça Kai Cinza Claro', 'Blazer Kai Lapela Dupla', 'Camisa Dua Box', 'Calça Kai', 'Gravata Pina', 'Boné Azul Marinho', 'Boné Dad Hat Marrom', 'Bootcut Jeans (R$ 860)'],
+  },
+
   /* 8. MENSAGENS DE FÃS — recado de quem deu o presente, aparece num quadrinho abaixo da data quando abre o look.
      look = código do look · texto = a mensagem · de = nome ou @ do fã (opcional, pode apagar) */
   mensagensDeFas: [
