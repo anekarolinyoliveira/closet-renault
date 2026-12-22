@@ -468,13 +468,55 @@ function paginaLooks(s){
   $('pgChips').innerHTML = s==='favoritos' ? '' : [`<a class="pillb" href="#looks-da-ana" aria-pressed="${!o}">TODOS</a>`].concat(OCASIOES.map(x=>`<a class="pillb" href="#looks-da-ana-${x.s}" aria-pressed="${o===x}">${esc(x.nome.toUpperCase())}</a>`)).join('');
   $('pgGrid').className = 'grid'; $('pgGrid').innerHTML = ids.length ? ids.map(tileLook).join('') : `<p class="pg-vazio">Você ainda não salvou nenhum look. Abra um look e toque em <b>Salvar nos favoritos</b>.</p>`;
 }
+/* ---------- pesquisa (lupa, #busca) — pedido da Ane 22/12 ---------- */
+let buscaQ = ''; try{ buscaQ = sessionStorage.getItem('closetBusca') || ''; }catch(e){}
+const ROUPA = ['Blusas','Camisetas','Regatas e tops','Calças','Shorts e saias','Vestidos','Macacões','Conjuntos','Blazers','Jaquetas e casacos','Pijamas'];
+const SUGEST = ['Bonés','Acessórios','Calçados','Calças','Camisetas','Vestidos','Zara','Rock in Rio'];
+const palheiro = x => { const t = x.tipo, extra = TIRAS.filter(T=>T.tipos.includes(t)).map(T=>T.nome).join(' ');
+  return norm([x.p.peca, x.p.loja, t, rot(t), extra, ROUPA.includes(t)?'roupa roupas':'', t==='Calçados'?'sapato sapatos':'', (LINKS[norm(x.p.peca)]||[]).map(y=>y.nome).join(' ')].join(' ')); };
+function resultadosBusca(){
+  const q = norm(buscaQ).trim(), tk = q.split(/\s+/).filter(Boolean);
+  if(!tk.length) return `<p class="bs-dica">Escreva o nome de uma peça, loja, tipo (boné, calça, brinco…) ou evento.</p>`;
+  const tem = h => tk.every(w=>h.includes(w));
+  const cats = TIRAS.map(T=>({ nome:T.nome, h:'#peca-'+slug(T.nome) })).concat(TODAS.filter(t=>!TIRAS.some(T=>slug(T.nome)===slug(t))).map(t=>({ nome:rot(t), h:'#peca-'+slug(t) })))
+    .filter(c=>tem(norm(c.nome)) && (c.h.startsWith('#peca-') ? true : true));
+  const lojas = LOJAS.filter(o=>tem(norm(o.nome)));
+  const pecas = PECAS.filter(x=>tem(palheiro(x)));
+  const looks = VIS.filter(l=>tem(norm([l.title, l.short, l.dateLong].join(' ')))).slice(0, 20);
+  const n = pecas.length;
+  let h = `<p class="bs-res">${n ? `${n} ${n>1?'peças encontradas':'peça encontrada'}` : 'Nenhuma peça encontrada'}${lojas.length?` · ${lojas.length} ${lojas.length>1?'lojas':'loja'}`:''}${looks.length?` · ${looks.length} ${looks.length>1?'looks':'look'}`:''}</p>`;
+  if(cats.length || lojas.length) h += `<div class="bs-sec"><small>${lojas.length&&cats.length?'TIPOS E LOJAS':lojas.length?'LOJAS':'TIPOS DE PEÇA'}</small><div class="bs-pills">${cats.map(c=>`<a class="pillb" href="${c.h}">${esc(c.nome.toUpperCase())} →</a>`).join('')}${lojas.map(o=>`<a class="pillb" href="#loja-${o.s}">${esc(o.nome.toUpperCase())} · ${o.n} →</a>`).join('')}</div></div>`;
+  if(n) h += `<div class="bs-sec"><small>PEÇAS</small><div class="pg-grid">${pecas.slice(0, 80).map(cardPeca).join('')}</div></div>`;
+  if(looks.length) h += `<div class="bs-sec"><small>LOOKS</small><div class="grid">${looks.map(l=>tileLook(l.id)).join('')}</div></div>`;
+  if(!n && !looks.length && !lojas.length && !cats.length) h += `<p class="bs-dica">Tente outra palavra, por exemplo: ${SUGEST.slice(0,4).join(', ')}.</p>`;
+  return h;
+}
+function paginaBusca(){
+  $('pgN').textContent = 'PESQUISAR NO CLOSET RENAULT';
+  $('pgT').textContent = 'Pesquisar';
+  $('pgSub').innerHTML = `<label class="bs-box"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4 14 14"/></svg><input id="bsIn" type="search" enterkeyhint="search" autocomplete="off" placeholder="Boné, Zara, calça, brinco…" value="${esc(buscaQ)}"><button type="button" id="bsX" aria-label="Limpar"${buscaQ?'':' hidden'}>×</button></label>`;
+  $('pgChips').innerHTML = SUGEST.map(t=>`<button class="pillb" type="button" data-bs="${esc(t)}" aria-pressed="${norm(t)===norm(buscaQ).trim()}">${esc(t.toUpperCase())}</button>`).join('');
+  $('pgGrid').className = 'bs-out'; $('pgGrid').innerHTML = resultadosBusca();
+  const inp = $('bsIn'); let tm = 0;
+  const muda = v=>{ buscaQ = v; try{ sessionStorage.setItem('closetBusca', v); }catch(e){} $('bsX').hidden = !v;
+    $('pgChips').querySelectorAll('[data-bs]').forEach(b=>b.setAttribute('aria-pressed', norm(b.dataset.bs)===norm(v).trim()));
+    clearTimeout(tm); tm = setTimeout(()=>{ $('pgGrid').innerHTML = resultadosBusca(); }, 120); };
+  inp.addEventListener('input', ()=>muda(inp.value));
+  inp.addEventListener('keydown', e=>{ if(e.key==='Enter'){ e.preventDefault(); inp.blur(); } });
+  $('bsX').addEventListener('click', ()=>{ inp.value=''; muda(''); inp.focus(); });
+  $('pgChips').onclick = e=>{ const b = e.target.closest('[data-bs]'); if(!b) return; inp.value = b.dataset.bs; muda(b.dataset.bs); };
+  if(!phone() || !buscaQ) setTimeout(()=>inp.focus({preventScroll:true}), 350);
+  return true;
+}
 function abrirPg(){
   const h = decodeURIComponent(location.hash.slice(1));
   let ok = false;
+  $('pgChips').onclick = null;
   if(h.startsWith('peca-')) ok = paginaPeca(h.slice(5));
   else if(h.startsWith('loja-')) ok = paginaLoja(h.slice(5));
   else if(h==='looks-da-ana' || h.startsWith('looks-da-ana-')){ paginaLooks(h.slice(13)); ok = true; }
   else if(h==='favoritos'){ paginaLooks('favoritos'); ok = true; }
+  else if(h==='busca') ok = paginaBusca();
   if(!ok){ fecharPg(); return; }
   const first = !pgOpen; pgOpen = true; $('pg').scrollTop = 0;
   if(lenis) lenis.stop(); document.body.style.overflow = 'hidden';
@@ -484,7 +526,7 @@ function abrirPg(){
     gsap.fromTo('#pgT', { yPercent:40, opacity:0 }, { yPercent:0, opacity:1, duration:.8, ease:'power3.out', delay: first?.25:0 });
     gsap.fromTo('#pgGrid > *', { opacity:0, y:30 }, { opacity:1, y:0, duration:.7, ease:'power3.out', stagger:.04, delay: first?.35:.05 });
   }
-  if(first) setTimeout(()=>$('pgBack').focus({preventScroll:true}), 50);
+  if(first && h!=='busca') setTimeout(()=>$('pgBack').focus({preventScroll:true}), 50);
 }
 function fecharPg(){
   if(!pgOpen) return; pgOpen = false;
@@ -494,7 +536,7 @@ function fecharPg(){
 }
 let pgEmpurrada = false;  // a página entrou no histórico (veio de um toque no site)? então "Voltar" = voltar do celular
 on(window, 'hashchange', ()=>{ if(!pgOpen) pgEmpurrada = true; abrirPg(); if(!pgOpen) pgEmpurrada = false; });
-on($('pg'), 'click', e=>{ const a = e.target.closest('a[href^="#peca-"],a[href^="#looks-da-ana"]'); if(!a) return; e.preventDefault(); location.replace(a.getAttribute('href')); });
+on($('pg'), 'click', e=>{ const a = e.target.closest('a[href^="#peca-"],a[href^="#looks-da-ana"]'); if(!a || location.hash==='#busca') return; e.preventDefault(); location.replace(a.getAttribute('href')); });
 const sairPg = ()=>{ if(pgEmpurrada){ pgEmpurrada = false; history.back(); } else { history.replaceState(null, '', location.pathname + location.search); fecharPg(); } };
 on($('pgBack'), 'click', sairPg);
 on(document, 'keydown', e=>{ if(e.key==='Escape' && pgOpen && !modalOpen) sairPg(); });

@@ -588,3 +588,20 @@ section.lojas{height:auto}
 .m-sw::-webkit-scrollbar{display:none}
 .m-sw button{flex:none;white-space:nowrap}
 .lks-mais{font-size:calc(11*var(--u));color:var(--muted)}
+/* pesquisa (22/12) */
+#buscaBtn svg,.pg-lupa svg{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round}
+.pg-lupa{justify-self:end;width:calc(40*var(--u));height:calc(40*var(--u));border-radius:50%;background:var(--pill);display:grid;place-items:center}
+.pg-lupa svg{width:calc(17*var(--u));height:calc(17*var(--u))}
+.bs-box{display:flex;align-items:center;gap:calc(10*var(--u));margin-top:calc(10*var(--u));width:min(100%,calc(640*var(--u)));height:calc(56*var(--u));padding:0 calc(10*var(--u)) 0 calc(20*var(--u));border-radius:99px;background:#fff;border:1.5px solid rgba(38,19,42,.25)}
+.bs-box:focus-within{border-color:var(--ink)}
+.bs-box svg{flex:none;width:calc(20*var(--u));height:calc(20*var(--u));fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round}
+.bs-box input{flex:1;min-width:0;border:0;outline:0;background:none;font:inherit;font-size:max(16px,calc(17*var(--u)));color:var(--ink)}
+.bs-box input::-webkit-search-cancel-button{display:none}
+.bs-box button{flex:none;width:calc(36*var(--u));height:calc(36*var(--u));border-radius:50%;border:0;background:rgba(38,19,42,.08);color:var(--ink);font-size:calc(20*var(--u));line-height:1;cursor:pointer}
+.bs-res{margin:0 0 calc(22*var(--u));font-size:calc(13*var(--u));letter-spacing:.06em;color:var(--muted)}
+.bs-dica{color:var(--muted);font-size:calc(15*var(--u))}
+.bs-sec{margin-bottom:calc(40*var(--u))}
+.bs-sec>small{display:block;margin-bottom:calc(14*var(--u));font-size:calc(12*var(--u));letter-spacing:.2em;font-weight:600;color:var(--muted)}
+.bs-pills{display:flex;flex-wrap:wrap;gap:calc(8*var(--u))}
+.bs-pills .pillb{height:calc(38*var(--u));padding:0 calc(18*var(--u));font-size:calc(12.5*var(--u))}
+#favBtn{display:none}  /* coração tirado do topo: a lupa ficou no lugar (Ane, 22/12) */

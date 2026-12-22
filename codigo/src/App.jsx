@@ -7,6 +7,7 @@ import { startVitrine } from './vitrine';
 import './vitrine.css';
 
 const IG = 'https://www.instagram.com/closetanarenault/';
+const lupa = <svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.6" /><path d="M10.4 10.4 14 14" /></svg>;
 const heart = <svg viewBox="0 0 16 16"><path d="M8 13.6S2.4 10.3 2.4 6.1A3.1 3.1 0 0 1 8 4.2a3.1 3.1 0 0 1 5.6 1.9c0 4.2-5.6 7.5-5.6 7.5z" /></svg>;
 
 export default function App() {
@@ -24,6 +25,7 @@ export default function App() {
           <div className="nav r hu">
             <a className="hideM" href="#todos">TODOS OS LOOKS</a>
             <a className="pillb hideM" href={IG} target="_blank" rel="noopener">@CLOSETANARENAULT</a>
+            <a className="round" id="buscaBtn" href="#busca" aria-label="Pesquisar">{lupa}</a>
             <button className="round" id="favBtn" aria-label="Ver favoritos">{heart}<span className="cnt" id="favCnt" hidden>0</span></button>
           </div>
           <svg className="rays hu" viewBox="0 0 1408 924" preserveAspectRatio="none" aria-hidden="true">
@@ -111,7 +113,7 @@ export default function App() {
       {/* página de cada tipo de peça / Looks da Ana (abre por cima, endereço #peca-calcas, #looks-da-ana…) */}
       <section className="pg" id="pg" aria-hidden="true" data-lenis-prevent>
         <div className="pg-in">
-          <div className="pg-top"><button className="pg-back" id="pgBack" type="button">← Voltar</button><a className="pg-logo" href="#todos">CLOSET RENAULT</a><span></span></div>
+          <div className="pg-top"><button className="pg-back" id="pgBack" type="button">← Voltar</button><a className="pg-logo" href="#todos">CLOSET RENAULT</a><a className="pg-lupa" id="pgLupa" href="#busca" aria-label="Pesquisar">{lupa}</a></div>
           <div className="pg-head"><p className="pg-n" id="pgN"></p><h2 id="pgT"></h2><p className="pg-sub" id="pgSub"></p></div>
           <div className="chips pg-chips" id="pgChips"></div>
           <div id="pgGrid"></div>
