@@ -188,6 +188,7 @@ window.CLOSET_INICIAL = {
     { peca:'Jeans ZW Collection Barrel Cintura Média (ref 9632/269/406)', foto:'/previa_fotos/jeans-zw-barrel-ana.jpg', posicao:'50% 20%' },
     { peca:'Sandália de Salto com Tiras Cruzadas (ref 3398/710/420)', foto:'/previa_fotos/sandalia-tiras-zara.jpg', posicao:'50% 40%', canto:'/modelo_loja/Df7gl1rkZZ9.jpg' },
     { peca:'Saia Bordados Franjas ZW Collection', canto:'/modelo_loja/zara-saia-bordados.jpg' },
+    { peca:'Moletom Interlock com Capuz – Azulão (ref 3641/814/420)', canto:'/modelo_loja/zara-moletom-azulao.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
