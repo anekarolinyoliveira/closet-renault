@@ -254,7 +254,7 @@ function renderVitrine(){
   if($('laLeg')) $('laLeg').textContent = fg.legenda || ''; $('laPh').setAttribute('aria-label', `Abrir o look ${fg.legenda||''}`.trim());
   if(LA.texto && $('laSub')) $('laSub').textContent = LA.texto;
   const al = byId[fg.look]; $('laN').textContent = al ? `${al.pieces.length} peças` : '';
-  /* a foto grande passa sozinha pelos looks das categorias (pedido da Ane, 21/12): a cada 4 s troca com um esmaecer */
+  /* a foto grande passa sozinha pelos looks das categorias (pedido da Ane, 21/12): a cada 2 s troca com um esmaecer (era 4 s; Ane pediu 2 s em 22/12) */
   const ph = $('laPh'), slides = [{ u:fotoCI(fg.foto, fg.look), id:fg.look, leg:fg.legenda||'', pos:fg.posicao||'' }];
   const fora = new Set(lista(LA.foraDasFotos, []).map(String));
   OCASIOES.forEach(o=>o.ids.forEach(id=>{ const l = byId[id]; if(l && !fora.has(id) && !slides.some(x=>x.id===id)) slides.push({ u:fotoAny(id), id, leg:l.short.replace(/^(Look - |Ana\/|Ana - |Ana na |Ana Paula Renault para )/,'').replace(/^Ana, /,''), pos:'' }); }));
@@ -269,7 +269,7 @@ function renderVitrine(){
       im.onload = ()=>{ fade.style.transition = 'none'; fade.style.opacity = 0; fade.style.backgroundImage = `url('${sl.u}')`; fade.style.backgroundPosition = sl.pos || '';
         requestAnimationFrame(()=>requestAnimationFrame(()=>{ fade.style.transition = 'opacity .9s ease'; fade.style.opacity = 1; }));
         setTimeout(()=>{ mostra(sl); fade.style.transition = 'none'; fade.style.opacity = 0; }, 950); };
-      im.src = sl.u; }, 4000);
+      im.src = sl.u; }, 2000);
   }
 }
 
