@@ -164,7 +164,7 @@ window.CLOSET_INICIAL = {
     { peca:'Blazer Kai Lapela Dupla', canto:'/modelo_loja/mondepars-blazer-kai-lapela-dupla.jpg' },
     { peca:'Calça Kai', canto:'/modelo_loja/mondepars-calca-kai-risca.jpg' },
     { peca:'Blazer Kai Creme', canto:'/modelo_loja/mondepars-blazer-kai-creme.jpg' },
-    { peca:'Calça Kai Creme', canto:'/modelo_loja/mondepars-calca-kai-creme.jpg' },
+    { peca:'Calça Kai Creme', foto:'/previa_fotos/calca-kai-creme-ana.jpg', posicao:'50% 30%', canto:'/modelo_loja/mondepars-calca-kai-creme.jpg' },
     { peca:'Blazer Kai Cinza Claro', foto:'/previa_fotos/blazer-kai-cinza-ana.jpg', posicao:'50% 20%', canto:'/modelo_loja/mondepars-blazer-kai-cinza-claro.jpg' },
     { peca:'Calça Kai Cinza Claro', canto:'/modelo_loja/mondepars-calca-kai-cinza-claro.jpg' },
     { peca:'Camisa Dua Rosa', foto:'/previa_fotos/camisa-dua-rosa-ana.jpg', posicao:'50% 20%', canto:'/modelo_loja/mondepars-camisa-dua-rosa.jpg' },
