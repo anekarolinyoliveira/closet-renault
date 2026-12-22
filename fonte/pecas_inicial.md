@@ -148,10 +148,9 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 121 | loja-rshype-quimono-preto | 01/04 | RS Hype | Quimono Linho Puro Bordado Preto | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-preto/) |
 | 122 | loja-rshype-quimono-preto | 01/04 | RS Hype | Quimono Linho Puro Bordado Branco | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-branco/) |
 | 123 | loja-rshype-quimono-preto | 01/04 | RS Hype | Camisa Ella Bordada | 598 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/camisa-ella-bordada/) |
-| 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Love Fly Yellow | 498 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/love-flyes-yellow) |
+| 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Love Fly Yellow e Howdy | 498 (Love Fly) | loulouxshoes.com.br | ✅ | 🏬 [abrir](https://www.loulouxshoes.com.br/) |
 | 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Power Boot Bluetim | 898 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/power-boot-bluetim) |
 | 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Salto Alto Coque Banana Pop Art | 798 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/coque-banana) |
-| 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Howdy |  | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/howdy) |
 | 129 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Brinco Lagosta | 80 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/brinco-lagosta) |
 | 130 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Choker Bandana | 100 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/c%C3%B3pia-de-choker-bandana-1) |
 | 131 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Mix Iansã | 400 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/mix-ians%C3%A3) |
