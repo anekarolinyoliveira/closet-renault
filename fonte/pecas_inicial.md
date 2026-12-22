@@ -147,9 +147,8 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Mais LouLoux da Ana | 698 (Coque Banana) / 498 (Love Fly) | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/coque-banana-amarelo) |
 | 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Power Boot Bluetim | 898 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/power-boot-bluetim) |
 | 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Salto Alto Coque Banana Pop Art | 798 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/coque-banana) |
-| 129 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Brinco Lagosta | 80 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/brinco-lagosta) |
+| 129 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Brinco Lagosta e Mix Iansã | 80 (Brinco) / 400 (Mix) | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/brinco-lagosta) |
 | 130 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Choker Bandana | 100 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/c%C3%B3pia-de-choker-bandana-1) |
-| 131 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Mix Iansã | 400 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/mix-ians%C3%A3) |
 | 132 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Bandana Lisa | 40 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/bandana-lisa) |
 | 142 | Dg6XNKWRVzr | 14/12 | Polo Ralph Lauren | Boné Masculino Preto (Iguatemi 365) | 430 | iguatemi365.com | ✅ | 🎯 [abrir](https://www.iguatemi365.com/bone-masculino-68596-311290/p) |
 | 143 | Dg_BWJlEdbN | 15/12 | RS Hype | Calça Fiji Areia | 419 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/calca-fiji-areia/) |

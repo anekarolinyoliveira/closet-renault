@@ -176,6 +176,9 @@ window.CLOSET_INICIAL = {
               { nome:'Legging Selva', link:'https://www.fitlegs.com.br/products/legging-shiny-poder-da-selva-black', foto:'/modelo_loja/fitlegs-legging-selva.jpg' } ] },
     { peca:'Macacão Lycra Princess Preto', canto:'/modelo_loja/fitlegs-macacao-princess.jpg' },
     { peca:'Macacão Twist Shiny Secret Garden Sky', canto:'/modelo_loja/fitlegs-macacao-twist.jpg' },
+    { peca:'Brinco Lagosta e Mix Iansã',
+      links:[ { nome:'Brinco Lagosta', link:'https://www.negaloraacessorios.com/product-page/brinco-lagosta', foto:'/modelo_loja/negalora-brinco-lagosta.jpg' },
+              { nome:'Mix Iansã', link:'https://www.negaloraacessorios.com/product-page/mix-ians%C3%A3', foto:'/modelo_loja/negalora-mix-iansa.jpg' } ] },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
