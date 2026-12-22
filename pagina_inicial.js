@@ -176,7 +176,7 @@ window.CLOSET_INICIAL = {
               { nome:'Legging Selva', link:'https://www.fitlegs.com.br/products/legging-shiny-poder-da-selva-black', foto:'/modelo_loja/fitlegs-legging-selva.jpg' } ] },
     { peca:'Macacão Lycra Princess Preto', canto:'/modelo_loja/fitlegs-macacao-princess.jpg' },
     { peca:'Macacão Twist Shiny Secret Garden Sky', canto:'/modelo_loja/fitlegs-macacao-twist.jpg' },
-    { peca:'Mais Nega Lora da Ana', foto:'/modelo_loja/negalora-logo.jpg', produto:true,
+    { peca:'Mais Nega Lora da Ana', foto:'/modelo_loja/negalora-logo.jpg', produto:true, instagram:'https://www.instagram.com/negaloraacessorios/',
       links:[ { nome:'Brinco Lagosta', link:'https://www.negaloraacessorios.com/product-page/brinco-lagosta', foto:'/modelo_loja/negalora-brinco-lagosta.jpg' },
               { nome:'Mix Iansã', link:'https://www.negaloraacessorios.com/product-page/mix-ians%C3%A3', foto:'/modelo_loja/negalora-mix-iansa.jpg' } ] },
     { peca:'Choker Bandana e Bandana Lisa',
