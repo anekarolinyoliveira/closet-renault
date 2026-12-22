@@ -440,15 +440,16 @@ function renderLojas(){
   const m = new Map();
   PECAS.forEach(x=>{ const nome = (x.p.loja||'').trim(); if(!nome) return; const k = slug(nome);
     if(!m.has(k)) m.set(k, { nome, s:k, pecas:[], looks:new Set() }); const o = m.get(k); o.pecas.push(x); x.looks.forEach(id=>o.looks.add(id)); });
-  LOJAS = [...m.values()].sort((a,b)=>b.pecas.length-a.pecas.length || a.nome.localeCompare(b.nome,'pt'));
-  $('ljGrid').innerHTML = LOJAS.map((o,i)=>`<a class="lj${i>=15?' esc':''}" href="#loja-${o.s}"><b>${esc(o.nome)}</b><small>${o.pecas.length} ${o.pecas.length>1?'PEÇAS':'PEÇA'}</small></a>`).join('');
+  LOJAS = [...m.values()]; LOJAS.forEach(o=>{ o.n = o.pecas.reduce((t,x)=>t+Math.max(1,(LINKS[norm(x.p.peca)]||[]).length),0); });  // card com vários sapatos conta cada um (22/12)
+  LOJAS.sort((a,b)=>b.n-a.n || a.nome.localeCompare(b.nome,'pt'));
+  $('ljGrid').innerHTML = LOJAS.map((o,i)=>`<a class="lj${i>=15?' esc':''}" href="#loja-${o.s}"><b>${esc(o.nome)}</b><small>${o.n} ${o.n>1?'PEÇAS':'PEÇA'}</small></a>`).join('');
   $('ljMais').textContent = `VER TODAS AS ${LOJAS.length} LOJAS ↓`;
 }
 function paginaLoja(s){
   const o = LOJAS.find(o=>o.s===s); if(!o) return false;
   $('pgN').textContent = 'VOCÊ ENCONTRA NO CLOSET RENAULT';
   $('pgT').textContent = o.nome;
-  $('pgSub').textContent = `${o.pecas.length} ${o.pecas.length>1?'peças':'peça'} desta loja em ${o.looks.size} ${o.looks.size>1?'looks':'look'} da Ana. Toque na foto para ver o look completo.`;
+  $('pgSub').textContent = `${o.n} ${o.n>1?'peças':'peça'} desta loja em ${o.looks.size} ${o.looks.size>1?'looks':'look'} da Ana. Toque na foto para ver o look completo.`;
   $('pgChips').innerHTML = '';
   $('pgGrid').className = 'pg-grid'; $('pgGrid').innerHTML = o.pecas.map(cardPeca).join('');
   return true;
