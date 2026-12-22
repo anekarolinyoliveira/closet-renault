@@ -168,6 +168,12 @@ window.CLOSET_INICIAL = {
     { peca:'Blazer Kai Cinza Claro', foto:'/previa_fotos/blazer-kai-cinza-ana.jpg', posicao:'50% 20%', canto:'/modelo_loja/mondepars-blazer-kai-cinza-claro.jpg' },
     { peca:'Calça Kai Cinza Claro', canto:'/modelo_loja/mondepars-calca-kai-cinza-claro.jpg' },
     { peca:'Camisa Dua Rosa', foto:'/previa_fotos/camisa-dua-rosa-ana.jpg', posicao:'50% 20%', canto:'/modelo_loja/mondepars-camisa-dua-rosa.jpg' },
+    { peca:'Mais Fitlegs da Ana', foto:'/modelo_loja/fitlegs-top-tie-dye.jpg', produto:true,
+      links:[ { nome:'Top Tie Dye', link:'https://www.fitlegs.com.br/products/top-cropped-shiny-tie-dye-brisa-azul', foto:'/modelo_loja/fitlegs-top-tie-dye.jpg' },
+              { nome:'Top Bronze', link:'https://www.fitlegs.com.br/products/top-cropped-shiny-bronze-glow', foto:'/modelo_loja/fitlegs-top-bronze.jpg' },
+              { nome:'Legging Bronze', link:'https://www.fitlegs.com.br/products/legging-shiny-bronze-glow', foto:'/modelo_loja/fitlegs-legging-bronze.jpg' },
+              { nome:'Top Selva', link:'https://www.fitlegs.com.br/products/top-basic-shiny-poder-da-selva-black', foto:'/modelo_loja/fitlegs-top-selva.jpg' },
+              { nome:'Legging Selva', link:'https://www.fitlegs.com.br/products/legging-shiny-poder-da-selva-black', foto:'/modelo_loja/fitlegs-legging-selva.jpg' } ] },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 

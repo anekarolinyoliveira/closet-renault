@@ -327,7 +327,7 @@ try { (Array.isArray(CI.fotosDasPecas) ? CI.fotosDasPecas : []).forEach(x=>{
   if(!x || !x.peca) return;
   if(x.canto) CANTO[norm(String(x.peca)).trim()] = fotoCI(String(x.canto).trim());  // foto pequena da loja no canto do cartão
   if(x.instagram) IG_PECA[norm(String(x.peca)).trim()] = String(x.instagram);  // botão embaixo da foto ao abrir a peça (22/12)
-  if(Array.isArray(x.links)) { const ls = x.links.filter(y=>y && y.link).map(y=>({ nome:String(y.nome||'Ver na loja'), link:String(y.link) })); if(ls.length) LINKS[norm(String(x.peca)).trim()] = ls; }  // vários botões de loja na mesma peça (22/12)
+  if(Array.isArray(x.links)) { const ls = x.links.filter(y=>y && y.link).map(y=>({ nome:String(y.nome||'Ver na loja'), link:String(y.link), foto:y.foto ? fotoCI(String(y.foto)) : '' })); if(ls.length) LINKS[norm(String(x.peca)).trim()] = ls; }  // vários botões de loja na mesma peça (22/12)
   if(!x.foto) return;
   const o = { u:fotoCI(String(x.foto).trim()) };
   if(x.zoom) o.z = /^\d+(\.\d+)?$/.test(String(x.zoom)) ? x.zoom+'%' : String(x.zoom);
@@ -544,8 +544,9 @@ function openPeca(id, k){
   $('mPcs').innerHTML = pieceHTML(p);
   /* peça com vários sapatos (fotosDasPecas → links): botões com a foto de cada um, das fotos da loja do look (22/12) */
   const ls = LINKS[norm(p.peca)];
-  if(ls && ls.length>1 && l.modelo && l.modelo.length){
-    const vs = [{ t:p.loja.split(' ')[0], src:u }].concat(l.modelo.slice(0, ls.length).map((f,k)=>({ t:ls[k].nome, src:modSrc(f) })));
+  if(ls && ls.length>1 && (ls.every(y=>y.foto) || (l.modelo && l.modelo.length))){
+    const vs = ls.every(y=>y.foto) ? ls.map(y=>({ t:y.nome, src:y.foto }))  // cada peça com a própria foto da loja
+      : [{ t:p.loja.split(' ')[0], src:u }].concat(l.modelo.slice(0, ls.length).map((f,k)=>({ t:ls[k].nome, src:modSrc(f) })));
     const show = k=>{ $('mImg').src = vs[k].src; $('mPh').style.setProperty('--bg', `url(${vs[k].src})`); [...$('mSw').children].forEach((b,j)=>b.setAttribute('aria-pressed', j===k)); };
     $('mSw').innerHTML = vs.map((v,k)=>`<button data-k="${k}">${esc(v.t)}</button>`).join('');
     $('mSw').onclick = e=>{ const b=e.target.closest('button'); if(b) show(+b.dataset.k); }; show(0);
