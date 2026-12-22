@@ -182,6 +182,9 @@ window.CLOSET_INICIAL = {
     { peca:'Choker Bandana e Bandana Lisa',
       links:[ { nome:'Choker Bandana', link:'https://www.negaloraacessorios.com/product-page/c%C3%B3pia-de-choker-bandana-1', foto:'/modelo_loja/negalora-choker-bandana.jpg' },
               { nome:'Bandana Lisa', link:'https://www.negaloraacessorios.com/product-page/bandana-lisa' } ] },
+    { peca:'Camisa Listrada e Calça Pijama ZW Collection',
+      links:[ { nome:'Camisa', link:'https://www.zara.com/br/pt/camisa-listrada-jacquard-zw-collection-p09479992.html?v1=573167896' },
+              { nome:'Calça', link:'https://www.zara.com/br/pt/search?searchTerm=cal%C3%A7a%20pijama%20estruturada%20zw%20collection' } ] },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
