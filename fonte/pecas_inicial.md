@@ -148,7 +148,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 121 | loja-rshype-quimono-preto | 01/04 | RS Hype | Quimono Linho Puro Bordado Preto | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-preto/) |
 | 122 | loja-rshype-quimono-preto | 01/04 | RS Hype | Quimono Linho Puro Bordado Branco | 589 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/quimono-linho-puro-bordado-branco/) |
 | 123 | loja-rshype-quimono-preto | 01/04 | RS Hype | Camisa Ella Bordada | 598 | rshype.com.br | ✅ | 🎯 [abrir](https://rshype.com.br/produto/camisa-ella-bordada/) |
-| 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Mais LouLoux da Ana | 498 (Love Fly) | loulouxshoes.com.br | ✅ | 🏬 [abrir](https://www.loulouxshoes.com.br/) |
+| 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Mais LouLoux da Ana | 498 (Love Fly) | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/coque-banana-amarelo) |
 | 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Power Boot Bluetim | 898 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/power-boot-bluetim) |
 | 124 | loja-louloux-loveflyes | 01/04 | LouLoux Shoes | Salto Alto Coque Banana Pop Art | 798 | loulouxshoes.com.br | ✅ | 🎯 [abrir](https://www.loulouxshoes.com.br/coque-banana) |
 | 129 | loja-negalora-bbb | 01/04 | Nega Lora Acessórios | Brinco Lagosta | 80 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/brinco-lagosta) |
