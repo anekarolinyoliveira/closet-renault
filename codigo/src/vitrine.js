@@ -520,7 +520,7 @@ catch(e){ console.warn('pagina_inicial.js (Mensagens de fãs):', e); }
 function openLook(id){
   const l = byId[id]; if(!l) return; curId = id; lastFocus = document.activeElement;
   const src = l.limpa ? foto(id) : fotoAny(id);
-  const views = [{t:'Ana', src}].concat((l.extra||[]).map((f,k)=>({t:'Ana '+(k+2), src:`/fotos/${f}`}))).concat((l.modelo||[]).map((f,k)=>({t: k ? 'Loja '+(k+1) : 'Foto da loja', src:modSrc(f)})));
+  const views = [{t:'Ana', src}].concat((l.extra||[]).map((f,k)=>({t:'Ana '+(k+2), src:`/fotos/${f}`}))).concat((l.modelo||[]).map((f,k)=>({t: l.modelo.length>1 ? 'Loja '+(k+1) : 'Foto da loja', src:modSrc(f)})));
   const show = k=>{ $('mImg').src = views[k].src; $('mPh').style.setProperty('--bg', `url(${views[k].src})`); [...$('mSw').children].forEach((b,j)=>b.setAttribute('aria-pressed', j===k));
     if(!reduce) gsap.fromTo('#mImg', { opacity: 0, scale: .97 }, { opacity: 1, scale: 1, duration: .5, ease: 'power3.out' }); };
   $('mSw').innerHTML = views.length>1 ? views.map((v,k)=>`<button data-k="${k}">${v.t}</button>`).join('') : '';
