@@ -587,3 +587,4 @@ section.lojas{height:auto}
 .m-sw{right:76px;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .m-sw::-webkit-scrollbar{display:none}
 .m-sw button{flex:none;white-space:nowrap}
+.lks-mais{font-size:calc(11*var(--u));color:var(--muted)}
