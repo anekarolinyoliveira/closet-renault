@@ -178,9 +178,7 @@ window.CLOSET_INICIAL = {
     { peca:'Macacão Twist Shiny Secret Garden Sky', canto:'/modelo_loja/fitlegs-macacao-twist.jpg' },
     { peca:'Mais Nega Lora da Ana', foto:'/modelo_loja/negalora-brinco-lagosta.jpg?v=2', produto:true,
       links:[ { nome:'Brinco Lagosta', link:'https://www.negaloraacessorios.com/product-page/brinco-lagosta', foto:'/modelo_loja/negalora-brinco-lagosta.jpg' },
-              { nome:'Mix Iansã', link:'https://www.negaloraacessorios.com/product-page/mix-ians%C3%A3', foto:'/modelo_loja/negalora-mix-iansa.jpg' },
-              { nome:'Choker Bandana', link:'https://www.negaloraacessorios.com/product-page/c%C3%B3pia-de-choker-bandana-1', foto:'/modelo_loja/negalora-choker-bandana.jpg' },
-              { nome:'Bandana Lisa', link:'https://www.negaloraacessorios.com/product-page/bandana-lisa' } ] },
+              { nome:'Mix Iansã', link:'https://www.negaloraacessorios.com/product-page/mix-ians%C3%A3', foto:'/modelo_loja/negalora-mix-iansa.jpg' } ] },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
