@@ -156,6 +156,7 @@ window.CLOSET_INICIAL = {
     { peca:'Pixel (colorido)', canto:'/modelo_loja/DZ3sNL8kc7e.jpg' },
     { peca:'Salto Alto Coque Banana Pop Art', canto:'/modelo_loja/DYs1rS_xQqt.jpg' },
     { peca:'Love Fly Yellow', canto:'/modelo_loja/loja-louloux-loveflyes.jpg' },
+    { peca:'Rino Carmim', canto:'/modelo_loja/louloux-rino-carmim.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
