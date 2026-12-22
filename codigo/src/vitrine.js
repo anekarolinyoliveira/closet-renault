@@ -321,11 +321,12 @@ const FOTO_PECA = {
   'colar mini casulo branco':['/modelo_loja/DbLzfGQEUk6.jpg',1],
   'sandalia martu lilas (r$ 1.988)':'/fotos/DbLzfGQEUk6_2.jpg',
 };
-const CANTO = {}, LINKS = {};
+const CANTO = {}, LINKS = {}, IG_PECA = {};
 /* pagina_inicial.js → fotosDasPecas: a Ane escolhe a foto do cartão de cada peça (20/12). Vale por cima da lista acima. */
 try { (Array.isArray(CI.fotosDasPecas) ? CI.fotosDasPecas : []).forEach(x=>{
   if(!x || !x.peca) return;
   if(x.canto) CANTO[norm(String(x.peca)).trim()] = fotoCI(String(x.canto).trim());  // foto pequena da loja no canto do cartão
+  if(x.instagram) IG_PECA[norm(String(x.peca)).trim()] = String(x.instagram);  // botão embaixo da foto ao abrir a peça (22/12)
   if(Array.isArray(x.links)) { const ls = x.links.filter(y=>y && y.link).map(y=>({ nome:String(y.nome||'Ver na loja'), link:String(y.link) })); if(ls.length) LINKS[norm(String(x.peca)).trim()] = ls; }  // vários botões de loja na mesma peça (22/12)
   if(!x.foto) return;
   const o = { u:fotoCI(String(x.foto).trim()) };
@@ -543,7 +544,7 @@ function openPeca(id, k){
     const show = k=>{ $('mImg').src = vs[k].src; $('mPh').style.setProperty('--bg', `url(${vs[k].src})`); [...$('mSw').children].forEach((b,j)=>b.setAttribute('aria-pressed', j===k)); };
     $('mSw').innerHTML = vs.map((v,k)=>`<button data-k="${k}">${esc(v.t)}</button>`).join('');
     $('mSw').onclick = e=>{ const b=e.target.closest('button'); if(b) show(+b.dataset.k); }; show(0);
-    $('mIg').style.display = 'none';
+    const ig = IG_PECA[norm(p.peca)]; if(ig){ $('mIg').href = ig; $('mIg').textContent = 'Instagram da loja ↗'; $('mIg').style.display = ''; } else $('mIg').style.display = 'none';
   }
 }
 /* cupom: toque para copiar (aba Cupons, 2026-12-08) */

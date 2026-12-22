@@ -155,7 +155,7 @@ window.CLOSET_INICIAL = {
     { peca:'Bota El Camino Coyote', canto:'/modelo_loja/DdAF9y2gHfI.jpg' },
     { peca:'Pixel (colorido)', canto:'/modelo_loja/DZ3sNL8kc7e.jpg' },
     { peca:'Salto Alto Coque Banana Pop Art', canto:'/modelo_loja/DYs1rS_xQqt.jpg' },
-    { peca:'Mais LouLoux da Ana', foto:'/fotos/loja-louloux-loveflyes.jpg?v=2', produto:true,
+    { peca:'Mais LouLoux da Ana', foto:'/fotos/loja-louloux-loveflyes.jpg?v=2', produto:true, instagram:'https://www.instagram.com/loulouxshoes/',
       links:[ { nome:'Coque Banana', link:'https://www.loulouxshoes.com.br/coque-banana-amarelo' }, { nome:'Love Fly', link:'https://www.loulouxshoes.com.br/love-fly-renault' } ] },
     { peca:'Rino Carmim', canto:'/modelo_loja/louloux-rino-carmim.jpg' },
     { peca:'Rino Mamba', canto:'/modelo_loja/louloux-rino-mamba.jpg' },
