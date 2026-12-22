@@ -321,11 +321,12 @@ const FOTO_PECA = {
   'colar mini casulo branco':['/modelo_loja/DbLzfGQEUk6.jpg',1],
   'sandalia martu lilas (r$ 1.988)':'/fotos/DbLzfGQEUk6_2.jpg',
 };
-const CANTO = {};
+const CANTO = {}, LINKS = {};
 /* pagina_inicial.js → fotosDasPecas: a Ane escolhe a foto do cartão de cada peça (20/12). Vale por cima da lista acima. */
 try { (Array.isArray(CI.fotosDasPecas) ? CI.fotosDasPecas : []).forEach(x=>{
   if(!x || !x.peca) return;
   if(x.canto) CANTO[norm(String(x.peca)).trim()] = fotoCI(String(x.canto).trim());  // foto pequena da loja no canto do cartão
+  if(Array.isArray(x.links)) { const ls = x.links.filter(y=>y && y.link).map(y=>({ nome:String(y.nome||'Ver na loja'), link:String(y.link) })); if(ls.length) LINKS[norm(String(x.peca)).trim()] = ls; }  // vários botões de loja na mesma peça (22/12)
   if(!x.foto) return;
   const o = { u:fotoCI(String(x.foto).trim()) };
   if(x.zoom) o.z = /^\d+(\.\d+)?$/.test(String(x.zoom)) ? x.zoom+'%' : String(x.zoom);
@@ -333,6 +334,7 @@ try { (Array.isArray(CI.fotosDasPecas) ? CI.fotosDasPecas : []).forEach(x=>{
   if(x.produto) o.prod = 1;
   FOTO_PECA[norm(String(x.peca)).trim()] = o; });
 } catch(e){ console.warn('pagina_inicial.js (Fotos das peças):', e); }
+const botoesLinks = p => { const ls = LINKS[norm(p.peca)]; return ls ? `<span class="lks">${ls.map(y=>`<a class="pillb" href="${esc(y.link)}" target="_blank" rel="noopener sponsored">${esc(y.nome.toUpperCase())} ↗</a>`).join('')}</span>` : ''; };
 const fotoPeca = x => { const f = FOTO_PECA[norm(x.p.peca)]; if(!f) return { u:fotoLook(x.look) }; if(typeof f === 'string') return { u:f }; return Array.isArray(f) ? { u:f[0], prod:1 } : f; };
 /* posts de marca do BBB (id "loja-…"): a Ane juntou todas as peças da marca num look só.
    Na prévia, cada peça dessas abre sozinha, com a própria foto (pedido da usuária, 19/12). */
@@ -343,7 +345,7 @@ const miniDe = x => { const c = CANTO[norm(x.p.peca)], lk = byId[x.look];
   return u ? `<i class="pc-mini" style="background-image:url('${u}')"></i>` : ''; };
 function cardPeca(x){
   const p = x.p, sold = stLabel[p.st], fp = fotoPeca(x);
-  const btn = p.link ? `<a class="pillb" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">${p.tipo==='📷'?'INSTAGRAM':'VER NA LOJA'} ↗</a>` : `<span class="tag">${sold||'Sem link'}</span>`;
+  const btn = botoesLinks(p) || (p.link ? `<a class="pillb" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">${p.tipo==='📷'?'INSTAGRAM':'VER NA LOJA'} ↗</a>` : `<span class="tag">${sold||'Sem link'}</span>`);
   const mini = miniDe(x);  // foto pequena da loja no canto (look de 1 peça com foto da Ana na capa)
   return `<article class="pcard"><a class="pc-im${fp.prod?' prod':''}" href="#" data-id="${x.look}"${solo(x)} style="background-image:url('${fp.u}')${fp.z?`;background-size:${fp.z}`:''}${fp.pos?`;background-position:${fp.pos}`:''}">${mini}<em>${solo(x)?'Ver a peça':'Ver o look completo'}</em></a>
     <div class="pc-tx"><small>${esc(p.loja)}</small><b>${esc(p.peca)}</b>${p.preco?`<span class="pr">R$ ${esc(p.preco)}</span>`:''}${sold&&p.link?`<span class="nt">${esc(sold)}</span>`:''}</div>${btn}</article>`;
@@ -501,7 +503,7 @@ const linkNote = {'🔎':'abre a busca da loja','🏬':'abre a seção da loja',
 let modalOpen=false, curId=null, lastFocus=null;
 function pieceHTML(p){
     const sold = /coleção/.test(p.obs||'') ? 'Peça de coleção' : stLabel[p.st];
-    const right = p.link ? `<a class="pillb" href="${p.link}" target="_blank" rel="noopener sponsored">${p.tipo==='📷'?'INSTAGRAM':'VER NA LOJA'} ↗</a>` : `<span class="tag">${sold||'Sem link'}</span>`;
+    const right = botoesLinks(p) || (p.link ? `<a class="pillb" href="${p.link}" target="_blank" rel="noopener sponsored">${p.tipo==='📷'?'INSTAGRAM':'VER NA LOJA'} ↗</a>` : `<span class="tag">${sold||'Sem link'}</span>`);
     const note = [p.obs||'', /coleção/.test(p.obs||'') ? '' : linkNote[p.tipo]||'', (sold&&p.link&&!/coleção/.test(p.obs||''))?sold:''].filter(Boolean).join(' · ');
     return `<div class="pc"><div><div class="s">${esc(p.loja)}</div><div class="n">${esc(p.peca)}</div>${p.cupom?`<button class="cup" data-cup="${esc(p.cupom)}">CUPOM <b>${esc(p.cupom)}</b> · copiar</button>`:''}${p.preco?`<div class="pr">R$ ${esc(p.preco)}</div>`:''}${note?`<div class="nt">${esc(note)}</div>`:''}</div>${right}</div>`;
 }
