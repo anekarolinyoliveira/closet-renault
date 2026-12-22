@@ -152,7 +152,11 @@ window.CLOSET_INICIAL = {
     { peca:'Broche', foto:'/previa_fotos/broche-nega-lora.jpg' },
     { peca:'Bracelete (tamanhos M e G)', foto:'/previa_fotos/braceletes-nega-lora.jpg' },
     { peca:'Regata Clássica Canelada Algodão Off White', foto:'/previa_fotos/regata-rosie.jpg', posicao:'50% 20%', canto:'/modelo_loja/regata-rosie.jpg' },
-    { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%' },
+    { peca:'Bota El Camino Coyote', canto:'/modelo_loja/DdAF9y2gHfI.jpg' },
+    { peca:'Pixel (colorido)', canto:'/modelo_loja/DZ3sNL8kc7e.jpg' },
+    { peca:'Salto Alto Coque Banana Pop Art', canto:'/modelo_loja/DYs1rS_xQqt.jpg' },
+    { peca:'Love Fly Yellow', canto:'/modelo_loja/loja-louloux-loveflyes.jpg' },
+    { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
   /* 9. ORDEM DAS ABAS DE PEÇAS — a ordem dos cartões dentro de uma aba (ex.: Bonés da Renault).
