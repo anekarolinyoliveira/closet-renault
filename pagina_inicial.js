@@ -185,6 +185,7 @@ window.CLOSET_INICIAL = {
     { peca:'Camisa Listrada e Calça Pijama ZW Collection',
       links:[ { nome:'Camisa', link:'https://www.zara.com/br/pt/camisa-listrada-jacquard-zw-collection-p09479992.html?v1=573167896' },
               { nome:'Calça', link:'https://www.zara.com/br/pt/search?searchTerm=cal%C3%A7a%20pijama%20estruturada%20zw%20collection' } ] },
+    { peca:'Jeans ZW Collection Barrel Cintura Média (ref 9632/269/406)', foto:'/previa_fotos/jeans-zw-barrel-ana.jpg', posicao:'50% 20%' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
