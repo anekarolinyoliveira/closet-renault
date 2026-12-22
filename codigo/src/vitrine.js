@@ -266,7 +266,8 @@ function renderVitrine(){
       if($('laLeg')) $('laLeg').textContent = sl.leg; const l = byId[sl.id]; $('laN').textContent = l ? `${l.pieces.length} peças` : ''; ph.setAttribute('aria-label', `Abrir o look ${sl.leg}`.trim()); };
     setInterval(()=>{ if(pausa || document.hidden) return; const r = ph.getBoundingClientRect(); if(r.bottom < 0 || r.top > innerHeight) return;
       k = (k+1) % slides.length; const sl = slides[k], im = new Image();
-      im.onload = ()=>{ fade.style.transition = 'none'; fade.style.opacity = 0; fade.style.backgroundImage = `url('${sl.u}')`; fade.style.backgroundPosition = sl.pos || '';
+      im.onload = ()=>{ if($('laLeg')) $('laLeg').textContent = sl.leg; { const l = byId[sl.id]; $('laN').textContent = l ? `${l.pieces.length} peças` : ''; }  // nome do look troca junto com a foto (Ane, 22/12)
+        fade.style.transition = 'none'; fade.style.opacity = 0; fade.style.backgroundImage = `url('${sl.u}')`; fade.style.backgroundPosition = sl.pos || '';
         requestAnimationFrame(()=>requestAnimationFrame(()=>{ fade.style.transition = 'opacity .9s ease'; fade.style.opacity = 1; }));
         setTimeout(()=>{ mostra(sl); fade.style.transition = 'none'; fade.style.opacity = 0; }, 950); };
       im.src = sl.u; }, 2000);
