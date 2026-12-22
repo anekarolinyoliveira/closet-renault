@@ -202,6 +202,7 @@ window.CLOSET_INICIAL = {
   /* 10. ORDEM DAS LOJAS — a ordem dos cartões na página de uma loja (ex.: Mondepars).
      Nome da loja → nomes das peças (iguais à lista de peças), na ordem. O que não estiver na lista vem depois. */
   ordemDasLojas: {
+    'Zara': ['Saia Bordados Franjas ZW Collection','Blazer ajustado gola smoking ZW (ref 2320/178)','Moletom Interlock com Capuz – Azulão (ref 3641/814/420)','Jeans ZW Collection Barrel Cintura Média (ref 9632/269/406)','Sandália de Salto com Tiras Cruzadas (ref 3398/710/420)','Vestido Assimétrico com Renda Branco Marfim','Camisa Listrada e Calça Pijama ZW Collection'],
     'Nega Lora Acessórios': ['Brincos dourados','Choker Bandana e Bandana Lisa','Brinco Renault','Broche','Bracelete (tamanhos M e G)','Mais Nega Lora da Ana'],
     'Mondepars': ['Blazer Kai Creme', 'Calça Kai Creme', 'Blazer Kai Cinza Claro', 'Camisa Dua Rosa', 'Calça Kai Cinza Claro', 'Blazer Kai Lapela Dupla', 'Camisa Dua Box', 'Calça Kai', 'Gravata Pina', 'Boné Azul Marinho', 'Boné Dad Hat Marrom', 'Bootcut Jeans (R$ 860)'],
   },
