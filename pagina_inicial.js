@@ -174,6 +174,8 @@ window.CLOSET_INICIAL = {
               { nome:'Legging Bronze', link:'https://www.fitlegs.com.br/products/legging-shiny-bronze-glow', foto:'/modelo_loja/fitlegs-legging-bronze.jpg' },
               { nome:'Top Selva', link:'https://www.fitlegs.com.br/products/top-basic-shiny-poder-da-selva-black', foto:'/modelo_loja/fitlegs-top-selva.jpg' },
               { nome:'Legging Selva', link:'https://www.fitlegs.com.br/products/legging-shiny-poder-da-selva-black', foto:'/modelo_loja/fitlegs-legging-selva.jpg' } ] },
+    { peca:'Macacão Lycra Princess Preto', canto:'/modelo_loja/fitlegs-macacao-princess.jpg' },
+    { peca:'Macacão Twist Shiny Secret Garden Sky', canto:'/modelo_loja/fitlegs-macacao-twist.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
