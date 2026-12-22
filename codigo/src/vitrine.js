@@ -534,7 +534,7 @@ function openPeca(id, k){
   openLook(id); const l = byId[id], p = l && l.pieces[k]; if(!p) return;
   const fp = fotoPeca({ p, look:id }), u = fp.u;
   $('mSw').innerHTML = ''; $('mImg').src = u; $('mImg').alt = p.peca; $('mPh').style.setProperty('--bg', `url(${u})`);
-  $('mTag').textContent = '1 PEÇA'; $('mTitle').textContent = p.peca; $('mDate').textContent = `${p.loja} · ${l.dateLong}`;
+  { const nl = (LINKS[norm(p.peca)]||[]).length; $('mTag').textContent = nl>1 ? `${nl} PEÇAS` : '1 PEÇA'; } $('mTitle').textContent = p.peca; $('mDate').textContent = `${p.loja} · ${l.dateLong}`;
   $('mPcs').innerHTML = pieceHTML(p);
 }
 /* cupom: toque para copiar (aba Cupons, 2026-12-08) */
