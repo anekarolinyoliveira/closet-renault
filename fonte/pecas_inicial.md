@@ -13,8 +13,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 126 | Dgig04bH3Q9 | 04/12 | Insider Store | Saia Envelope Breeze | 198 | insiderstore.com.br | ✅ | 🎯 [abrir](https://www.insiderstore.com.br/products/saia-envelope-breeze) |
 | 1 | Dgig04bH3Q9 | 04/12 | Nega Lora Acessórios | Broche | 70 | negaloraacessorios.com | ✅ | 🏬 [abrir](https://www.negaloraacessorios.com/) |
 | 2 | Dgig04bH3Q9 | 04/12 | Nega Lora Acessórios | Brinco Renault | 180 | negaloraacessorios.com | ✅ | 🎯 [abrir](https://www.negaloraacessorios.com/product-page/brinco-renault) |
-| 3 | Dgig04bH3Q9 | 04/12 | Nega Lora Acessórios | Bracelete G | 150 | negaloraacessorios.com | ✅ | 🏬 [abrir](https://www.negaloraacessorios.com/) |
-| 4 | Dgig04bH3Q9 | 04/12 | Nega Lora Acessórios | Bracelete M | 120 | negaloraacessorios.com | ✅ | 🏬 [abrir](https://www.negaloraacessorios.com/) |
+| 3 | Dgig04bH3Q9 | 04/12 | Nega Lora Acessórios | Bracelete (tamanhos M e G) | 120 (M) / 150 (G) | negaloraacessorios.com | ✅ | 🏬 [abrir](https://www.negaloraacessorios.com/) |
 | 5 | DgfeaHQkcbO | 03/12 | Zara | Camisa Listrada Jacquard ZW Collection | 279 | zara.com.br | ✅ | 🎯 [abrir](https://www.zara.com/br/pt/camisa-listrada-jacquard-zw-collection-p09479992.html?v1=573167896) |
 | 6 | DgfeaHQkcbO | 03/12 | Zara | Calça Pijama Estruturada ZW Collection | 279 | zara.com.br | ✅ | 🔎 [abrir](https://www.zara.com/br/pt/search?searchTerm=cal%C3%A7a%20pijama%20estruturada%20zw%20collection) |
 | 7 | Dgdu6f6Eafc | 02/12 | Cohí | Blazer Alfaiataria Manzoni | 5.200 | cohi.com.br | ✅ | 🎯 [abrir](https://www.cohi.com.br/produtos/blazer-alfaiataria-manzoni-100-la-fria1/) |

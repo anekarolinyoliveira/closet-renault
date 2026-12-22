@@ -150,8 +150,7 @@ window.CLOSET_INICIAL = {
     { peca:'Blusa Segunda Pele Manga Longa Skin Cropped', canto:'/modelo_loja/Dgig04bH3Q9_2.jpg' },   // TikTok Awards (Look 3): foto principal = Insider; peças da Nega Lora com a foto da Ana de Nega Lora
     { peca:'Saia Envelope Breeze', canto:'/modelo_loja/Dgig04bH3Q9_3.jpg' },
     { peca:'Broche', foto:'/previa_fotos/broche-nega-lora.jpg' },
-    { peca:'Bracelete G', foto:'/fotos/Dgig04bH3Q9_3.jpg' },
-    { peca:'Bracelete M', foto:'/fotos/Dgig04bH3Q9_3.jpg' },
+    { peca:'Bracelete (tamanhos M e G)', foto:'/previa_fotos/braceletes-nega-lora.jpg' },
     { peca:'Regata Clássica Canelada Algodão Off White', foto:'/previa_fotos/regata-rosie.jpg', posicao:'50% 20%', canto:'/modelo_loja/regata-rosie.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%' },
   ],
