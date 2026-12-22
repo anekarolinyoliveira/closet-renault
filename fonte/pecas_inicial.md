@@ -37,7 +37,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 155 | Dd3qBZcEWgY | 29/09 | Casa de Brígida | Blusa de linho bordada, frente única, gola desfiada (usada como cachecol) |  | instagram.com | ✅ | 📷 [abrir](https://www.instagram.com/casadebrigida/) |
 | 24 | Dd2MuC1kbSr | 28/09 | Amapô Jeans | Calça Reta Jeans Azul Escuro | 689 | amapojeans.com.br | ✅ | 🎯 [abrir](https://amapojeans.com.br/products/calca-reta-jeans-azul-escuro-2) |
 | 25 | Dd2DZxPDyop | 28/09 | Viva Shop | Camiseta Erva_venenosa.mp3 | 129,90 | vivashopoficial.com.br | ✅ | 🎯 [abrir](https://www.vivashopoficial.com.br/vivashopoficial/product/erva_venenosa-mp3-rita-lee-379cfb28-e480-4351-b5e6-29ae46f068e1) |
-| 26 | DdOnlnyDbPG | 18/09 | Rosie | Regata Clássica Canelada Algodão Off White | 119 | rosieiadoreyou.com.br | ✅ | 🏬 [abrir](https://rosieiadoreyou.com.br/produtos/) |
+| 26 | DdOnlnyDbPG | 18/09 | Rosie | Regata Clássica Canelada Algodão Off White | 119 | rosieiadoreyou.com.br | ✅ | 🎯 [abrir](https://rosieiadoreyou.com.br/produtos/regata-classica-canelada-algodao-off-white/) |
 | 27 | DeiZostkYF6 | 15/10 | KOZZE | Óculos Lux Turtle | 99,90 | kozze.com.br | ✅ | 🎯 [abrir](https://www.kozze.com.br/produtos/lux-turtle-1oiog/) |
 | 28 | DdfoL6jkZzL | 19/09 | Bershka | Jaqueta Boxy Efeito Couro | 319 | bershka.com | ✅ | 🎯 [abrir](https://www.bershka.com/br/jaqueta-boxy-efeito-couro-c0p230328148.html?colorId=501) |
 | 29 | DdgpJv9EZ5q | 19/09 | Birkenstock | Mocassim Moc Lace Low | ~1.001 (€170) | birkenstock.com | ✅ | 🎯 [abrir](https://www.birkenstock.com/de-en/highwood-moc-lace-low-suede-leather/highwoodmoc-suede-suedeleather-S005194-rubber-u_12515.html) |

@@ -152,6 +152,7 @@ window.CLOSET_INICIAL = {
     { peca:'Broche', foto:'/fotos/Dgig04bH3Q9_3.jpg' },
     { peca:'Bracelete G', foto:'/fotos/Dgig04bH3Q9_3.jpg' },
     { peca:'Bracelete M', foto:'/fotos/Dgig04bH3Q9_3.jpg' },
+    { peca:'Regata Clássica Canelada Algodão Off White', foto:'/previa_fotos/regata-rosie.jpg', posicao:'50% 20%', canto:'/modelo_loja/regata-rosie.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%' },
   ],
 
