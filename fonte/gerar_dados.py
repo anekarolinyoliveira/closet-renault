@@ -249,6 +249,7 @@ for mm, name, long in GROUPS:
                   {'name': name + ' II', 'long': long + ' (parte 2)', 'ids': ids[h:]}]
     elif ids:
         racks.append({'name': name, 'long': long, 'ids': ids})
+MODELO_NOVA = {'loja-louloux-loveflyes': '2'}  # fotos da loja trocadas (2026-12-22)
 POST_IG = {'loja-gilo-iemanja': 'DhMGOTSERBg'}  # look 'loja-' que também tem post no Instagram: o botão vira 'Ver post no Instagram' (2026-12-21)
 for l in looks:
     del l['d'], l['mm']
@@ -258,6 +259,8 @@ for l in looks:
     mods = [f for f in sorted(os.listdir(os.path.join(HERE, 'modelo_loja')))
             if f.endswith('.jpg') and (f == l['id'] + '.jpg' or f.startswith(l['id'] + '_'))]
     if mods:
+        if l['id'] in MODELO_NOVA:  # foto da loja trocada: força o celular a baixar a nova
+            mods = ['%s?v=%s' % (f, MODELO_NOVA[l['id']]) for f in mods]
         l['modelo'] = mods
         if l['id'] in CAPA_ANA:
             l['capaAna'] = 1
