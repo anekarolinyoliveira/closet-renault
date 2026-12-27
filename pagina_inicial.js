@@ -190,6 +190,9 @@ window.CLOSET_INICIAL = {
     { peca:'Saia Bordados Franjas ZW Collection', canto:'/modelo_loja/zara-saia-bordados.jpg' },
     { peca:'Moletom Interlock com Capuz – Azulão (ref 3641/814/420)', canto:'/modelo_loja/zara-moletom-azulao.jpg' },
     { peca:'Blazer ajustado gola smoking ZW (ref 2320/178)', canto:'/modelo_loja/zara-blazer-smoking.jpg' },
+    { peca:'Blazer e Calça Esteves Lã Fria',
+      links:[ { nome:'Blazer', link:'https://www.misci.com/blazer-esteves-la-fria-000407001/p' },
+              { nome:'Calça', link:'https://www.misci.com/calca%20esteves%20la%20fria?_q=calca%20esteves%20la%20fria&map=ft' } ] },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
