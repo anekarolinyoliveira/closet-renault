@@ -172,6 +172,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 163 | loja-bershka-ny | 27/07 | Bershka | Boné Bordado NY Preto | 109 | bershka.com | ⚠️ |  |
 | 164 | loja-disney-mickey | 30/06 | Disney Parks | Boné: Mickey Mouse |  | disneyparks | ⚠️ |  |
 | 165 | loja-terreiro-bruxona | 29/04 | Terreiro Urbano | Camiseta Bruxona | 99,90 | terreirourbano.com | ✅ | 🎯 [abrir](https://www.terreirourbano.com/terreirourbano/product/bruxona-77e0a814-047a-4c65-978f-6d1941d35f45) |
+| 166 | loja-misci-esteves | 27/12 | Misci | Blazer Esteves Lã Fria | 5.700 | misci.com | ⚠️ | 🎯 [abrir](https://www.misci.com/blazer-esteves-la-fria-000407001/p) |
 
 ## Esgotadas / sem preço (entram como "inspiração")
 
