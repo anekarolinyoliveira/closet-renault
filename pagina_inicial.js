@@ -196,10 +196,9 @@ window.CLOSET_INICIAL = {
     { peca:'Camisa Papermoon White', canto:'/modelo_loja/j01-camisa-papermoon.jpg' },
     { peca:'Calça Papermoon White', canto:'/modelo_loja/j01-calca-papermoon.jpg' },
     { peca:'Scarpin Gia Cinza', canto:'/modelo_loja/francesca-scarpin-gia-cinza.jpg' },
-    { peca:'Blazer Alfaiataria Oversized Branco, Calça Alfaiataria Ampla Preta e Body Cavado Tricot Preto', canto:'/modelo_loja/acgromann-blazer-branco.jpg',
-      links:[ { nome:'Blazer', link:'https://www.acgromann.com/produtos/blazer-alfaiataria-okbrg/', foto:'/modelo_loja/acgromann-blazer-branco.jpg' },
-              { nome:'Calça', link:'https://www.acgromann.com/produtos/calca-alfaiataria-ampla-preta-26/', foto:'/modelo_loja/acgromann-calca-ampla-preta.jpg' },
-              { nome:'Body', link:'https://www.acgromann.com/produtos/body-cavado-tricot-preto/', foto:'/modelo_loja/acgromann-body-tricot-preto.jpg' } ] },
+    { peca:'Blazer Alfaiataria Oversized Branco', canto:'/modelo_loja/acgromann-blazer-branco.jpg' },
+    { peca:'Calça Alfaiataria Ampla Preto', canto:'/modelo_loja/acgromann-calca-ampla-preta.jpg' },
+    { peca:'Body Cavado Tricot Preto', canto:'/modelo_loja/acgromann-body-tricot-preto.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
