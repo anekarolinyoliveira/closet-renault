@@ -120,7 +120,7 @@ window.CLOSET_INICIAL = {
     fotoGrande: { look:'DdFX-eqkS5B', foto:'', legenda:'Bioderma' },   // foto vazia = foto principal do look
     foraDasFotos: ['Dbn97FhkaxX'],   // looks que NÃO entram na foto grande que passa sozinha
     grupos: [
-      { nome:'Programas de TV',         endereco:'tv',        looks:['DcbcYlpkfCD','DYs1rS_xQqt','Dd3qBZcEWgY','loja-domingao-huck','loja-j01-papermoon','loja-acgromann-blazer-branco'] },
+      { nome:'Programas de TV',         endereco:'tv',        looks:['DcbcYlpkfCD','DYs1rS_xQqt','Dd3qBZcEWgY','loja-domingao-huck','loja-j01-papermoon','loja-acgromann-blazer-branco','loja-tig-patou'] },
       { nome:'Eventos e premiações',    endereco:'eventos',   looks:['DgbU5mFEffg','Dgig04bH3Q9','DdAF9y2gHfI','DdOnlnyDbPG','DZBGYI0kfIb','Dcuf1WAETbg','DcEc_Uzkbyi','DbtCJBzkVkN','Dci2G_ykbBl'] },
       { nome:'Campanhas publicitárias', endereco:'campanhas', looks:['Dgdu6f6Eafc','DZ6ZcX0Ed_G','DdFX-eqkS5B','Dbn97FhkaxX','DbL8JXQkeFl','DbLzfGQEUk6','DbMbHSdkZzt','loja-misci-esteves','Df7gl1rkZZ9','DagGybRkTVu'] },
     ],
