@@ -179,6 +179,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 169 | loja-acgromann-blazer-branco | 29/04 | AC Gromann | Blazer Alfaiataria Oversized Branco | 789 | acgromann.com | ✅ | 🎯 [abrir](https://www.acgromann.com/produtos/blazer-alfaiataria-okbrg/) |
 | 169b | loja-acgromann-blazer-branco | 29/04 | AC Gromann | Calça Alfaiataria Ampla Preto | 1.090 | acgromann.com | ✅ | 🎯 [abrir](https://www.acgromann.com/produtos/calca-alfaiataria-ampla-preta-26/) |
 | 169c | loja-acgromann-blazer-branco | 29/04 | AC Gromann | Body Cavado Tricot Preto | 318 | acgromann.com | ✅ | 🎯 [abrir](https://www.acgromann.com/produtos/body-cavado-tricot-preto/) |
+| 170 | loja-tig-patou | 29/12 | TIG | Blazer e Calça Alfaiataria a Fio Patou Off White | 1.645 (Blazer) / 1.145 (Calça) | tigstore.com.br | ✅ | 🎯 [abrir](https://www.tigstore.com.br/products/blazer-alfaiataria-a-fio-patou-heavy-off-white) |
 
 ## Esgotadas / sem preço (entram como "inspiração")
 
