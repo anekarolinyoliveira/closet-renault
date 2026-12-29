@@ -199,7 +199,7 @@ window.CLOSET_INICIAL = {
     { peca:'Blazer Alfaiataria Oversized Branco', canto:'/modelo_loja/acgromann-blazer-branco.jpg' },
     { peca:'Calça Alfaiataria Ampla Preto', canto:'/modelo_loja/acgromann-calca-ampla-preta.jpg' },
     { peca:'Body Cavado Tricot Preto', canto:'/modelo_loja/acgromann-body-tricot-preto.jpg' },
-    { peca:'Blazer e Calça Alfaiataria a Fio Patou Off White',
+    { peca:'Blazer e Calça Alfaiataria a Fio Patou Off White', canto:'/modelo_loja/tig-blazer-patou.jpg',
       links:[ { nome:'Blazer', link:'https://www.tigstore.com.br/products/blazer-alfaiataria-a-fio-patou-heavy-off-white', foto:'/modelo_loja/tig-blazer-patou.jpg' },
               { nome:'Calça', link:'https://www.tigstore.com.br/products/calca-alfaiataria-a-fio-crepe-heavy-patou-off-white', foto:'/modelo_loja/tig-calca-patou.jpg' } ] },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
