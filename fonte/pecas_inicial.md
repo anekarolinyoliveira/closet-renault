@@ -176,6 +176,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 167 | loja-j01-papermoon | 22/04 | J'01 Studio | Camisa Papermoon White | 447 | j01studio.com | ⚠️ |  |
 | 167b | loja-j01-papermoon | 22/04 | J'01 Studio | Calça Papermoon White | 414 | j01studio.com | ⚠️ | 🎯 [abrir](https://j01studio.com/products/calca-papermoon-white) |
 | 168 | loja-j01-papermoon | 22/04 | Francesca | Scarpin Gia Cinza | 1.998 | shopfrancesca.com | ⚠️ | 🎯 [abrir](https://www.shopfrancesca.com/produto/scarpin-gia-cinza-152746) |
+| 169 | loja-acgromann-blazer-branco | 29/12 | AC Gromann | Blazer Alfaiataria Oversized Branco | 789 | acgromann.com | ✅ | 🎯 [abrir](https://www.acgromann.com/produtos/blazer-alfaiataria-okbrg/) |
 
 ## Esgotadas / sem preço (entram como "inspiração")
 
