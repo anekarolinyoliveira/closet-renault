@@ -173,7 +173,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 164 | loja-disney-mickey | 30/06 | Disney Parks | Boné: Mickey Mouse |  | disneyparks | ⚠️ |  |
 | 165 | loja-terreiro-bruxona | 29/04 | Terreiro Urbano | Camiseta Bruxona | 99,90 | terreirourbano.com | ✅ | 🎯 [abrir](https://www.terreirourbano.com/terreirourbano/product/bruxona-77e0a814-047a-4c65-978f-6d1941d35f45) |
 | 166 | loja-misci-esteves | 27/12 | Misci | Blazer e Calça Esteves Lã Fria | 5.700 (Blazer) / 3.100 (Calça) | misci.com | ⚠️ | 🎯 [abrir](https://www.misci.com/blazer-esteves-la-fria-000407001/p) |
-| 167 | loja-j01-papermoon | 22/04 | J'01 Studio | Camisa Papermoon Black | 447 | j01studio.com | ⚠️ | 🎯 [abrir](https://j01studio.com/products/camisa-papermoon-black) |
+| 167 | loja-j01-papermoon | 22/04 | J'01 Studio | Camisa Papermoon White | 447 | j01studio.com | ⚠️ |  |
 | 167b | loja-j01-papermoon | 22/04 | J'01 Studio | Calça Papermoon White | 414 | j01studio.com | ⚠️ | 🎯 [abrir](https://j01studio.com/products/calca-papermoon-white) |
 | 168 | loja-j01-papermoon | 22/04 | Francesca | Scarpin Gia Cinza | 1.998 | shopfrancesca.com | ⚠️ | 🎯 [abrir](https://www.shopfrancesca.com/produto/scarpin-gia-cinza-152746) |
 
