@@ -196,6 +196,7 @@ window.CLOSET_INICIAL = {
     { peca:'Camisa Papermoon Black e Calça Papermoon White', canto:'/modelo_loja/j01-camisa-papermoon.jpg',
       links:[ { nome:'Camisa', link:'https://j01studio.com/products/camisa-papermoon-black', foto:'/modelo_loja/j01-camisa-papermoon.jpg' },
               { nome:'Calça', link:'https://j01studio.com/products/calca-papermoon-white', foto:'/modelo_loja/j01-calca-papermoon.jpg' } ] },
+    { peca:'Scarpin Gia Cinza', canto:'/modelo_loja/francesca-scarpin-gia-cinza.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
