@@ -250,7 +250,7 @@ for mm, name, long in GROUPS:
     elif ids:
         racks.append({'name': name, 'long': long, 'ids': ids})
 MODELO_NOVA = {'loja-louloux-loveflyes': '2'}  # fotos da loja trocadas (2026-12-22)
-POST_IG = {'loja-gilo-iemanja': 'DhMGOTSERBg'}  # look 'loja-' que também tem post no Instagram: o botão vira 'Ver post no Instagram' (2026-12-21)
+POST_IG = {'loja-gilo-iemanja': 'DhMGOTSERBg', 'loja-uai-bone-bege': 'DhoFYxzEdxi'}  # look 'loja-' que também tem post no Instagram: o botão vira 'Ver post no Instagram' (2026-12-21)
 for l in looks:
     del l['d'], l['mm']
     if l['id'] in POST_IG:
