@@ -202,6 +202,7 @@ window.CLOSET_INICIAL = {
     { peca:'Blazer Alfaiataria a Fio Patou Heavy Off White', canto:'/modelo_loja/tig-blazer-patou.jpg' },
     { peca:'Calça Alfaiataria a Fio Crepe Heavy Patou Off White', canto:'/modelo_loja/tig-calca-patou.jpg' },
     { peca:'Scarpin Lexi Couro Branco', canto:'/modelo_loja/schutz-scarpin-lexi-branco.jpg' },
+    { peca:'Boné UAI Bege', canto:'/modelo_loja/uai-bone-bege.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 

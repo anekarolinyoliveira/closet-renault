@@ -182,6 +182,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 170 | loja-tig-patou | 26/04 | TIG | Blazer Alfaiataria a Fio Patou Heavy Off White | 1.645 | tigstore.com.br | ✅ | 🎯 [abrir](https://www.tigstore.com.br/products/blazer-alfaiataria-a-fio-patou-heavy-off-white) |
 | 170a | loja-tig-patou | 26/04 | TIG | Calça Alfaiataria a Fio Crepe Heavy Patou Off White | 1.145 | tigstore.com.br | ✅ | 🎯 [abrir](https://www.tigstore.com.br/products/calca-alfaiataria-a-fio-crepe-heavy-patou-off-white) |
 | 170b | loja-tig-patou | 26/04 | Schutz | Scarpin Lexi Couro Branco | 690 | schutz.com | ✅ | 🎯 [abrir](https://www.schutz.com.br/scarpin-lexi-couro-branco/p/2212000010076U) |
+| 171 | loja-uai-bone-bege | 31/12 | UAI Soul | Boné UAI Bege | 109 | uaisoul.com.br | 🎁 | 🎯 [abrir](https://www.uaisoul.com.br/produtos/bone-uai-bege/) |
 
 ## Esgotadas / sem preço (entram como "inspiração")
 
@@ -202,6 +203,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 - DgIIgLzkW21 — Boné "Gostosas tomam cerveja…" (@perolaseamor_) [link: https://www.instagram.com/perolaseamor_/]
 - DfpXo2uEWbw — Boné "Patricinha de Boteco" (@tenhouma) [link: https://www.instagram.com/tenhouma/]
 - De7VV_VEca5 — Boné "Samba é Reza" (@bordaebordados) [link: https://www.instagram.com/bordaebordados/]
+- loja-uai-bone-bege — Boné UAI Bege (presente de fã; o boné é da UAI Soul e está à venda) [link: https://www.uaisoul.com.br/produtos/bone-uai-bege/]
 
 <!-- 2026-12-08 (pedido da Ane): terno = um look só (DbtCJBzkVkN, fotos novas da Ana de terno); bonequinha "Ana Paulinha" (DeIY2WhkSid) removida do site; Fitlegs RENAULT10 vai para a aba Cupons. -->
 
