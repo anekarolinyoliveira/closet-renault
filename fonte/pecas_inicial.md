@@ -183,6 +183,7 @@ Status: ✅ à venda (segundo a legenda) · ⚠️ esgotado/sem preço · 🎁 p
 | 170a | loja-tig-patou | 26/04 | TIG | Calça Alfaiataria a Fio Crepe Heavy Patou Off White | 1.145 | tigstore.com.br | ✅ | 🎯 [abrir](https://www.tigstore.com.br/products/calca-alfaiataria-a-fio-crepe-heavy-patou-off-white) |
 | 170b | loja-tig-patou | 26/04 | Schutz | Scarpin Lexi Couro Branco | 690 | schutz.com | ✅ | 🎯 [abrir](https://www.schutz.com.br/scarpin-lexi-couro-branco/p/2212000010076U) |
 | 171 | loja-uai-bone-bege | 31/12 | UAI Soul | Boné UAI Bege | 109 | uaisoul.com.br | 🎁 | 🎯 [abrir](https://www.uaisoul.com.br/produtos/bone-uai-bege/) |
+| 172 | loja-loavies-bone-ny | 31/12 | LOAVIES | Boné New York Laranja | ~59 (€10) | loavies.com | ⚠️ | 🎯 [abrir](https://www.loavies.com/fr/30819012000-casquettes-orange-solide/) |
 
 ## Esgotadas / sem preço (entram como "inspiração")
 

@@ -203,6 +203,7 @@ window.CLOSET_INICIAL = {
     { peca:'Calça Alfaiataria a Fio Crepe Heavy Patou Off White', canto:'/modelo_loja/tig-calca-patou.jpg' },
     { peca:'Scarpin Lexi Couro Branco', canto:'/modelo_loja/schutz-scarpin-lexi-branco.jpg' },
     { peca:'Boné UAI Bege', canto:'/modelo_loja/uai-bone-bege.jpg' },
+    { peca:'Boné New York Laranja', canto:'/modelo_loja/loavies-bone-ny-laranja.jpg' },
     { peca:'Power Boot Bluetim',       foto:'/previa_fotos/peca-power-boot-bluetim.jpg', posicao:'50% 60%', canto:'/modelo_loja/DdOnlnyDbPG.jpg' },
   ],
 
